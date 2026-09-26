@@ -1,0 +1,80 @@
+# Ingestion
+
+The whole pipeline is local: Node ≥ 20, no database, no services, no API keys.
+
+```bash
+npm install
+npm run fetch-sources        # clone every enabled git source at its pinned commit → workflows/raw/<id>/ (gitignored)
+npm run ingest -- --all      # discover → validate → hash, per source → sources/manifests/<id>.jsonl
+npm run build                # dedupe → classify → workflows/library/ + catalog/workflows.json + catalog/stats.json
+npm run validate             # schema + invariants over the whole catalog and every library file
+npm test
+```
+
+`npm run pipeline` runs ingest (all), build and validate in sequence.
+
+## Stages
+
+| Stage | Command | Reads | Writes |
+|---|---|---|---|
+| fetch | `fetch-sources` | `sources/registry.yaml` | `workflows/raw/<id>/` |
+| discover | `ingest` | raw tree, registry `include`/`exclude` globs | — |
+| validate | `ingest` | each file | `status` per file |
+| hash | `ingest` | each valid file | `raw_sha256`, `content_hash`, `logic_hash` |
+| deduplicate | `build` | manifests | canonical groups |
+| classify | `build` | representative file per group (+ sidecar README) | classification |
+| catalog | `build` | everything above | `workflows/library/`, `catalog/` |
+
+Ingestion is **incremental and idempotent**: a file whose bytes and commit are unchanged keeps its existing manifest record,
+including its original `ingested_at`. Re-running ingest + build on the same inputs produces byte-identical outputs.
+Each ingest run is appended to `sources/manifests/_runs.jsonl` (the only file that grows on every run).
+
+## Validation statuses
+
+| Status | Meaning |
+|---|---|
+| `valid` | JSON object with a `nodes` array (every node has a string `type`) and a `connections` object, ≥ 1 non-sticky node |
+| `invalid_json` | does not parse |
+| `not_n8n_workflow` | parses, but lacks the shape above |
+| `empty_workflow` | only sticky notes |
+
+Invalid files stay in the manifest (with a `reason`) so they are counted and never silently dropped.
+
+## Adding a manual dump
+
+1. Add an entry to `sources/registry.yaml` (copy the `example-local-dump` block):
+
+   ```yaml
+   - id: my-dump
+     kind: local
+     enabled: true
+     priority: 100            # lower wins when choosing which copy of a duplicate represents it
+     include: ["**/*.json"]
+     exclude: []
+     license:
+       spdx: null             # e.g. MIT
+       status: unknown        # declared | unclear | unknown
+       redistribute: false    # only true once you've checked the license allows it
+       notes: Where it came from
+   ```
+
+2. Ingest and rebuild:
+
+   ```bash
+   npm run ingest -- --source ./path/to/dump --source-id my-dump
+   npm run build && npm run validate
+   ```
+
+   `--source` copies the dump into `workflows/raw/my-dump/` so every source is laid out the same way.
+   An unknown `--source-id` fails with a ready-to-paste registry stub.
+
+For a new **git** source, add a `kind: git` entry with `url` and a pinned `commit`, then
+`npm run fetch-sources -- --source-id <id> && npm run ingest -- --source-id <id> && npm run build`.
+
+To update a git source, change its pinned `commit`, fetch, ingest, build. Files that changed get a new `ingested_at`.
+
+## Performance
+
+Files are streamed one at a time; only compact manifest records (~500 B each) are held in memory. On the current corpus
+(48,107 files, ~800 MB) ingest takes ~20 s cold / ~3 s warm and build takes ~25 s. Progress is printed every 2,000 files
+(ingest) and 2,500 workflows (build).

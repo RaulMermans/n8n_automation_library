@@ -1,0 +1,4 @@
+{
+  "$comment": "Human curation layer. Keyed by workflow id. Allowed status: featured | recommended | reference | experimental | archived. Never written by the pipeline.",
+  "workflows": {}
+}

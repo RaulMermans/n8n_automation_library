@@ -1,0 +1,142 @@
+# Source registry — the single place that declares where workflows come from.
+#
+# Fields
+#   id                 stable source identifier (kebab-case, never reused)
+#   kind               git   → cloned by `npm run fetch-sources` at the pinned commit
+#                      local → a manual dump copied in by `npm run ingest -- --source <dir>`
+#   repository/url     upstream location (git sources)
+#   commit             pinned upstream commit; provenance and URLs point at this SHA
+#   enabled            disabled sources are skipped by ingest and build
+#   priority           lower wins when choosing the representative copy of a duplicate group
+#   include/exclude    picomatch globs, relative to the source root
+#   license            declared license of the source as a whole
+#     status           declared | unclear | unknown
+#     redistribute     true  → canonical JSON may be copied into workflows/library/
+#                      false → cataloged with provenance + upstream link only
+#   subsets            path-prefix overrides (license, synthetic flag, notes)
+#   sidecar_description   optional file next to each workflow holding a description (e.g. README.md)
+#   upstream_category_segment  optional path segment index holding the upstream's own category label
+#   n8n_template_id_pattern    optional regex (1 capture group) extracting the n8n.io template id from the path
+#
+# To add a manual dump: copy one of the `kind: local` examples below, then run
+#   npm run ingest -- --source ./path/to/dump --source-id <id>
+
+sources:
+  - id: zie619
+    kind: git
+    repository: Zie619/n8n-workflows
+    url: https://github.com/Zie619/n8n-workflows
+    commit: 94007c1445d9258a7da116646b79473e7c7c3282
+    enabled: true
+    priority: 10
+    include: ["workflows/**/*.json"]
+    exclude: []
+    license:
+      spdx: MIT
+      file: sources/licenses/zie619.LICENSE
+      status: declared
+      redistribute: true
+      notes: >-
+        Repository is MIT (Copyright (c) 2025 Zie619). The README does not document the original
+        authors of individual workflows; many appear to originate from the n8n.io template gallery.
+
+  - id: enescingoz
+    kind: git
+    repository: enescingoz/awesome-n8n-templates
+    url: https://github.com/enescingoz/awesome-n8n-templates
+    commit: 827110332c21cbe000ab13f6d292d5adb1f1f8db
+    enabled: true
+    priority: 20
+    include: ["**/*.json"]
+    exclude: ["**/package*.json", "**/node_modules/**"]
+    upstream_category_segment: 0
+    license:
+      spdx: CC-BY-4.0
+      file: sources/licenses/enescingoz.LICENSE
+      status: declared
+      redistribute: true
+      notes: >-
+        CC-BY-4.0 (Copyright (c) 2024-2026 Enes Cingoz). Attribution is required; see NOTICE.md.
+        Several entries are themselves taken from the n8n.io template gallery.
+
+  - id: ker102
+    kind: git
+    repository: Ker102/n8n-workflows-36k
+    url: https://github.com/Ker102/n8n-workflows-36k
+    commit: 673814a4631d6479a7f3137fa3a744a79298ca58
+    enabled: true
+    priority: 30
+    # workflows_ml/ (97,000 files) is deliberately excluded: upstream documents it as synthetic
+    # node-swapped ML training data that is not meant for import into n8n.
+    include: ["workflows/**/*.json"]
+    exclude: []
+    upstream_category_segment: 1
+    license:
+      spdx: Apache-2.0
+      file: sources/licenses/ker102.LICENSE
+      status: declared
+      redistribute: true
+      notes: >-
+        Repository is Apache-2.0. Upstream licenses for imported subsets are shipped in its licenses/
+        directory and mirrored under sources/licenses/ker102-upstream/. Upstream modified imported files
+        by adding its own keys to the top-level `meta` object, so they rarely hash-match the originals.
+    subsets:
+      - path: workflows/external/
+        license_status: unclear
+        redistribute: false
+        notes: >-
+          "Community Refined" set: re-processed from the Hugging Face dataset
+          0xarchit/n8n_workflows_templates_dataset (per upstream docs/SYNTHETIC_GENERATION.md).
+          No license for that dataset is shipped upstream, so redistribution terms are unclear.
+      - path: workflows/synthetic/
+        synthetic: true
+        notes: AI-generated variations produced by the upstream author (Apache-2.0).
+      - path: workflows/initial_megapack/
+        upstream_license: MIT (Zie619) — sources/licenses/ker102-upstream/zie619_LICENSE
+      - path: workflows/ai-automation-lab/
+        upstream_license: MIT (Sayed Allam) — sources/licenses/ker102-upstream/ultimate-n8n-ai_LICENSE
+      - path: workflows/box-mcp-demos/
+        upstream_license: MIT (Box Developer Community) — sources/licenses/ker102-upstream/box-community_LICENSE
+      - path: workflows/pinecone-rag-kits/
+        upstream_license: MIT (Pinecone) — sources/licenses/ker102-upstream/pinecone_LICENSE
+      - path: workflows/synapse-pro-ops/
+        upstream_license: MIT (Professor Synapse) — sources/licenses/ker102-upstream/prof-synapse_LICENSE
+      - path: workflows/self-hosted-ai-starter/
+        upstream_license: Apache-2.0 (n8n self-hosted-ai-starter-kit) — sources/licenses/ker102-upstream/n8n-self-hosted_LICENSE
+
+  - id: scrapernode
+    kind: git
+    repository: ScraperNode/awesome-n8n-templates
+    url: https://github.com/ScraperNode/awesome-n8n-templates
+    commit: d50bcb23f189aedb10315a3f119a40c3f61194f4
+    enabled: true
+    priority: 40
+    include: ["templates/**/*.json"]
+    exclude: []
+    sidecar_description: README.md
+    upstream_category_segment: 1
+    n8n_template_id_pattern: "^templates/[^/]+/(\\d+)-"
+    license:
+      spdx: MIT
+      file: sources/licenses/scrapernode.LICENSE
+      status: unclear
+      redistribute: false
+      notes: >-
+        The repository code is MIT (Copyright (c) 2025 useWeld), but its README states that all templates
+        are sourced from the n8n community and belong to their respective creators. The MIT grant therefore
+        does not clearly cover the workflow files. Cataloged with provenance and n8n.io links; not copied
+        into workflows/library/.
+
+  # Example manual dump (disabled). Copy, rename, enable, then:
+  #   npm run ingest -- --source ./my-dump --source-id my-dump
+  - id: example-local-dump
+    kind: local
+    enabled: false
+    priority: 100
+    include: ["**/*.json"]
+    exclude: []
+    license:
+      spdx: null
+      status: unknown
+      redistribute: false
+      notes: Fill in before enabling.
