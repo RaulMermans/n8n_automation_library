@@ -14,7 +14,8 @@
     "validate": "tsx scripts/validate/validate-catalog.ts",
     "pipeline": "npm run ingest -- --all && npm run build && npm run validate",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "curate": "tsx scripts/curate/curate.ts"
   },
   "license": "UNLICENSED",
   "devDependencies": {

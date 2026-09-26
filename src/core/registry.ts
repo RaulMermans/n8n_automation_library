@@ -40,7 +40,10 @@ export interface FilePolicy {
   upstream_license: string | null;
 }
 
-export const ROOT = new URL('../../', import.meta.url).pathname.replace(/\/$/, '');
+/** Repository root. N8N_LIBRARY_ROOT overrides it (used by end-to-end tests to run the pipeline in a temp dir). */
+export const ROOT = (process.env.N8N_LIBRARY_ROOT ?? new URL('../../', import.meta.url).pathname).replace(/\/$/, '');
+/** Where the code lives (schemas etc.), independent of the data root. */
+export const CODE_ROOT = new URL('../../', import.meta.url).pathname.replace(/\/$/, '');
 export const REGISTRY_PATH = `${ROOT}/sources/registry.yaml`;
 
 export function loadRegistry(path = REGISTRY_PATH): Source[] {

@@ -1,9 +1,11 @@
 import type { Classification } from '../classifier/index.js';
 import type { Metrics, TriggerType } from '../classifier/features.js';
 import type { LicenseStatus } from './registry.js';
+import type { Discovery } from '../discovery/score.js';
+import type { NearDuplicateInfo } from '../discovery/near-duplicates.js';
 
 /** Bump on any breaking change to the catalog entry shape (see schemas/workflow-metadata.schema.json). */
-export const SCHEMA_VERSION = '1.0.0';
+export const SCHEMA_VERSION = '1.1.0';
 
 export type CurationStatus = 'featured' | 'recommended' | 'reference' | 'experimental' | 'archived';
 
@@ -13,7 +15,7 @@ export interface SourceRef {
   path: string;
 }
 
-/** CANONICAL WORKFLOW + CLASSIFICATION + CURATION — one entry in catalog/workflows.json. */
+/** CANONICAL WORKFLOW + CLASSIFICATION + DISCOVERY + CURATION — one entry in catalog/workflows/<xx>.json. */
 export interface CatalogEntry {
   id: string;
   name: string;
@@ -38,6 +40,8 @@ export interface CatalogEntry {
   };
   library_path: string | null;
   classification: Classification;
+  /** machine-generated inspection priority — NOT a quality judgement (see docs/DISCOVERY.md) */
+  discovery: Discovery;
   integrations: string[];
   triggers: TriggerType[];
   metrics: Metrics;
@@ -47,6 +51,8 @@ export interface CatalogEntry {
     duplicate_count: number;
     duplicate_sources: SourceRef[];
   };
+  /** null unless the workflow shares its logic_hash with other canonical workflows */
+  near_duplicate: NearDuplicateInfo | null;
   curation: {
     status: CurationStatus | null;
     quality_score: number | null;

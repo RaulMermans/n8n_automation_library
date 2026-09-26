@@ -1,0 +1,3769 @@
+{
+  "queue": "research",
+  "title": "Research & scraping",
+  "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
+  "rule": "category research or scraping-extraction",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "ordering": "discovery score desc, complexity score desc, id asc",
+  "limit": 150,
+  "eligible_total": 1362,
+  "suppressed_near_duplicates": 328,
+  "candidates": [
+    {
+      "rank": 1,
+      "id": "wf_fdae5bc1d9da3228",
+      "name": "Automated job extraction & publishing with RAG, Jina AI and OpenAI to WordPress",
+      "discovery_score": 73,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "research-pipeline",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 2,
+      "id": "wf_5010fb4c867d66de",
+      "name": "Analyze publicly available information about individuals using AI",
+      "discovery_score": 71,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 3,
+      "id": "wf_645eb30dd5501d14",
+      "name": "Job Application PredictLeads & ScrapeGraph AI",
+      "discovery_score": 67,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "human-in-the-loop",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 4,
+      "id": "wf_0aab7dc3e96f1ff4",
+      "name": "Create an automated customer support assistant with GPT-4o and GoHighLevel SMS",
+      "discovery_score": 66,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 5,
+      "id": "wf_151380e40d1f0e33",
+      "name": "Reranks #1",
+      "discovery_score": 65,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 6,
+      "id": "wf_1ffbfc6897c3c896",
+      "name": "AI multi-agent executive team for entrepreneurs with Gemini, Perplexity and WhatsApp",
+      "discovery_score": 64,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "integration-rich",
+        "database-backed",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 7,
+      "id": "wf_adfa5221fb21900b",
+      "name": "Optimize SEO Draft Content Using AI with Google Sheets, SERP Data & Slack Approval",
+      "discovery_score": 63,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 8,
+      "id": "wf_b46f4601ec7a3214",
+      "name": "Automatic job listings extraction and publishing template",
+      "discovery_score": 62,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "rag-system",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 9,
+      "id": "wf_d01ed12c8f361a93",
+      "name": "Due Diligence Automation v2.0.1",
+      "discovery_score": 62,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 10,
+      "id": "wf_8426a85928785f7c",
+      "name": "Research organizations using AI with public data sources and report generation",
+      "discovery_score": 62,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 11,
+      "id": "wf_f94459c05084f8a4",
+      "name": "Transform Your Website Into a Smart AI Chatbot Knowledge",
+      "discovery_score": 61,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 12,
+      "id": "wf_63c963989ec0a444",
+      "name": "Email News MCP Template",
+      "discovery_score": 61,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 13,
+      "id": "wf_ec3b23f65777cab5",
+      "name": "WordPress Blog Automation Pro (Deeper Research) v2.1 Marketplace",
+      "discovery_score": 60,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 14,
+      "id": "wf_b9bfb8d10478aa74",
+      "name": "Automate business partner outreach with Google Maps, GPT-4 & WhatsApp",
+      "discovery_score": 60,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 15,
+      "id": "wf_d4575bcaa17c96e1",
+      "name": "Generate SEO content with Claude AI, competitor analysis & Supabase RAG",
+      "discovery_score": 60,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 16,
+      "id": "wf_0947bbff280b13c0",
+      "name": "Export webhook spreadsheet data",
+      "discovery_score": 59,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 4,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 17,
+      "id": "wf_5e819ad75d385bcc",
+      "name": "Multi-functional Discord bot: Llama AI, image generation & knowledge base",
+      "discovery_score": 59,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 18,
+      "id": "wf_d8b5330981dfd96b",
+      "name": "Manage finances, tasks, tweets and Gmail with GPT‑4.1 on WhatsApp",
+      "discovery_score": 59,
+      "primary_category": "social-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 19,
+      "id": "wf_b6489cdd0dde0b0f",
+      "name": "ai-trend-email-alerter-weaviate",
+      "discovery_score": 59,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "error-handling",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 20,
+      "id": "wf_0c77a6f607a0ec70",
+      "name": "Ultimate Blog Content Author RAG AI Agent + Perplexity Research",
+      "discovery_score": 59,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 21,
+      "id": "wf_43833f0b8dad4c4d",
+      "name": "Google Maps FULL",
+      "discovery_score": 59,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 22,
+      "id": "wf_89548ed5faa238a1",
+      "name": "Hacker News to Video Template - AlexK1919",
+      "discovery_score": 58,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 0,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 23,
+      "id": "wf_9404d62bd653a6b8",
+      "name": "Hacker News to Video Template - AlexK1919",
+      "discovery_score": 58,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 24,
+      "id": "wf_95be7622a9739221",
+      "name": "AI Powered SEO Blog Writer",
+      "discovery_score": 58,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 25,
+      "id": "wf_5f1923888df21a54",
+      "name": "GraphRAG with Neo4j | Second cerveau à partir d'une chaîne youtube",
+      "discovery_score": 58,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 26,
+      "id": "wf_912d0de80ea9e06d",
+      "name": "Convert RSS feeds into LinkedIn & X posts with GPT-4o & AI images & approval",
+      "discovery_score": 57,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 27,
+      "id": "wf_3858d0361c76ad03",
+      "name": "End-to-end Ai blog research and writer with Gemini AI, Supabase and Nano-Banana",
+      "discovery_score": 57,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 28,
+      "id": "wf_0211c6ef19598a76",
+      "name": "Build a website-powered customer support chatbot with Decodo, Pinecone and Gemini",
+      "discovery_score": 57,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 29,
+      "id": "wf_bd5f10e88ab49659",
+      "name": "Turn any website into an AI customer support chatbot (OpenAI + Pinecone)",
+      "discovery_score": 57,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 30,
+      "id": "wf_dcd00c5a0fffe000",
+      "name": "Promo seeker: Auto-find promo codes with SerpAPI, Gemini & Telegram",
+      "discovery_score": 57,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 31,
+      "id": "wf_310acfaae79f9632",
+      "name": "Automated stock analysis reports with technical & news sentiment using GPT-4o",
+      "discovery_score": 56,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 32,
+      "id": "wf_6337a6aab06d2b8a",
+      "name": "Scrape Google Maps by area & generate outreach messages for lead generation",
+      "discovery_score": 56,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 33,
+      "id": "wf_41103418ba8fff8a",
+      "name": "Automated Content Page Generator with AI, Tavily Research, and Supabase Storage",
+      "discovery_score": 56,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 34,
+      "id": "wf_661c09d51a140c6a",
+      "name": "Local Event Finder",
+      "discovery_score": 56,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 35,
+      "id": "wf_c6d867d19e03886a",
+      "name": "AI Retro Console Upload",
+      "discovery_score": 56,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "integration-rich",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 36,
+      "id": "wf_d18a0177ac277a21",
+      "name": "Filter cybersecurity news for your tech stack (OpenAI + Pinecone RAG)",
+      "discovery_score": 55,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 37,
+      "id": "wf_0b060e5d1184b4a5",
+      "name": "Ai website scraper & company intelligence",
+      "discovery_score": 55,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 38,
+      "id": "wf_cd4c6a14b86c1ecf",
+      "name": "[TEMPLATE] General Research & Tool-Use Agent for Animal Advocacy",
+      "discovery_score": 55,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 39,
+      "id": "wf_3b06a3971c163cc0",
+      "name": "Automated meeting prep with GPT-5 & Gemini research from calendar to Slack via Attio CRM",
+      "discovery_score": 53,
+      "primary_category": "productivity",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 40,
+      "id": "wf_4e0cf52e318fcf87",
+      "name": "Weekly financial markets report: Generate with Gemini AI for Telegram & Discord",
+      "discovery_score": 53,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 41,
+      "id": "wf_2c808b6cb36a7c93",
+      "name": "B2B Lead Enrichment - Attio CRM",
+      "discovery_score": 53,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 42,
+      "id": "wf_b19bb1180f353239",
+      "name": "AI videos with Sora 2 Cameos",
+      "discovery_score": 53,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 43,
+      "id": "wf_bbb16e630737be1d",
+      "name": "AI-powered lead generation with Apollo, GPT-4, and Telegram to database",
+      "discovery_score": 53,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 44,
+      "id": "wf_57d3f978e5ac53ec",
+      "name": "Write personalized cold emails from LinkedIn leads with Wiza",
+      "discovery_score": 53,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 45,
+      "id": "wf_e88d6abb31a52d27",
+      "name": "Generate Podcast Topic Ideas from RSS Feeds using Google Gemini AI, SerAPI, and Notion",
+      "discovery_score": 53,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 46,
+      "id": "wf_e1da68c369423702",
+      "name": "Lead-Generator-GMaps",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 47,
+      "id": "wf_372b63efa747de98",
+      "name": "EU sustainability news curation with RSS, GPT, Gmail, ElevenLabs & Telegram",
+      "discovery_score": 52,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 48,
+      "id": "wf_5c8aa032916494fa",
+      "name": "Create AI intelligence briefs from newsletters with Gemini, Slack, and Notion",
+      "discovery_score": 52,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 49,
+      "id": "wf_ee5fc1db40375dce",
+      "name": "AIAuto - Ultimate Human-in-the-Loop Content with Deeper Research v2",
+      "discovery_score": 51,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 50,
+      "id": "wf_c87a64d52951d5df",
+      "name": "WordPress blog generation with AI Research, Image Creation & Auto Publishing",
+      "discovery_score": 51,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 51,
+      "id": "wf_01df0943e26230de",
+      "name": "Content farming - : AI-powered blog automation for WordPress",
+      "discovery_score": 51,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 52,
+      "id": "wf_78cb8e8747249eed",
+      "name": "AI Real Estate Agent: End-to-End Ops Automation (Web, Data, Voice)",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 53,
+      "id": "wf_b25c8c83b2bc208e",
+      "name": "Extract & analyze competitor reviews with Firecrawl & GPT-4o mini for intelligence reports",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 54,
+      "id": "wf_56877b432065b8ce",
+      "name": "Full AI SDR",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 55,
+      "id": "wf_ef7d321593b7ddaa",
+      "name": "Research topics using AI agents with web search, verification, and report generation",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 56,
+      "id": "wf_a733b996ffc4018c",
+      "name": "Hacker news data webhook scraper",
+      "discovery_score": 51,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "rag-system",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 5,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 57,
+      "id": "wf_5ea6f98d68f02519",
+      "name": "Competitor Content Gap Analyzer: Automated Website Topic Mapping",
+      "discovery_score": 51,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 58,
+      "id": "wf_268c02e5ffd42ced",
+      "name": "AI-powered news monitoring & social post generator with OpenAI and Upload-Post",
+      "discovery_score": 51,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 59,
+      "id": "wf_19ddc38f6ab3c088",
+      "name": "Scrape Web Data with Bright Data, Google Gemini and MCP Automated AI Agent",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 60,
+      "id": "wf_79df8f56555c5848",
+      "name": "MailChimp_Automation",
+      "discovery_score": 50,
+      "primary_category": "marketing",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 61,
+      "id": "wf_c523de8750fb6be5",
+      "name": "AI Video & Voice Clone",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 62,
+      "id": "wf_22b79b8ac2c1e61f",
+      "name": "Hacker News Launch Tracker & Asana Task Manager (Show HN Intelligence)",
+      "discovery_score": 50,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "research-pipeline",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 63,
+      "id": "wf_d25c7acb2c664ba5",
+      "name": "Find hiring posts on Threads with Apify, AI filtering, and Telegram alerts",
+      "discovery_score": 50,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 64,
+      "id": "wf_f18b095922c28ae4",
+      "name": "3 Hackernews to AI Clone Videos",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 65,
+      "id": "wf_1b2fbb8a8ba2f3ad",
+      "name": "AI Avatar for Trending News",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 2,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 66,
+      "id": "wf_3ab9f58eb6663c89",
+      "name": "Generate & publish AI news avatar videos with HeyGen and Blotato",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 67,
+      "id": "wf_92bd2f2ed8227281",
+      "name": "Interview Orchestrator",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 68,
+      "id": "wf_ed401af95562b930",
+      "name": "AI-curated Indian marketing newsletter with RSS feeds and Gmail delivery",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 69,
+      "id": "wf_8e545403f69f61ea",
+      "name": "AI-Powered Online Tool Finder Utilizing GPT-4o and SerpAPI",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 70,
+      "id": "wf_d3ae70e06115b8b9",
+      "name": "Utilizing GPT-4o and SerpAPI to Identify Top End Products for Purchase",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 71,
+      "id": "wf_4982e9bcc993e212",
+      "name": "AI web researcher for sales",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 2,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 72,
+      "id": "wf_507acd2d27245ba2",
+      "name": "Automated company research & lead enrichment with GPT-4o and Google Sheets",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 73,
+      "id": "wf_b894bbeac81e009d",
+      "name": "Scheduled sheets manual update",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 4,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 74,
+      "id": "wf_979f7db2f9a8d6b0",
+      "name": "Flexible News Curator - Multi-Source Integration, AI Analysis, and Settable Channels",
+      "discovery_score": 49,
+      "primary_category": "research",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "research-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 75,
+      "id": "wf_aff1d65c50d111fb",
+      "name": "Main Flow - Human-in-the-Loop Content Automation Pro - with Deep Research",
+      "discovery_score": 49,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 76,
+      "id": "wf_5505bbb40b6f97b2",
+      "name": "Crawl websites & answer questions with GPT-5 nano and Google Sheets",
+      "discovery_score": 49,
+      "primary_category": "scraping-extraction",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 77,
+      "id": "wf_508caa03ef5448a8",
+      "name": "Create AI-driven social media posts and publish to all major platforms",
+      "discovery_score": 49,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 78,
+      "id": "wf_765a192adf940f80",
+      "name": "Generate YouTube thumbnails via Telegram using BrowserAct & Nano banana Pro",
+      "discovery_score": 49,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 79,
+      "id": "wf_b8b56a26a9bdabc5",
+      "name": "Create SEO blog posts with Gemini, DeepSeek and publish to WordPress",
+      "discovery_score": 49,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 80,
+      "id": "wf_90c2163cc78e11a6",
+      "name": "Smart Stock Trading Recommendations with GPT-4, TwelveData & NewsAPI Analysis",
+      "discovery_score": 49,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 81,
+      "id": "wf_b9ad6d71d25203c0",
+      "name": "AI-powered news update bot for Zalo using Gemini and RSS feeds",
+      "discovery_score": 49,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 82,
+      "id": "wf_77628692f6326f55",
+      "name": "Ghost Blog Automation - Full Agentic",
+      "discovery_score": 49,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 83,
+      "id": "wf_08c0699025188571",
+      "name": "multi-source scraping",
+      "discovery_score": 49,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "multi-integration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 84,
+      "id": "wf_d618e251f39694ed",
+      "name": "Automated 24/7 crypto news alerts to X, Telegram & Discord (Gemini powered)",
+      "discovery_score": 49,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 85,
+      "id": "wf_7b800e7ee275238c",
+      "name": "Forum pulse for Telegram: community monitoring with Gemini & Groq AI models",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 86,
+      "id": "wf_9289622799c9009f",
+      "name": "Parse & evaluate HR candidates with GPT-4.1 and LinkedIn data in CSV/XLSX",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 87,
+      "id": "wf_8488ed1285175d0f",
+      "name": "AI-powered Google Maps business scraper with enrichment & export to sheets",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 88,
+      "id": "wf_570e922f7bd2554b",
+      "name": "Generate research-backed blog articles from news with OpenAI, Tavily and Google Docs",
+      "discovery_score": 48,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 89,
+      "id": "wf_5d86324e2d8ebe26",
+      "name": "Backup export data via webhook",
+      "discovery_score": 48,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "rag-system",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 4,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 90,
+      "id": "wf_a9b59ec0eaa82c5b",
+      "name": "Customer Insights with Qdrant, Python and Information Extractor",
+      "discovery_score": 48,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "rag-system",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 2,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 91,
+      "id": "wf_14190e7489ad4be2",
+      "name": "Generate personalized cold email openers with website scraping using Claude & GPT-4",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 92,
+      "id": "wf_de301559d978cb3b",
+      "name": "LinkedIn content factory with OpenAI research & Replicate branded images",
+      "discovery_score": 48,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 93,
+      "id": "wf_de27fe02bea50ef3",
+      "name": "Generate blog articles from RSS feeds with AI review",
+      "discovery_score": 48,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 94,
+      "id": "wf_7062061f7f859206",
+      "name": "Automate blog-to-social media with GPT-4 for LinkedIn, X, and Reddit",
+      "discovery_score": 47,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 95,
+      "id": "wf_70644640d2d15f56",
+      "name": "Automated AI News Video Creation and Social Media Publishing With Postiz",
+      "discovery_score": 47,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 96,
+      "id": "wf_830d4518582c58c8",
+      "name": "Lead analysis & personalized email generation with OpenAI, Firecrawl & gotoHuman",
+      "discovery_score": 47,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 97,
+      "id": "wf_befe106e6589d445",
+      "name": "Open Deep Research - AI-Powered Autonomous Research Workflow",
+      "discovery_score": 47,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 0,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 98,
+      "id": "wf_ef1b85589a7c2dd2",
+      "name": "Open Deep Research - AI-Powered Autonomous Research Workflow",
+      "discovery_score": 47,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 99,
+      "id": "wf_53b0324439250dd2",
+      "name": "Dream 100 Research Agent",
+      "discovery_score": 47,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 100,
+      "id": "wf_a224a41b18c74296",
+      "name": "Automated Competitive Battlecard Generation with Real-Time Sales Intelligence",
+      "discovery_score": 46,
+      "primary_category": "research",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 101,
+      "id": "wf_03a92dca39244a2f",
+      "name": "From sitemap crawling to vector storage: Creating an efficient workflow for RAG",
+      "discovery_score": 46,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "rag-system",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 102,
+      "id": "wf_d33bc807dcfab655",
+      "name": "Automate RSS to Medium publishing with Groq, Gemini & Slack approval system",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 103,
+      "id": "wf_5c68f9c67bd9d25b",
+      "name": "RSS a linkedin con IA",
+      "discovery_score": 46,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 104,
+      "id": "wf_f71b571f8e1b2ed1",
+      "name": "Hyperpresonalized Outreach",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 105,
+      "id": "wf_b731941447bd7051",
+      "name": "Automate social media content planning with Llama 3.3 AI, trending topics & Google Suite",
+      "discovery_score": 46,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 106,
+      "id": "wf_d29725eb58104eb5",
+      "name": "Research-based article generator with OpenAI and web search for high SEO scores",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 107,
+      "id": "wf_475768ea7d6e8025",
+      "name": "Curate & post AI news to X, Bluesky, Threads & more via GPT-5 mini & Cue",
+      "discovery_score": 46,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 108,
+      "id": "wf_5ec5a82ba907dde1",
+      "name": "Research US regulations using AI agents with web search and report generation",
+      "discovery_score": 46,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 109,
+      "id": "wf_f7893d07cf849ced",
+      "name": "8-AI_RSS_InstagramPubbishing",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 110,
+      "id": "wf_0bc60784a4e9a2c5",
+      "name": "Autonomous AI crawler",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 5,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 111,
+      "id": "wf_1eb353a6a468fe01",
+      "name": "Supabase data filter spreadsheet",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 6,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 112,
+      "id": "wf_9d6d3ef09db135c1",
+      "name": "SEO Marketing Content Generator for AI and Engineering Education Services",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 113,
+      "id": "wf_da57dfd06d26f086",
+      "name": "AI Sonar-Pro Gold Market Tracker: Predict Prices from News and Economic Data",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 114,
+      "id": "wf_ed4bb2f51750b44f",
+      "name": "Precision prospecting: Automate LinkedIn lead gen with Bright Data",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 115,
+      "id": "wf_50e3636b4ca3177a",
+      "name": "Enrich and score leads with AI",
+      "discovery_score": 45,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 116,
+      "id": "wf_658531a15b515c9d",
+      "name": "Automated Google Business Reports with GPT Insights to Slack & Email",
+      "discovery_score": 45,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 117,
+      "id": "wf_46b7910037a1b6c9",
+      "name": "TOFU Sales Intelligence",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 118,
+      "id": "wf_507cfbc9c45bbc4d",
+      "name": "Get a daily cybersecurity news digest on Telegram and Slack with GPT-4",
+      "discovery_score": 45,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 119,
+      "id": "wf_8e561bc977d8080f",
+      "name": "Cloudflare Incident Monitoring & Alerting Workflow",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "monitoring-system",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 120,
+      "id": "wf_1aec5ff4b2ef1dc5",
+      "name": "Generate comprehensive client brief reports with Llama 3 AI & Google Workspace",
+      "discovery_score": 45,
+      "primary_category": "documents-files",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 121,
+      "id": "wf_33b7edd26bfe6fea",
+      "name": "AI Image Remix & Design Bot for Telegram with BrowserAct & Gemini",
+      "discovery_score": 45,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 122,
+      "id": "wf_c1ad06937c4a1546",
+      "name": "Generate visual resumes from Telegram inputs using Google Gemini & BrowserAct",
+      "discovery_score": 45,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 123,
+      "id": "wf_5c55297d36f19f8a",
+      "name": "Set up evaluations in n8n",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 124,
+      "id": "wf_abd538f311006c27",
+      "name": "Auto-generate Wordpress posts and social media updates With BrowserAct",
+      "discovery_score": 45,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 125,
+      "id": "wf_763a4647beb23593",
+      "name": "Automated BTC & ETH market analysis alerts for Discord & Telegram with Gemini AI",
+      "discovery_score": 45,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 126,
+      "id": "wf_c0aeeb828346279f",
+      "name": "AI industry trend monitor 24/7 across X, Gmail, and websites using GPT-5",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "integration-rich",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 127,
+      "id": "wf_eec835664cec42da",
+      "name": "0-template-blog-article-to-video-community-node",
+      "discovery_score": 45,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 128,
+      "id": "wf_e868358b3f55e729",
+      "name": "Automated Price Intelligence System using decodo",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 129,
+      "id": "wf_2c71daaeade76641",
+      "name": "RSS AI Summarizer",
+      "discovery_score": 45,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 130,
+      "id": "wf_802262d7172042a6",
+      "name": "Compare products and generate visual scorecards in Telegram using BrowserAct & Nano banana",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 131,
+      "id": "wf_e7610e9e6be94c23",
+      "name": "Reddit News Automation Pro - Multi-Platform Digest",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "monitoring-system",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 132,
+      "id": "wf_199f7eb8d685039d",
+      "name": "AI-Powered Lead Scraping w/APIFY Scraper, Gemini Filtring, to Google Sheets",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 133,
+      "id": "wf_d00fcbb5078555f2",
+      "name": "AI Daily Newsletter Summary",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 134,
+      "id": "wf_9ef446155310a39c",
+      "name": "Altcoin news to LinkedIn posts with DeepSeek AI & Google Sheets",
+      "discovery_score": 45,
+      "primary_category": "social-media",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 135,
+      "id": "wf_e67a6a48beec0273",
+      "name": "Human In The Loop",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 136,
+      "id": "wf_11303800e89ed4ec",
+      "name": "Create a human-like Evolution API WhatsApp agent with Redis, PostgreSQL and Gemini",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 137,
+      "id": "wf_483d21d668854f79",
+      "name": "Automate hotel pricing strategy with Q&A on WhatsApp using OpenAI Agent",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 138,
+      "id": "wf_18b006ee5aa5ba54",
+      "name": "Insight of Overspent time on the task",
+      "discovery_score": 44,
+      "primary_category": "productivity",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 139,
+      "id": "wf_abcdc03b59803538",
+      "name": "N8N automated Twitter reply bot workflow",
+      "discovery_score": 44,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "error-handling",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 140,
+      "id": "wf_745b0f28c2f70e92",
+      "name": "Automated Job Intelligence System using decodo",
+      "discovery_score": 44,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 141,
+      "id": "wf_528b5ba19abf559e",
+      "name": "Discover Hidden Website API Endpoints Using Regex and AI",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 142,
+      "id": "wf_6995802fabdf1a14",
+      "name": "Summarize Daily RSS Feeds with AI and Send to Slack with X Sharing",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 143,
+      "id": "wf_f8dd708316e29414",
+      "name": "Content Analysis using decodo",
+      "discovery_score": 44,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 144,
+      "id": "wf_82b16ff53216c386",
+      "name": "Template to extract PDFs",
+      "discovery_score": 44,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 145,
+      "id": "wf_a20b5c8b0f078a1f",
+      "name": "SEO Watchlist Monitor using decodo",
+      "discovery_score": 44,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 146,
+      "id": "wf_58a82484b1a2e234",
+      "name": "Send AI-curated weekly news digests with RSS, Vector DB & GPT-4o",
+      "discovery_score": 44,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 147,
+      "id": "wf_824ec1e62eefaff5",
+      "name": "Calendly Call Booked - Prospect Research Agent",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 148,
+      "id": "wf_93570ecd9f2be105",
+      "name": "PQL + Amplitude",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "integration-rich",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 149,
+      "id": "wf_d05d77418ebecff7",
+      "name": "Agent Milvus tool",
+      "discovery_score": 44,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "multi-integration",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 150,
+      "id": "wf_46f10f1442729f8c",
+      "name": "4-Zone HAS Automation Matrix with GPT-4 & Telegram",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "research-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    }
+  ]
+}

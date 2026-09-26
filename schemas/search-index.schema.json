@@ -1,0 +1,176 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "catalog/search-index.json",
+  "description": "Compact browse/filter/search index. One record per canonical workflow; full records live in catalog/workflows/<id.slice(3,5)>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "schema_version",
+    "count",
+    "workflows"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "workflows": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/record"
+      }
+    }
+  },
+  "definitions": {
+    "strs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "description",
+        "primary_category",
+        "secondary_categories",
+        "complexity",
+        "complexity_score",
+        "discovery_score",
+        "integrations",
+        "architecture",
+        "triggers",
+        "tags",
+        "discovery_signals",
+        "discovery_cautions",
+        "source_id",
+        "license_status",
+        "synthetic",
+        "redistributable",
+        "near_duplicate_group_id",
+        "near_duplicate_count",
+        "near_duplicate_representative",
+        "curation_status",
+        "featured",
+        "search_text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^wf_[0-9a-f]{16}$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 160
+        },
+        "primary_category": {
+          "type": "string"
+        },
+        "secondary_categories": {
+          "$ref": "#/definitions/strs"
+        },
+        "complexity": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "expert"
+          ]
+        },
+        "complexity_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "discovery_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "integrations": {
+          "$ref": "#/definitions/strs"
+        },
+        "architecture": {
+          "$ref": "#/definitions/strs"
+        },
+        "triggers": {
+          "$ref": "#/definitions/strs"
+        },
+        "tags": {
+          "$ref": "#/definitions/strs",
+          "description": "topic tags only; integrations/architecture/triggers have their own fields"
+        },
+        "discovery_signals": {
+          "$ref": "#/definitions/strs"
+        },
+        "discovery_cautions": {
+          "$ref": "#/definitions/strs"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "license_status": {
+          "enum": [
+            "declared",
+            "unclear",
+            "unknown"
+          ]
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "redistributable": {
+          "type": "boolean"
+        },
+        "near_duplicate_group_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "near_duplicate_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "group size; 0 when not in a group"
+        },
+        "near_duplicate_representative": {
+          "type": "boolean",
+          "description": "true for singletons and group representatives \u2014 filter on it to collapse variants"
+        },
+        "curation_status": {
+          "enum": [
+            null,
+            "featured",
+            "recommended",
+            "reference",
+            "experimental",
+            "archived"
+          ]
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "search_text": {
+          "type": "string",
+          "description": "normalized lowercase tokens: ASCII-folded name, category labels, upstream folder label"
+        }
+      }
+    }
+  }
+}

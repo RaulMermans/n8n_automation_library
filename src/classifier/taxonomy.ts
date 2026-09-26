@@ -47,6 +47,8 @@ interface CategoryRule {
   bases?: Record<string, number>;
   triggers?: Record<string, number>;
   text?: RegExp[];
+  /** bonus when the only services used are databases/spreadsheets and there are no HTTP calls (pure data movement), v1.1.0 */
+  dataStoreOnly?: number;
   /** multiplier applied only when choosing the PRIMARY category (default 1) */
   primaryWeight?: number;
 }
@@ -111,11 +113,12 @@ export const CATEGORY_RULES: Record<Exclude<CategoryId, 'other'>, CategoryRule> 
   },
   'data-analytics': {
     groups: { analytics: 3, database: 2, spreadsheet: 1.5 },
+    dataStoreOnly: 1.5,
     primaryWeight: 0.85,
     text: rx('analytics', 'reports?', 'reporting', 'dashboards?', 'kpis?', 'metrics', 'sql', 'etl', 'data pipeline', 'data sync', 'sync', 'aggregat\\w*', 'statistics', 'charts?', 'analy[sz](e|is|ing)', 'insights?'),
   },
   engineering: {
-    groups: { code_hosting: 3 },
+    groups: { code_hosting: 3, infra_messaging: 3 },
     arch: { 'code-execution': 0.5 },
     bases: { n8n: 1.5 },
     text: rx('code', 'developers?', 'pull requests?', 'prs?', 'commits?', 'bugs?', 'github issues?', 'repositor(y|ies)', 'jwt', 'testing', 'n8n workflows?', 'documentation', 'github', 'code review', 'release notes'),
@@ -154,6 +157,11 @@ export const CATEGORY_RULES: Record<Exclude<CategoryId, 'other'>, CategoryRule> 
   },
 };
 
+/** True when the workflow makes no HTTP calls and every external service it uses is a database/spreadsheet. */
+export function isDataStoreOnly(f: Features): boolean {
+  return f.metrics.http_nodes === 0 && f.integrations.length > 0 && f.integrations.every((i) => i.groups.includes('database') || i.groups.includes('spreadsheet'));
+}
+
 export interface CategoryResult {
   primary: CategoryId;
   secondary: CategoryId[];
@@ -191,6 +199,7 @@ export function scoreCategories(f: Features): CategoryResult {
     for (const [a, w] of Object.entries(r.arch ?? {})) if (arch.has(a)) s += w;
     for (const [b, w] of Object.entries(r.bases ?? {})) if (f.bases.has(b)) s += w;
     for (const [t, w] of Object.entries(r.triggers ?? {})) if (trig.has(t as any)) s += w;
+    if (r.dataStoreOnly && isDataStoreOnly(f)) s += r.dataStoreOnly;
     s += textScore(r.text, f.text);
     if (s > 0) scores[id] = Math.round(s * 100) / 100;
   }

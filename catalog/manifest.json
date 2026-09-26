@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.1.0",
+  "classifier_version": "1.1.0",
+  "discovery_version": "1.0.0",
+  "search_index_version": "1.0.0",
+  "counts": {
+    "workflows": 25018,
+    "redistributable": 14482,
+    "catalog_only": 10536,
+    "synthetic": 8744,
+    "near_duplicate_groups": 3310
+  },
+  "files": {
+    "search_index": "catalog/search-index.json",
+    "stats": "catalog/stats.json",
+    "shards": {
+      "path_template": "catalog/workflows/{shard}.json",
+      "shard_rule": "shard = id.slice(3, 5) (two hex chars after \"wf_\")",
+      "count": 256
+    },
+    "workflow_json": {
+      "path_template": "workflows/library/{shard}/{id}.json",
+      "rule": "only when redistributable; equals the entry's library_path"
+    },
+    "queues": [
+      "curation/queues/top-overall.json",
+      "curation/queues/ai-agents.json",
+      "curation/queues/rag.json",
+      "curation/queues/mcp.json",
+      "curation/queues/content-media.json",
+      "curation/queues/sales-lead-generation.json",
+      "curation/queues/research.json",
+      "curation/queues/data-analytics.json",
+      "curation/queues/engineering-devops.json",
+      "curation/queues/human-in-the-loop.json",
+      "curation/queues/advanced-expert.json"
+    ],
+    "reports": [
+      "reports/other-analysis.json"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "zie619",
+      "repository": "Zie619/n8n-workflows",
+      "url": "https://github.com/Zie619/n8n-workflows",
+      "commit": "94007c1445d9258a7da116646b79473e7c7c3282",
+      "license": "MIT",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/zie619.LICENSE",
+      "file_url_template": "https://github.com/Zie619/n8n-workflows/blob/94007c1445d9258a7da116646b79473e7c7c3282/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "enescingoz",
+      "repository": "enescingoz/awesome-n8n-templates",
+      "url": "https://github.com/enescingoz/awesome-n8n-templates",
+      "commit": "827110332c21cbe000ab13f6d292d5adb1f1f8db",
+      "license": "CC-BY-4.0",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/enescingoz.LICENSE",
+      "file_url_template": "https://github.com/enescingoz/awesome-n8n-templates/blob/827110332c21cbe000ab13f6d292d5adb1f1f8db/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "ker102",
+      "repository": "Ker102/n8n-workflows-36k",
+      "url": "https://github.com/Ker102/n8n-workflows-36k",
+      "commit": "673814a4631d6479a7f3137fa3a744a79298ca58",
+      "license": "Apache-2.0",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/ker102.LICENSE",
+      "file_url_template": "https://github.com/Ker102/n8n-workflows-36k/blob/673814a4631d6479a7f3137fa3a744a79298ca58/{path}",
+      "subsets": [
+        {
+          "path": "workflows/external/",
+          "license_status": "unclear",
+          "redistribute": false,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/synthetic/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": true
+        },
+        {
+          "path": "workflows/initial_megapack/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/ai-automation-lab/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/box-mcp-demos/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/pinecone-rag-kits/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/synapse-pro-ops/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        },
+        {
+          "path": "workflows/self-hosted-ai-starter/",
+          "license_status": "declared",
+          "redistribute": true,
+          "synthetic": false
+        }
+      ]
+    },
+    {
+      "source_id": "scrapernode",
+      "repository": "ScraperNode/awesome-n8n-templates",
+      "url": "https://github.com/ScraperNode/awesome-n8n-templates",
+      "commit": "d50bcb23f189aedb10315a3f119a40c3f61194f4",
+      "license": "MIT",
+      "license_status": "unclear",
+      "redistribute": false,
+      "license_file": "sources/licenses/scrapernode.LICENSE",
+      "file_url_template": "https://github.com/ScraperNode/awesome-n8n-templates/blob/d50bcb23f189aedb10315a3f119a40c3f61194f4/{path}",
+      "subsets": []
+    }
+  ],
+  "vocabularies": {
+    "categories": [
+      {
+        "id": "ai-agents",
+        "label": "AI Agents"
+      },
+      {
+        "id": "rag-knowledge",
+        "label": "RAG & Knowledge"
+      },
+      {
+        "id": "content-media",
+        "label": "Content & Media"
+      },
+      {
+        "id": "social-media",
+        "label": "Social Media"
+      },
+      {
+        "id": "marketing",
+        "label": "Marketing"
+      },
+      {
+        "id": "sales-lead-generation",
+        "label": "Sales & Lead Generation"
+      },
+      {
+        "id": "crm",
+        "label": "CRM"
+      },
+      {
+        "id": "customer-support",
+        "label": "Customer Support"
+      },
+      {
+        "id": "ecommerce",
+        "label": "Ecommerce"
+      },
+      {
+        "id": "finance",
+        "label": "Finance"
+      },
+      {
+        "id": "research",
+        "label": "Research"
+      },
+      {
+        "id": "scraping-extraction",
+        "label": "Scraping & Extraction"
+      },
+      {
+        "id": "data-analytics",
+        "label": "Data & Analytics"
+      },
+      {
+        "id": "engineering",
+        "label": "Engineering"
+      },
+      {
+        "id": "devops",
+        "label": "DevOps"
+      },
+      {
+        "id": "monitoring-alerts",
+        "label": "Monitoring & Alerts"
+      },
+      {
+        "id": "documents-files",
+        "label": "Documents & Files"
+      },
+      {
+        "id": "productivity",
+        "label": "Productivity"
+      },
+      {
+        "id": "operations",
+        "label": "Operations"
+      },
+      {
+        "id": "communication",
+        "label": "Communication"
+      },
+      {
+        "id": "other",
+        "label": "Other"
+      }
+    ],
+    "complexity": [
+      "beginner",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "triggers": [
+      "manual",
+      "webhook",
+      "schedule",
+      "email",
+      "form",
+      "chat",
+      "messaging",
+      "database",
+      "file",
+      "app-event",
+      "workflow",
+      "mcp",
+      "other"
+    ],
+    "architecture": [
+      "ai-agent",
+      "llm",
+      "rag",
+      "vector-database",
+      "embeddings",
+      "memory",
+      "tool-calling",
+      "mcp",
+      "sub-workflows",
+      "human-in-the-loop",
+      "database",
+      "scraping",
+      "api-orchestration",
+      "scheduled-automation",
+      "event-driven",
+      "content-generation",
+      "multimodal",
+      "code-execution"
+    ],
+    "license_status": [
+      "declared",
+      "unclear",
+      "unknown"
+    ],
+    "discovery_signals": [
+      {
+        "id": "agentic",
+        "weight": 10
+      },
+      {
+        "id": "rag-system",
+        "weight": 10
+      },
+      {
+        "id": "mcp-enabled",
+        "weight": 8
+      },
+      {
+        "id": "human-in-the-loop",
+        "weight": 7
+      },
+      {
+        "id": "tool-rich",
+        "weight": 6
+      },
+      {
+        "id": "tool-calling",
+        "weight": 3
+      },
+      {
+        "id": "memory-enabled",
+        "weight": 5
+      },
+      {
+        "id": "reusable-pattern",
+        "weight": 5
+      },
+      {
+        "id": "multi-stage",
+        "weight": 5
+      },
+      {
+        "id": "integration-rich",
+        "weight": 6
+      },
+      {
+        "id": "multi-integration",
+        "weight": 3
+      },
+      {
+        "id": "database-backed",
+        "weight": 3
+      },
+      {
+        "id": "advanced-api-orchestration",
+        "weight": 4
+      },
+      {
+        "id": "error-handling",
+        "weight": 4
+      },
+      {
+        "id": "content-pipeline",
+        "weight": 4
+      },
+      {
+        "id": "sales-pipeline",
+        "weight": 4
+      },
+      {
+        "id": "research-pipeline",
+        "weight": 4
+      },
+      {
+        "id": "monitoring-system",
+        "weight": 4
+      },
+      {
+        "id": "multi-channel",
+        "weight": 3
+      },
+      {
+        "id": "multimodal",
+        "weight": 3
+      },
+      {
+        "id": "documented",
+        "weight": 5
+      },
+      {
+        "id": "described",
+        "weight": 3
+      }
+    ],
+    "discovery_cautions": [
+      {
+        "id": "synthetic",
+        "penalty": 25
+      },
+      {
+        "id": "mostly-unconnected",
+        "penalty": 30
+      },
+      {
+        "id": "very-small",
+        "penalty": 20
+      },
+      {
+        "id": "near-duplicate",
+        "penalty": 10
+      },
+      {
+        "id": "generic-name",
+        "penalty": 8
+      },
+      {
+        "id": "unusually-large",
+        "penalty": 8
+      },
+      {
+        "id": "sparse-metadata",
+        "penalty": 5
+      },
+      {
+        "id": "catalog-only",
+        "penalty": 3
+      }
+    ],
+    "discovery_complexity_band": {
+      "beginner": 0,
+      "intermediate": 6,
+      "advanced": 12,
+      "expert": 10
+    },
+    "curation_status": [
+      "featured",
+      "recommended",
+      "reference",
+      "experimental",
+      "archived"
+    ]
+  }
+}

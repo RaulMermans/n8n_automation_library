@@ -123,7 +123,9 @@ const GROUP_PAIRS = [
   ...G('ecommerce', 'shopify woocommerce magento2 gumroad paddle lemonsqueezy bigcommerce ebay etsy'),
   ...G('finance', 'stripe paypal quickbooks xero wise invoiceninja chargebee coinbase binance plaid freshbooks zohobooks mollie'),
   ...G('support', 'zendesk freshdesk intercom helpscout crisp gorgias servicenow zammad'),
-  ...G('productivity', 'notion trello asana clickup jira linear mondaycom todoist googletasks googlecalendar microsofttodo basecamp coda wrike taiga dart googlekeep easyredmine'),
+  ...G('productivity', 'notion trello asana clickup jira linear mondaycom todoist googletasks googlecalendar microsofttodo basecamp coda wrike taiga dart googlekeep easyredmine clockify toggl harvest raindrop wekan beeminder'),
+  // v1.1.0: message-queue / IoT infrastructure (evidence: reports/other-analysis.json)
+  ...G('infra_messaging', 'mqtt amqp kafka rabbitmq awssns awssqs'),
   ...G('scheduling', 'googlecalendar calendly cal acuityscheduling zoom googlemeet'),
   ...G('code_hosting', 'github gitlab bitbucket git jira linear'),
   ...G('devops', 'github gitlab bitbucket git jenkins circleci travisci netlify vercel docker kubernetes awslambda cloudflare ssh ftp n8napi'),

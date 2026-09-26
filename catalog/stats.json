@@ -1,6 +1,7 @@
 {
-  "schema_version": "1.0.0",
-  "classifier_version": "1.0.0",
+  "schema_version": "1.1.0",
+  "classifier_version": "1.1.0",
+  "discovery_version": "1.0.0",
   "totals": {
     "files_discovered": 48107,
     "valid_workflows": 48099,
@@ -11,9 +12,11 @@
     "cross_source_duplicate_groups": 12,
     "near_duplicate_logic_groups": 3310,
     "workflows_in_near_duplicate_groups": 8366,
+    "near_duplicate_variants_suppressed": 5056,
     "in_library": 14482,
     "catalog_only": 10536,
-    "synthetic": 8744
+    "synthetic": 8744,
+    "curated": 0
   },
   "invalid_by_reason": {
     "invalid_json": 8
@@ -69,9 +72,9 @@
     "unclear": 10536
   },
   "by_primary_category": {
-    "ai-agents": 6093,
+    "ai-agents": 6071,
     "rag-knowledge": 525,
-    "content-media": 1552,
+    "content-media": 1551,
     "social-media": 566,
     "marketing": 318,
     "sales-lead-generation": 541,
@@ -81,32 +84,32 @@
     "finance": 464,
     "research": 254,
     "scraping-extraction": 949,
-    "data-analytics": 2692,
-    "engineering": 1012,
-    "devops": 508,
-    "monitoring-alerts": 602,
-    "documents-files": 1049,
-    "productivity": 1248,
-    "operations": 191,
-    "communication": 1811,
-    "other": 2463
+    "data-analytics": 2991,
+    "engineering": 1070,
+    "devops": 505,
+    "monitoring-alerts": 597,
+    "documents-files": 1025,
+    "productivity": 1282,
+    "operations": 190,
+    "communication": 1808,
+    "other": 2131
   },
   "by_category_including_secondary": {
     "ai-agents": 11387,
     "communication": 11355,
-    "data-analytics": 4704,
-    "productivity": 3018,
+    "data-analytics": 5015,
+    "productivity": 3072,
     "documents-files": 2546,
-    "other": 2463,
+    "engineering": 2249,
     "content-media": 2212,
-    "engineering": 2179,
+    "other": 2131,
     "devops": 1734,
-    "operations": 1380,
+    "operations": 1379,
     "ecommerce": 1342,
     "crm": 1297,
     "scraping-extraction": 1209,
     "monitoring-alerts": 1062,
-    "sales-lead-generation": 1031,
+    "sales-lead-generation": 1030,
     "social-media": 1001,
     "marketing": 891,
     "finance": 685,
@@ -778,5 +781,155 @@
     "invoice-processing": 158,
     "linkedin": 154,
     "pinecone": 150
+  },
+  "discovery": {
+    "score_bands": {
+      "00-9": 15915,
+      "10-19": 3095,
+      "20-29": 2781,
+      "30-39": 1663,
+      "40-49": 907,
+      "50-59": 454,
+      "60-69": 173,
+      "70-79": 25,
+      "80-89": 5,
+      "90-100": 0
+    },
+    "percentiles": {
+      "p10": 0,
+      "p25": 0,
+      "p50": 0,
+      "p75": 19,
+      "p90": 33,
+      "p99": 58,
+      "max": 84
+    },
+    "median_non_synthetic": 12,
+    "median_synthetic": 0,
+    "by_signal": {
+      "documented": 12458,
+      "agentic": 11064,
+      "described": 10099,
+      "integration-rich": 9573,
+      "multi-integration": 8510,
+      "database-backed": 7315,
+      "multi-stage": 6219,
+      "error-handling": 3287,
+      "advanced-api-orchestration": 2619,
+      "reusable-pattern": 2584,
+      "multi-channel": 2343,
+      "sales-pipeline": 1703,
+      "content-pipeline": 1412,
+      "tool-calling": 1380,
+      "memory-enabled": 1223,
+      "tool-rich": 930,
+      "research-pipeline": 775,
+      "monitoring-system": 710,
+      "multimodal": 617,
+      "human-in-the-loop": 550,
+      "rag-system": 506,
+      "mcp-enabled": 482
+    },
+    "by_caution": {
+      "catalog-only": 10536,
+      "sparse-metadata": 9841,
+      "synthetic": 8744,
+      "near-duplicate": 5056,
+      "generic-name": 2485,
+      "very-small": 735,
+      "mostly-unconnected": 476,
+      "unusually-large": 21
+    }
+  },
+  "queues": {
+    "top-overall": {
+      "size": 250,
+      "eligible_total": 10113,
+      "suppressed_near_duplicates": 5056,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 224
+    },
+    "ai-agents": {
+      "size": 200,
+      "eligible_total": 3455,
+      "suppressed_near_duplicates": 489,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 181
+    },
+    "rag": {
+      "size": 150,
+      "eligible_total": 456,
+      "suppressed_near_duplicates": 126,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 131
+    },
+    "mcp": {
+      "size": 100,
+      "eligible_total": 441,
+      "suppressed_near_duplicates": 41,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 95
+    },
+    "content-media": {
+      "size": 150,
+      "eligible_total": 2010,
+      "suppressed_near_duplicates": 537,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 135
+    },
+    "sales-lead-generation": {
+      "size": 150,
+      "eligible_total": 1208,
+      "suppressed_near_duplicates": 483,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 144
+    },
+    "research": {
+      "size": 150,
+      "eligible_total": 1362,
+      "suppressed_near_duplicates": 328,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 140
+    },
+    "data-analytics": {
+      "size": 150,
+      "eligible_total": 1471,
+      "suppressed_near_duplicates": 517,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 136
+    },
+    "engineering-devops": {
+      "size": 150,
+      "eligible_total": 1450,
+      "suppressed_near_duplicates": 757,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 144
+    },
+    "human-in-the-loop": {
+      "size": 100,
+      "eligible_total": 413,
+      "suppressed_near_duplicates": 129,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 89
+    },
+    "advanced-expert": {
+      "size": 150,
+      "eligible_total": 2046,
+      "suppressed_near_duplicates": 361,
+      "synthetic_in_queue": 0,
+      "catalog_only_in_queue": 135
+    }
+  },
+  "artifacts": {
+    "search_index_bytes": 22357791,
+    "search_index_gzip_bytes": 2611338,
+    "search_index_bytes_per_workflow": 894,
+    "shards": 256,
+    "shard_bytes_total": 61823872,
+    "largest_shard": {
+      "shard": "42",
+      "count": 124,
+      "bytes": 301255
+    }
   }
 }

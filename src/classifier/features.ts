@@ -30,6 +30,8 @@ export interface Features {
   groupCounts: Record<string, number>; // how many distinct integrations fall in each group
   bases: Set<string>; // node base names (e.g. "agent", "httpRequest") for rule checks
   architecture: string[];
+  /** explicit error handling: stopAndError / errorTrigger nodes or a node with an error output branch */
+  errorHandling: boolean;
   text: { name: string; description: string; notes: string };
 }
 
@@ -87,6 +89,7 @@ export function extractFeatures({ workflow, name, description }: ClassifyInput):
   };
   let hitl = false;
   let llmNode = false;
+  let errorHandling = false;
   let multimodalParam = false;
   let scrapeParam = false;
 
@@ -104,6 +107,7 @@ export function extractFeatures({ workflow, name, description }: ClassifyInput):
     const p = n.parameters ?? {};
     const groups = info.integration ? groupsOf(info.integration) : [];
 
+    if (info.base === 'stopAndError' || info.base === 'errorTrigger' || n.onError === 'continueErrorOutput') errorHandling = true;
     if (info.isTrigger) { m.triggers++; triggers.add(triggerType(info)); }
     if (info.isTool) m.tool_nodes++;
     if (info.isCommunity) m.community_nodes++;
@@ -193,6 +197,7 @@ export function extractFeatures({ workflow, name, description }: ClassifyInput):
     groupCounts,
     bases,
     architecture: ARCH_ORDER.filter((a) => arch.has(a)),
+    errorHandling,
     text,
   };
 }

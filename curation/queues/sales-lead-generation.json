@@ -1,0 +1,3677 @@
+{
+  "queue": "sales-lead-generation",
+  "title": "Sales, lead generation & CRM",
+  "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
+  "rule": "category sales-lead-generation, crm or marketing",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "ordering": "discovery score desc, complexity score desc, id asc",
+  "limit": 150,
+  "eligible_total": 1208,
+  "suppressed_near_duplicates": 483,
+  "candidates": [
+    {
+      "rank": 1,
+      "id": "wf_81990b70977dffbe",
+      "name": "Automate HighLevel CRM with GPT-5, knowledge retrieval & document context",
+      "discovery_score": 84,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 2,
+      "id": "wf_5010fb4c867d66de",
+      "name": "Analyze publicly available information about individuals using AI",
+      "discovery_score": 71,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 3,
+      "id": "wf_9690ed2f797485b2",
+      "name": "Generate product-aware B2B leads and outreach emails with Gemini, Pinecone and Gmail",
+      "discovery_score": 64,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "error-handling",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 4,
+      "id": "wf_b086341e2ae6b42e",
+      "name": "AI Lead Enrichment & Outreach Automation for B2B Real Estate (Apify + Relevance + OpenAI + Google Sheets)",
+      "discovery_score": 64,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 5,
+      "id": "wf_334197af7f152c2a",
+      "name": "Automate lead intelligence & outreach with GPT-4o, LinkedIn, HubSpot & Outlook",
+      "discovery_score": 64,
+      "primary_category": "sales-lead-generation",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 6,
+      "id": "wf_a32e766849dccc1d",
+      "name": "pipedrive mcp",
+      "discovery_score": 64,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 7,
+      "id": "wf_018d19bbb69a50ea",
+      "name": "Automated Blog writer with social media promotion agent",
+      "discovery_score": 61,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 8,
+      "id": "wf_fdf21f1db0d8e696",
+      "name": "Enrich Monday.com leads & draft personalized emails with Explorium MCP and GPT-4.1",
+      "discovery_score": 61,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 9,
+      "id": "wf_4abcada4ed52a9dd",
+      "name": "AI-powered HighLevel CRM automation with GPT and MCP for contact and task management",
+      "discovery_score": 61,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-integration",
+        "database-backed",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 10,
+      "id": "wf_7609eb0633cefad9",
+      "name": "Manage Streak CRM via WhatsApp using GPT‑4.1 and Gemini",
+      "discovery_score": 60,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 11,
+      "id": "wf_44d20e5e96254801",
+      "name": "Create AI-powered social media content for LinkedIn & Facebook with image generation & human approval",
+      "discovery_score": 59,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 12,
+      "id": "wf_43833f0b8dad4c4d",
+      "name": "Google Maps FULL",
+      "discovery_score": 59,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 13,
+      "id": "wf_e7f81d3b6703d9db",
+      "name": "Predict customer churn with AI analysis of HubSpot and Google Sheets data",
+      "discovery_score": 58,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 14,
+      "id": "wf_5a90b1b67f15a45b",
+      "name": "Personalized B2B cold email sequence with GPT-4 + Gmail auto-reply detection",
+      "discovery_score": 57,
+      "primary_category": "monitoring-alerts",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "monitoring-system",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 15,
+      "id": "wf_15b7c9ebb69cf283",
+      "name": "Hubspot calendar webhook create",
+      "discovery_score": 57,
+      "primary_category": "productivity",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 3,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 16,
+      "id": "wf_d38667488a15cceb",
+      "name": "Automate new customer onboarding with HubSpot, Google Calendar, and AI-powered Gmail",
+      "discovery_score": 57,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 17,
+      "id": "wf_6337a6aab06d2b8a",
+      "name": "Scrape Google Maps by area & generate outreach messages for lead generation",
+      "discovery_score": 56,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 18,
+      "id": "wf_7129695e5f366ae1",
+      "name": "Smart Lead Outreach with Explorium MCP Using Google Sheets and Telegram1",
+      "discovery_score": 56,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 19,
+      "id": "wf_fc4c15be130eb005",
+      "name": "Smart Customer Retention & Win-Back GPT-4o System",
+      "discovery_score": 55,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "human-in-the-loop",
+        "tool-rich",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 20,
+      "id": "wf_e5c689fd4badc66d",
+      "name": "Outbound Agent",
+      "discovery_score": 55,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 21,
+      "id": "wf_7f2345e4e456ea58",
+      "name": "Smart Event Follow-Up & Networking Assistant",
+      "discovery_score": 54,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 22,
+      "id": "wf_2c808b6cb36a7c93",
+      "name": "B2B Lead Enrichment - Attio CRM",
+      "discovery_score": 53,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 23,
+      "id": "wf_bbb16e630737be1d",
+      "name": "AI-powered lead generation with Apollo, GPT-4, and Telegram to database",
+      "discovery_score": 53,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 24,
+      "id": "wf_57d3f978e5ac53ec",
+      "name": "Write personalized cold emails from LinkedIn leads with Wiza",
+      "discovery_score": 53,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 25,
+      "id": "wf_79e1e38c13e0cc04",
+      "name": "Generate AI-written newsletter and assets to HubSpot contacts and SharePoint",
+      "discovery_score": 52,
+      "primary_category": "crm",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 26,
+      "id": "wf_f233f3b0a8612557",
+      "name": "SEO Blog Generator with GPT-4o, Perplexity, and Telegram Integration",
+      "discovery_score": 52,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 27,
+      "id": "wf_dfa548651ea1dff6",
+      "name": "ZohoMCP",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 28,
+      "id": "wf_3c9bf3505b119e3e",
+      "name": "Online Marketing Weekly Report",
+      "discovery_score": 51,
+      "primary_category": "marketing",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 29,
+      "id": "wf_068a4e8e41972830",
+      "name": "AI WhatsApp Translator + Voice Transcriber with HubSpot Integration",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 30,
+      "id": "wf_f8d4e20b3df28cfd",
+      "name": "Convert Reddit business pain points to LinkedIn posts with AI and Seedream",
+      "discovery_score": 51,
+      "primary_category": "social-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 31,
+      "id": "wf_78cb8e8747249eed",
+      "name": "AI Real Estate Agent: End-to-End Ops Automation (Web, Data, Voice)",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 32,
+      "id": "wf_ab954585b904c729",
+      "name": "Research Agent",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 33,
+      "id": "wf_79df8f56555c5848",
+      "name": "MailChimp_Automation",
+      "discovery_score": 50,
+      "primary_category": "marketing",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 34,
+      "id": "wf_efa7949c18d950d8",
+      "name": "Automated B2B Lead Management and AI Outreach",
+      "discovery_score": 50,
+      "primary_category": "data-analytics",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 35,
+      "id": "wf_49db42264c1bae46",
+      "name": "Inbound Agent copy",
+      "discovery_score": 50,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 36,
+      "id": "wf_bbb6f728ac794e63",
+      "name": "Qualify & route leads with GPT-4o, Clearbit, HubSpot CRM & Slack alerts",
+      "discovery_score": 50,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 37,
+      "id": "wf_ff249da778e66cf5",
+      "name": "AI Meeting Task Manager - Extract Action Items from Google Meet Notes to CRM",
+      "discovery_score": 50,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 38,
+      "id": "wf_03fbe1bbb68ad366",
+      "name": "Telegram bot for capturing CRM contacts",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 39,
+      "id": "wf_e5ab24abf18126de",
+      "name": "AI-powered lead enrichment with Bright Data MCP and Google Sheets",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 40,
+      "id": "wf_1aaaa4cfcc8502b8",
+      "name": "Automate End-of-Day Report Generation from ClickUp and GoHighLevel to Slack, Email, and Google Drive",
+      "discovery_score": 50,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 41,
+      "id": "wf_78fea7a8d5af847b",
+      "name": "Generate sales emails based on business events with Explorium MCP & Slack",
+      "discovery_score": 50,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 42,
+      "id": "wf_ed401af95562b930",
+      "name": "AI-curated Indian marketing newsletter with RSS feeds and Gmail delivery",
+      "discovery_score": 50,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 43,
+      "id": "wf_375a84df3140fa4c",
+      "name": "YouTube lead generation: Turn comments into enriched prospects with Apify and Gemini AI",
+      "discovery_score": 49,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 44,
+      "id": "wf_b8b56a26a9bdabc5",
+      "name": "Create SEO blog posts with Gemini, DeepSeek and publish to WordPress",
+      "discovery_score": 49,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 45,
+      "id": "wf_733cb97214183024",
+      "name": "Generate personalized sales outreach with GPT across LinkedIn, Email & WhatsApp",
+      "discovery_score": 49,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 46,
+      "id": "wf_8488ed1285175d0f",
+      "name": "AI-powered Google Maps business scraper with enrichment & export to sheets",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 47,
+      "id": "wf_14190e7489ad4be2",
+      "name": "Generate personalized cold email openers with website scraping using Claude & GPT-4",
+      "discovery_score": 48,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 48,
+      "id": "wf_27924e28b78a1b4d",
+      "name": "Dynamic Hubspot lead routing with GPT-4 and Airtable sales team distribution",
+      "discovery_score": 48,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 49,
+      "id": "wf_bf1a8b66eee7aabc",
+      "name": "AI-powered customer feedback analysis & routing for Gmail, Zendesk, Slack & Pipedrive",
+      "discovery_score": 48,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 50,
+      "id": "wf_745473a51c1ab442",
+      "name": "Automate video ads with NanoBanana, Seedream 4, ChatGPT Image and Veo 3 - VIDE",
+      "discovery_score": 47,
+      "primary_category": "content-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 51,
+      "id": "wf_830d4518582c58c8",
+      "name": "Lead analysis & personalized email generation with OpenAI, Firecrawl & gotoHuman",
+      "discovery_score": 47,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 52,
+      "id": "wf_4c5905423da5a1a1",
+      "name": "Generate brand marketing shorts with GPT-4, FAL AI & ElevenLabs for social media",
+      "discovery_score": 47,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 53,
+      "id": "wf_a13d727bdeb47bf3",
+      "name": "Automate support ticket classification & routing from HubSpot to Jira with GPT",
+      "discovery_score": 47,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 54,
+      "id": "wf_211ca2d750dd4d38",
+      "name": "AI email reply based on HubSpot data + Slack approval",
+      "discovery_score": 47,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 55,
+      "id": "wf_4b637ee31fcd9e1f",
+      "name": "Generate personalized email to stakeholder",
+      "discovery_score": 47,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 56,
+      "id": "wf_6093e1c66d321e09",
+      "name": "Qualify real estate leads via SMS with GPT-4o, Twilio, and Google Sheets",
+      "discovery_score": 47,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 57,
+      "id": "wf_10bdfe8120efb4d1",
+      "name": "AI Lead Enrichment, Qualification and Follow-Up",
+      "discovery_score": 46,
+      "primary_category": "productivity",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 58,
+      "id": "wf_f71b571f8e1b2ed1",
+      "name": "Hyperpresonalized Outreach",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 59,
+      "id": "wf_ed4bb2f51750b44f",
+      "name": "Precision prospecting: Automate LinkedIn lead gen with Bright Data",
+      "discovery_score": 46,
+      "primary_category": "scraping-extraction",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 60,
+      "id": "wf_d5291d2046e5b680",
+      "name": "2025 Nov - Quality Assurance: review newsletter before sending to subscribers (LLM Judge)",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 61,
+      "id": "wf_50e3636b4ca3177a",
+      "name": "Enrich and score leads with AI",
+      "discovery_score": 45,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 62,
+      "id": "wf_46b7910037a1b6c9",
+      "name": "TOFU Sales Intelligence",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 63,
+      "id": "wf_5b66eb2d34705d17",
+      "name": "AI-Powered Customer Feedback Analysis & Response System",
+      "discovery_score": 45,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 64,
+      "id": "wf_ecb5906a5c599fde",
+      "name": "Qualify mortgage leads and collect documents with Gemini, Gmail, Drive, Telegram, and Supabase",
+      "discovery_score": 45,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 65,
+      "id": "wf_b267cad0292c8a4a",
+      "name": "Personalized email outreach with LinkedIn & Crunchbase data and Gemini AI review",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 66,
+      "id": "wf_528a15203bd7df70",
+      "name": "AI-powered client onboarding with Jotform, Asana, Slack, and HubSpot",
+      "discovery_score": 45,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 67,
+      "id": "wf_b7ff0a5802df1b93",
+      "name": "Search business prospects with natural language using Claude AI and Explorium MCP",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "memory-enabled",
+        "multi-integration",
+        "sales-pipeline",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 68,
+      "id": "wf_ba5d083f31bf77e0",
+      "name": "Workflow Patterns & Boilerplate for Scaling up",
+      "discovery_score": 44,
+      "primary_category": "sales-lead-generation",
+      "complexity": "expert",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "sales-pipeline",
+        "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 69,
+      "id": "wf_45d6641ade95b4b0",
+      "name": "Event Registration with Auto-Enrichment Intelligence TEMPLATE",
+      "discovery_score": 44,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 70,
+      "id": "wf_40be0bfa9030c0ca",
+      "name": "Generate social media campaign images with Mistral AI & Pollinations.ai",
+      "discovery_score": 44,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 71,
+      "id": "wf_ac963343631b859b",
+      "name": "Automated LinkedIn lead enrichment pipeline using Apollo.io & Google Sheets",
+      "discovery_score": 44,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 72,
+      "id": "wf_d88433fa92bb709c",
+      "name": "Sale-Leads-Jina-to-Gmail",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 73,
+      "id": "wf_1a2172c12017fcd6",
+      "name": "Generate AI blog posts with human review using SE Ranking and Claude",
+      "discovery_score": 44,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "human-in-the-loop",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 74,
+      "id": "wf_9e0d6f11838bcc90",
+      "name": "Cold Lead Reviver",
+      "discovery_score": 44,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 75,
+      "id": "wf_8a1e63b893f48cf0",
+      "name": "Patient Pre-Check-in Health Card",
+      "discovery_score": 44,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 76,
+      "id": "wf_a20b5c8b0f078a1f",
+      "name": "SEO Watchlist Monitor using decodo",
+      "discovery_score": 44,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 77,
+      "id": "wf_93570ecd9f2be105",
+      "name": "PQL + Amplitude",
+      "discovery_score": 44,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "integration-rich",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 78,
+      "id": "wf_b09510ebc1374b58",
+      "name": "Capture and score multi-channel leads with GPT-4, Gmail and Google Sheets",
+      "discovery_score": 43,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "monitoring-system",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 79,
+      "id": "wf_954b1ad024cb9d54",
+      "name": "Daily Multi-Website Analytics Reports with OpenAI Processing to Email and Slack",
+      "discovery_score": 43,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 80,
+      "id": "wf_65373f1e935b0c46",
+      "name": "Product Pictures Generations",
+      "discovery_score": 43,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 81,
+      "id": "wf_92a80fe49823fdae",
+      "name": "HDW CRM Enrichment",
+      "discovery_score": 43,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 82,
+      "id": "wf_7c449e1af661a8f7",
+      "name": "Find new creators and lookalikes using influencers.club and add them to Hubspot",
+      "discovery_score": 43,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 83,
+      "id": "wf_b5d206192a3c2a61",
+      "name": "Discover daily business opportunities with Google Gemini, Sheets and Telegram",
+      "discovery_score": 43,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 84,
+      "id": "wf_044cdb424b04dbb9",
+      "name": "Automated Lead Capture, AI Qualification & Personalized Audio Follow-up with ElevenLabs",
+      "discovery_score": 43,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "sales-pipeline",
+        "multi-channel",
+        "multimodal",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 85,
+      "id": "wf_964cd315bb7a1639",
+      "name": "Automate lead qualification with AI voice calls using GPT-3.5, Notion and Vapi",
+      "discovery_score": 43,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 86,
+      "id": "wf_7cbea2db60b66184",
+      "name": "Monitor HubSpot deal risk with OpenAI scoring and Slack alerts",
+      "discovery_score": 43,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "monitoring-system",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 87,
+      "id": "wf_5ed86ec7d4314e78",
+      "name": "Lead gen create webhook from code",
+      "discovery_score": 43,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 3,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 88,
+      "id": "wf_91694607b0a94548",
+      "name": "Interior Design Client Evaluation template",
+      "discovery_score": 43,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 89,
+      "id": "wf_be4f79a9bbbe0209",
+      "name": "Telegram AI Bot: Extract TikTok and LinkedIn Data with Dumpling AI",
+      "discovery_score": 43,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 90,
+      "id": "wf_f3019fa38f06e688",
+      "name": "Find creators among saas customers on Hubspot and tailor outreach with Gmail and SendGrid",
+      "discovery_score": 43,
+      "primary_category": "marketing",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 91,
+      "id": "wf_9a2d6490ce004058",
+      "name": "Extract sales leads from Google Jobs, LinkedIn & Indeed with GPT-4o and Apify",
+      "discovery_score": 42,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 92,
+      "id": "wf_6b4a1f207201dbab",
+      "name": "Comprehensive SEO Audit with GPT-4 Specialists using Analytics, Search Console & PageSpeed",
+      "discovery_score": 42,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 93,
+      "id": "wf_b805ba06b068a234",
+      "name": "AI SDR — Fully Automated Cold Outreach with Scoring and Follow-ups",
+      "discovery_score": 42,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 94,
+      "id": "wf_902ce8a7aae1027b",
+      "name": "Churn Guardian system alert",
+      "discovery_score": 42,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 95,
+      "id": "wf_e033c4ea5cd0dc33",
+      "name": "GPT5-Pro-Powered Smart Customer Journey Routing and Real-Time Data Sync",
+      "discovery_score": 42,
+      "primary_category": "marketing",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 96,
+      "id": "wf_8f8e216626903bbb",
+      "name": "LinkedIn lead personalization with Google Drive, Apify & AI",
+      "discovery_score": 42,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 97,
+      "id": "wf_eb7c07efa9aa3d82",
+      "name": "Build a Prospecting List with LeadIQ and Save It to Airtable CRM",
+      "discovery_score": 42,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 98,
+      "id": "wf_dbfbdbf76d8343b2",
+      "name": "Create data-driven SEO content briefs with AI analysis of SERP data using Bright Data",
+      "discovery_score": 42,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 99,
+      "id": "wf_7a7d53a2da146a99",
+      "name": "Send AI revenue forecast alerts from HubSpot via Gmail, Slack and Sheets",
+      "discovery_score": 42,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 100,
+      "id": "wf_06a7b4f4cfbfe219",
+      "name": "LeadChat Booker — conversational lead capture that schedules",
+      "discovery_score": 42,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 101,
+      "id": "wf_ad2098f27ec1abf9",
+      "name": "Summarize calls & notify teams via HubSpot, Slack, Email, WhatsApp",
+      "discovery_score": 42,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 102,
+      "id": "wf_f7ff26cdd15d6988",
+      "name": "Qualify and email literary agents with GPT‑4.1, Gmail and Google Sheets",
+      "discovery_score": 41,
+      "primary_category": "data-analytics",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 103,
+      "id": "wf_8f7c8240f2170461",
+      "name": "Generate ADs Carrosuseles",
+      "discovery_score": 41,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 104,
+      "id": "wf_d021ed1262ad3226",
+      "name": "generate ads from images",
+      "discovery_score": 41,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 105,
+      "id": "wf_168fc89af410df10",
+      "name": "No Show / Missed Demo Follow Up",
+      "discovery_score": 41,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 106,
+      "id": "wf_b7096176994e272b",
+      "name": "09 - Lead Profile Enhancer",
+      "discovery_score": 41,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 107,
+      "id": "wf_3e0bc69666a88e59",
+      "name": "Guerrilla Marketing Campaign Plan Generator (using Swarm Intelligence)",
+      "discovery_score": 41,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 108,
+      "id": "wf_24ea8daae77b0771",
+      "name": "Copy ofAutomate Weekly Marketing Summary Deck with Claude AI, GoMarble MCP & Google Slides",
+      "discovery_score": 41,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-integration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 109,
+      "id": "wf_93ae5acba65dfd3c",
+      "name": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports",
+      "discovery_score": 41,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 0,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 110,
+      "id": "wf_e43376ee50f9837c",
+      "name": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports",
+      "discovery_score": 41,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 111,
+      "id": "wf_3791ae9512b71c43",
+      "name": "AI_Ranking_Checker",
+      "discovery_score": 41,
+      "primary_category": "research",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 112,
+      "id": "wf_9b485d323a7581a5",
+      "name": "AI-Powered Personalized Newsletter Generation and Approval System",
+      "discovery_score": 41,
+      "primary_category": "marketing",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "integration-rich",
+        "content-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 113,
+      "id": "wf_e6e24dc288b8a177",
+      "name": "Automated Twitter brand promotion with Anthropic Claude AI & Google Sheets reporting",
+      "discovery_score": 40,
+      "primary_category": "social-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 114,
+      "id": "wf_c48b4dfab96b39a9",
+      "name": "Lead Qualification",
+      "discovery_score": 40,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 115,
+      "id": "wf_e2cb9aee42e8e3fa",
+      "name": "AI Customer Call Analyzer — Voice to Insights to CRM with GPT-4",
+      "discovery_score": 40,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 116,
+      "id": "wf_768df5d45bc55563",
+      "name": "Enrich HubSpot Companies: Firmographics, tech & AI-powered custom attributes",
+      "discovery_score": 40,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 117,
+      "id": "wf_48afc3d383722dd2",
+      "name": "Multi-platform UAE real estate lead generation with GPT-4 analysis",
+      "discovery_score": 40,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 118,
+      "id": "wf_b126d61d996e7083",
+      "name": "Re-engage dormant leads with AI emails and trigger detection",
+      "discovery_score": 40,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 119,
+      "id": "wf_fd1f808d9c409fc9",
+      "name": "Automated LinkedIn lead generation & AI personalized outreach with Apollo & Instantly",
+      "discovery_score": 40,
+      "primary_category": "scraping-extraction",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 120,
+      "id": "wf_2752fd29a2a78c39",
+      "name": "AI-Powered HubSpot Lead Re-Engagement Workflow",
+      "discovery_score": 40,
+      "primary_category": "crm",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 121,
+      "id": "wf_99c29ed97476e28a",
+      "name": "Guest Post Automation",
+      "discovery_score": 40,
+      "primary_category": "content-media",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 122,
+      "id": "wf_04db810def44742e",
+      "name": "Automate B2B lead research from Google Sheets to Airtable With BrowserAct",
+      "discovery_score": 40,
+      "primary_category": "scraping-extraction",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 123,
+      "id": "wf_b3296ec7b4cf7700",
+      "name": "AI-Powered Blog Post Generator",
+      "discovery_score": 40,
+      "primary_category": "content-media",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-integration",
+        "content-pipeline",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 124,
+      "id": "wf_96abadad139c707e",
+      "name": "Automate YouTube SEO and Cross-Platform Promotion",
+      "discovery_score": 39,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 125,
+      "id": "wf_36083cddaa18cfc3",
+      "name": "AI-Driven Campaign Email Automation",
+      "discovery_score": 39,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 126,
+      "id": "wf_13d9f2a2a5eac960",
+      "name": "Scrape LinkedIn B2B leads with Apify and GPT-4 and approve emails in Sheets",
+      "discovery_score": 39,
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 127,
+      "id": "wf_cc9802854aa8b0bb",
+      "name": "AI sales agent — fully automated email handling & lead scoring system",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 128,
+      "id": "wf_8dba796c07f2d0ea",
+      "name": "Online Marketing Weekly Report",
+      "discovery_score": 39,
+      "primary_category": "marketing",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 2,
+      "source_id": "zie619",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 129,
+      "id": "wf_e706aa8259d16a92",
+      "name": "Create AI-generated meta ad campaigns from product URLs with OpenAI & Firecrawl",
+      "discovery_score": 39,
+      "primary_category": "marketing",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 130,
+      "id": "wf_35f52d90b213bec0",
+      "name": "Qualify & enrich leads with GPT-4 and LinkedIn data for intelligent routing",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 131,
+      "id": "wf_80e872b51e92ab3e",
+      "name": "Detect keyword cannibalization with GPT-4o and Google Search Console",
+      "discovery_score": 39,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 132,
+      "id": "wf_4b80c98757501ebc",
+      "name": "Monitor agency profitability with Facebook Ads, Shopify, Stripe, Clockify, Google Sheets, Slack and Gemini",
+      "discovery_score": 39,
+      "primary_category": "ecommerce",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 133,
+      "id": "wf_286b4423bbbf2d4d",
+      "name": "AI-Powered Outreach & Follow-Up Automation (GPT-4o + Gmail + Google Sheets)",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 134,
+      "id": "wf_6deab14b3c06a8b5",
+      "name": "Extract local business contacts with Google Sheets, SerpAPI, Apify & GPT-4o",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 135,
+      "id": "wf_15b1ccee7ee3f989",
+      "name": "Product + AI Image Asset Creator - Meta Ads, Email, Social with fal.ai & Placid",
+      "discovery_score": 39,
+      "primary_category": "marketing",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 136,
+      "id": "wf_58ecc91d78f61a7c",
+      "name": "Deal Conversion Probability Predictor with AI Behavioral Scoring",
+      "discovery_score": 39,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 137,
+      "id": "wf_c7b5432f5e140e03",
+      "name": "Sales Rep Performance Tracker",
+      "discovery_score": 39,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 138,
+      "id": "wf_82dafe65ad30abe6",
+      "name": "Webhook Workflow",
+      "discovery_score": 39,
+      "primary_category": "crm",
+      "complexity": "advanced",
+      "signals": [
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "generic-name"
+      ],
+      "near_duplicate_count": 2,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 139,
+      "id": "wf_141462d7469d9192",
+      "name": "scraping article on keyword",
+      "discovery_score": 39,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 140,
+      "id": "wf_64146893a7011d08",
+      "name": "HDW Lead Geländewagen",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "tool-calling",
+        "multi-stage",
+        "multi-integration",
+        "error-handling",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 2,
+      "source_id": "ker102",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 141,
+      "id": "wf_e5ab079a52a7872a",
+      "name": "Backlink Monitoring & SEO Intelligence with SE Ranking + OpenAI GPT-4.1-mini",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 142,
+      "id": "wf_37b3f8c31e450220",
+      "name": "Automated BBB Lead Generation with BrowserAct",
+      "discovery_score": 39,
+      "primary_category": "scraping-extraction",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 143,
+      "id": "wf_b089364a5092d924",
+      "name": "Slack+Bitly URL Generator",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "error-handling",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 144,
+      "id": "wf_7cf819f98877a829",
+      "name": "Convert inbound lead data from Webhook to AI-qualified Asana tasks",
+      "discovery_score": 39,
+      "primary_category": "monitoring-alerts",
+      "complexity": "intermediate",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 145,
+      "id": "wf_8be60bc36b356f0a",
+      "name": "Automate Client Onboarding with GPT-4o, GoHighLevel, Google Drive, Slack, and Gmail",
+      "discovery_score": 39,
+      "primary_category": "crm",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 146,
+      "id": "wf_e3b13e0831b75f86",
+      "name": "TEMPLATE - Create Synthetic Content by Prospect ID",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "intermediate",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "content-pipeline",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 147,
+      "id": "wf_0186ebe3064e6787",
+      "name": "31 Monitor Sales Pipeline Metrics",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 148,
+      "id": "wf_9fde7098000767d5",
+      "name": "Generate and send MadKudu Account Brief into Outreach",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 149,
+      "id": "wf_e99c4eac69ba8939",
+      "name": "Manage GoHighLevel CRM with conversational AI assistant and GPT-4o",
+      "discovery_score": 39,
+      "primary_category": "ai-agents",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-integration",
+        "sales-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 150,
+      "id": "wf_ed560810760483fe",
+      "name": "Lead qualification and scoring with Jotform, Gemini AI, and Slack",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "intermediate",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    }
+  ]
+}

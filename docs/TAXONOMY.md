@@ -1,6 +1,6 @@
 # Taxonomy & classification rules
 
-Classifier version **1.0.0**. Everything below is implemented in `src/classifier/` and is fully
+Classifier version **1.1.0** (changelog at the end). Everything below is implemented in `src/classifier/` and is fully
 deterministic: no LLM, no network, no randomness. Same workflow JSON + same name/description ⇒ identical output.
 
 Inputs to the classifier:
@@ -38,7 +38,7 @@ Each node `type` is split into package and base name (`@n8n/n8n-nodes-langchain`
 **Service groups** (used only by rules below — an integration can be in several):
 `llm`, `vector_db`, `database`, `spreadsheet`, `messaging`, `email`, `email_marketing`, `crm`, `sales_enrichment`, `marketing`,
 `social`, `cms`, `media_ai`, `ecommerce`, `finance`, `support`, `productivity`, `scheduling`, `code_hosting`, `devops`,
-`monitoring`, `files`, `documents`, `scraping`, `search`, `analytics`, `forms`, `hr`. Membership lists are in `vocabulary.ts`.
+`monitoring`, `files`, `documents`, `scraping`, `search`, `analytics`, `forms`, `hr`, `infra_messaging` (1.1.0). Membership lists are in `vocabulary.ts`.
 
 ---
 
@@ -127,6 +127,8 @@ score(category) =   Σ weight(service group present)        e.g. crm group → C
                   + Σ weight(specific node type present)   e.g. errorTrigger → Monitoring & Alerts +3.5
                   + Σ weight(trigger class present)        e.g. messaging trigger → Communication +1.5
                   + min(4, Σ keyword hits)                  name ×2 · description ×1.5 · sticky notes ×0.5
+                  + data-store-only bonus (Data & Analytics only, 1.1.0): +1.5 when the workflow makes no HTTP
+                    calls and every service it uses is a database or spreadsheet
 ```
 
 * Each keyword pattern counts once, in the strongest field it appears in. A match directly preceded by
@@ -192,3 +194,25 @@ Lowercase kebab-case, de-duplicated, sorted. Sources:
 1. Edit `vocabulary.ts` / `features.ts` / `taxonomy.ts`.
 2. Bump `CLASSIFIER_VERSION` in `src/classifier/index.ts`.
 3. `npm test && npm run build && npm run validate`, then review the diff of `catalog/stats.json`.
+
+---
+
+## Changelog
+
+### 1.1.0 (Sprint 2)
+
+Driven by `reports/other-analysis.json`; the goal was fewer *avoidable* `other` results without false categories.
+
+| Change | Evidence |
+|---|---|
+| Data & Analytics: +1.5 when the only services are databases/spreadsheets and there are no HTTP calls | ~380 `other` workflows were pure Sheets/Airtable/DB data movement scoring just below the threshold |
+| New group `infra_messaging` (MQTT, AMQP, Kafka, RabbitMQ, AWS SNS/SQS) → Engineering +3 | ~50 IoT / message-queue workflows had no category signal |
+| `productivity` group += Clockify, Toggl, Harvest, Raindrop, Wekan, Beeminder | time-tracking / personal-tool workflows had no group |
+| New feature `errorHandling` (stopAndError, errorTrigger, `onError: continueErrorOutput`) | used by the discovery score only; no category effect |
+
+Rejected during evaluation: adding generic words ("sheets", "rows", "records", "csv") to Data & Analytics, and raising
+the spreadsheet group weight. Both moved 1,400–2,300 workflows *out of correct categories* (Sheets used as a log inside
+agent workflows), so they were reverted.
+
+Result: 402 primary categories changed (332 out of `other`, 2,463 → 2,131). About 70 boundary moves between categories,
+mostly into Data & Analytics.

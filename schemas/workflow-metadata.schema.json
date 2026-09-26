@@ -1,136 +1,640 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/RaulMermans/n8n_automation_library/schemas/workflow-metadata.schema.json",
-  "title": "Canonical workflow metadata (one entry of catalog/workflows.json → workflows[])",
-  "description": "Schema version 1.0.0. Machine classification lives under `classification`; human judgement lives only under `curation`.",
+  "title": "Canonical workflow metadata (one value of catalog/workflows/<xx>.json \u2192 workflows)",
+  "description": "Schema version 1.1.0. classification = what it is; classification.complexity_* = how complex; discovery = how promising to inspect (machine, NOT quality); curation = human judgement only.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "name_origin", "description", "source", "library_path", "classification", "integrations", "triggers", "metrics", "provenance", "curation"],
+  "required": [
+    "id",
+    "name",
+    "name_origin",
+    "description",
+    "source",
+    "library_path",
+    "classification",
+    "discovery",
+    "integrations",
+    "triggers",
+    "metrics",
+    "provenance",
+    "near_duplicate",
+    "curation"
+  ],
   "definitions": {
     "category": {
-      "enum": ["ai-agents", "rag-knowledge", "content-media", "social-media", "marketing", "sales-lead-generation", "crm", "customer-support", "ecommerce", "finance", "research", "scraping-extraction", "data-analytics", "engineering", "devops", "monitoring-alerts", "documents-files", "productivity", "operations", "communication", "other"]
+      "enum": [
+        "ai-agents",
+        "rag-knowledge",
+        "content-media",
+        "social-media",
+        "marketing",
+        "sales-lead-generation",
+        "crm",
+        "customer-support",
+        "ecommerce",
+        "finance",
+        "research",
+        "scraping-extraction",
+        "data-analytics",
+        "engineering",
+        "devops",
+        "monitoring-alerts",
+        "documents-files",
+        "productivity",
+        "operations",
+        "communication",
+        "other"
+      ]
     },
     "architecture": {
-      "enum": ["ai-agent", "llm", "rag", "vector-database", "embeddings", "memory", "tool-calling", "mcp", "sub-workflows", "human-in-the-loop", "database", "scraping", "api-orchestration", "scheduled-automation", "event-driven", "content-generation", "multimodal", "code-execution"]
+      "enum": [
+        "ai-agent",
+        "llm",
+        "rag",
+        "vector-database",
+        "embeddings",
+        "memory",
+        "tool-calling",
+        "mcp",
+        "sub-workflows",
+        "human-in-the-loop",
+        "database",
+        "scraping",
+        "api-orchestration",
+        "scheduled-automation",
+        "event-driven",
+        "content-generation",
+        "multimodal",
+        "code-execution"
+      ]
     },
     "trigger": {
-      "enum": ["manual", "webhook", "schedule", "email", "form", "chat", "messaging", "database", "file", "app-event", "workflow", "mcp", "other"]
+      "enum": [
+        "manual",
+        "webhook",
+        "schedule",
+        "email",
+        "form",
+        "chat",
+        "messaging",
+        "database",
+        "file",
+        "app-event",
+        "workflow",
+        "mcp",
+        "other"
+      ]
     },
-    "licenseStatus": { "enum": ["declared", "unclear", "unknown"] },
-    "count": { "type": "integer", "minimum": 0 },
-    "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
-    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+    "licenseStatus": {
+      "enum": [
+        "declared",
+        "unclear",
+        "unknown"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "signal": {
+      "enum": [
+        "agentic",
+        "rag-system",
+        "mcp-enabled",
+        "human-in-the-loop",
+        "tool-rich",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "content-pipeline",
+        "sales-pipeline",
+        "research-pipeline",
+        "monitoring-system",
+        "multi-channel",
+        "multimodal",
+        "documented",
+        "described"
+      ]
+    },
+    "caution": {
+      "enum": [
+        "synthetic",
+        "mostly-unconnected",
+        "very-small",
+        "near-duplicate",
+        "generic-name",
+        "unusually-large",
+        "sparse-metadata",
+        "catalog-only"
+      ]
+    }
   },
   "properties": {
-    "id": { "type": "string", "pattern": "^wf_[0-9a-f]{16}$", "description": "wf_ + first 16 hex chars of content_hash. Stable across re-ingestion." },
-    "name": { "type": "string", "minLength": 1, "maxLength": 200 },
-    "name_origin": { "enum": ["workflow", "sidecar", "filename"], "description": "Where the name came from: the JSON `name`, a sidecar README heading, or the file path." },
-    "description": { "type": ["string", "null"], "maxLength": 400 },
+    "id": {
+      "type": "string",
+      "pattern": "^wf_[0-9a-f]{16}$",
+      "description": "wf_ + first 16 hex chars of content_hash. Stable across re-ingestion."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "name_origin": {
+      "enum": [
+        "workflow",
+        "sidecar",
+        "filename"
+      ],
+      "description": "Where the name came from: the JSON `name`, a sidecar README heading, or the file path."
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 400
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,
       "description": "The representative SOURCE WORKFLOW this canonical entry was built from.",
-      "required": ["source_id", "repository", "path", "filename", "url", "n8n_template_url", "commit", "license", "license_status", "upstream_license", "redistributable", "synthetic", "subset", "upstream_category", "ingested_at"],
+      "required": [
+        "source_id",
+        "repository",
+        "path",
+        "filename",
+        "url",
+        "n8n_template_url",
+        "commit",
+        "license",
+        "license_status",
+        "upstream_license",
+        "redistributable",
+        "synthetic",
+        "subset",
+        "upstream_category",
+        "ingested_at"
+      ],
       "properties": {
-        "source_id": { "$ref": "#/definitions/slug" },
-        "repository": { "type": ["string", "null"] },
-        "path": { "type": "string", "minLength": 1 },
-        "filename": { "type": "string", "minLength": 1 },
-        "url": { "type": ["string", "null"], "format": "uri" },
-        "n8n_template_url": { "type": ["string", "null"] },
-        "commit": { "type": ["string", "null"], "pattern": "^[0-9a-f]{40}$" },
-        "license": { "type": ["string", "null"], "description": "SPDX id of the source repository's declared license." },
-        "license_status": { "$ref": "#/definitions/licenseStatus" },
-        "upstream_license": { "type": ["string", "null"], "description": "License of the upstream project a subset was imported from, when documented." },
-        "redistributable": { "type": "boolean", "description": "true → JSON copied to library_path; false → catalog + provenance only." },
-        "synthetic": { "type": "boolean", "description": "Upstream documents the file as machine-generated." },
-        "subset": { "type": ["string", "null"] },
-        "upstream_category": { "type": ["string", "null"], "description": "The source's own folder/category label (informational, not used by the classifier)." },
-        "ingested_at": { "type": "string", "format": "date-time" }
+        "source_id": {
+          "$ref": "#/definitions/slug"
+        },
+        "repository": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "n8n_template_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "commit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "SPDX id of the source repository's declared license."
+        },
+        "license_status": {
+          "$ref": "#/definitions/licenseStatus"
+        },
+        "upstream_license": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "License of the upstream project a subset was imported from, when documented."
+        },
+        "redistributable": {
+          "type": "boolean",
+          "description": "true \u2192 JSON copied to library_path; false \u2192 catalog + provenance only."
+        },
+        "synthetic": {
+          "type": "boolean",
+          "description": "Upstream documents the file as machine-generated."
+        },
+        "subset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upstream_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The source's own folder/category label (informational, not used by the classifier)."
+        },
+        "ingested_at": {
+          "type": "string",
+          "format": "date-time"
+        }
       }
     },
-    "library_path": { "type": ["string", "null"], "pattern": "^workflows/library/[0-9a-f]{2}/wf_[0-9a-f]{16}\\.json$" },
+    "library_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^workflows/library/[0-9a-f]{2}/wf_[0-9a-f]{16}\\.json$"
+    },
     "classification": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["primary_category", "secondary_categories", "category_scores", "complexity", "complexity_score", "complexity_breakdown", "tags", "architecture", "classifier_version"],
+      "required": [
+        "primary_category",
+        "secondary_categories",
+        "category_scores",
+        "complexity",
+        "complexity_score",
+        "complexity_breakdown",
+        "tags",
+        "architecture",
+        "classifier_version"
+      ],
       "properties": {
-        "primary_category": { "$ref": "#/definitions/category" },
-        "secondary_categories": { "type": "array", "maxItems": 3, "uniqueItems": true, "items": { "$ref": "#/definitions/category" } },
-        "category_scores": { "type": "object", "propertyNames": { "$ref": "#/definitions/category" }, "additionalProperties": { "type": "number", "minimum": 0 } },
-        "complexity": { "enum": ["beginner", "intermediate", "advanced", "expert"] },
-        "complexity_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "primary_category": {
+          "$ref": "#/definitions/category"
+        },
+        "secondary_categories": {
+          "type": "array",
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/category"
+          }
+        },
+        "category_scores": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/definitions/category"
+          },
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "complexity": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "expert"
+          ]
+        },
+        "complexity_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
         "complexity_breakdown": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["structural", "integration", "logic", "architecture"],
+          "required": [
+            "structural",
+            "integration",
+            "logic",
+            "architecture"
+          ],
           "properties": {
-            "structural": { "type": "number", "minimum": 0, "maximum": 25 },
-            "integration": { "type": "number", "minimum": 0, "maximum": 25 },
-            "logic": { "type": "number", "minimum": 0, "maximum": 20 },
-            "architecture": { "type": "number", "minimum": 0, "maximum": 30 }
+            "structural": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 25
+            },
+            "integration": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 25
+            },
+            "logic": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "architecture": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 30
+            }
           }
         },
-        "tags": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/slug" } },
-        "architecture": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/architecture" } },
-        "classifier_version": { "type": "string" }
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/slug"
+          }
+        },
+        "architecture": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/architecture"
+          }
+        },
+        "classifier_version": {
+          "type": "string"
+        }
       }
     },
-    "integrations": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
-    "triggers": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/trigger" } },
+    "discovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "signals",
+        "cautions",
+        "version"
+      ],
+      "description": "Machine-generated inspection priority. NOT a quality score (see docs/DISCOVERY.md).",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "signals": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/signal"
+          }
+        },
+        "cautions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/caution"
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "integrations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "triggers": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/trigger"
+      }
+    },
     "metrics": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["nodes", "sticky_notes", "connections", "triggers", "branches", "integrations", "ai_nodes", "code_nodes", "http_nodes", "database_nodes", "vector_store_nodes", "subworkflow_nodes", "tool_nodes", "community_nodes", "loop_nodes", "distinct_node_types"],
+      "required": [
+        "nodes",
+        "sticky_notes",
+        "connections",
+        "triggers",
+        "branches",
+        "integrations",
+        "ai_nodes",
+        "code_nodes",
+        "http_nodes",
+        "database_nodes",
+        "vector_store_nodes",
+        "subworkflow_nodes",
+        "tool_nodes",
+        "community_nodes",
+        "loop_nodes",
+        "distinct_node_types"
+      ],
       "properties": {
-        "nodes": { "type": "integer", "minimum": 1, "description": "Functional nodes; sticky notes excluded." },
-        "sticky_notes": { "$ref": "#/definitions/count" },
-        "connections": { "$ref": "#/definitions/count" },
-        "triggers": { "$ref": "#/definitions/count" },
-        "branches": { "$ref": "#/definitions/count" },
-        "integrations": { "$ref": "#/definitions/count" },
-        "ai_nodes": { "$ref": "#/definitions/count" },
-        "code_nodes": { "$ref": "#/definitions/count" },
-        "http_nodes": { "$ref": "#/definitions/count" },
-        "database_nodes": { "$ref": "#/definitions/count" },
-        "vector_store_nodes": { "$ref": "#/definitions/count" },
-        "subworkflow_nodes": { "$ref": "#/definitions/count" },
-        "tool_nodes": { "$ref": "#/definitions/count" },
-        "community_nodes": { "$ref": "#/definitions/count" },
-        "loop_nodes": { "$ref": "#/definitions/count" },
-        "distinct_node_types": { "$ref": "#/definitions/count" }
+        "nodes": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Functional nodes; sticky notes excluded."
+        },
+        "sticky_notes": {
+          "$ref": "#/definitions/count"
+        },
+        "connections": {
+          "$ref": "#/definitions/count"
+        },
+        "triggers": {
+          "$ref": "#/definitions/count"
+        },
+        "branches": {
+          "$ref": "#/definitions/count"
+        },
+        "integrations": {
+          "$ref": "#/definitions/count"
+        },
+        "ai_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "code_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "http_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "database_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "vector_store_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "subworkflow_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "tool_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "community_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "loop_nodes": {
+          "$ref": "#/definitions/count"
+        },
+        "distinct_node_types": {
+          "$ref": "#/definitions/count"
+        }
       }
     },
     "provenance": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["content_hash", "logic_hash", "duplicate_count", "duplicate_sources"],
+      "required": [
+        "content_hash",
+        "logic_hash",
+        "duplicate_count",
+        "duplicate_sources"
+      ],
       "properties": {
-        "content_hash": { "$ref": "#/definitions/hash", "description": "sha256 of the key-sorted, whitespace-free JSON. Exact-duplicate key." },
-        "logic_hash": { "$ref": "#/definitions/hash", "description": "Near-duplicate signal (executable logic only). Not used for consolidation." },
-        "duplicate_count": { "$ref": "#/definitions/count" },
+        "content_hash": {
+          "$ref": "#/definitions/hash",
+          "description": "sha256 of the key-sorted, whitespace-free JSON. Exact-duplicate key."
+        },
+        "logic_hash": {
+          "$ref": "#/definitions/hash",
+          "description": "Near-duplicate signal (executable logic only). Not used for consolidation."
+        },
+        "duplicate_count": {
+          "$ref": "#/definitions/count"
+        },
         "duplicate_sources": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["source_id", "path"],
-            "properties": { "source_id": { "$ref": "#/definitions/slug" }, "path": { "type": "string" } }
+            "required": [
+              "source_id",
+              "path"
+            ],
+            "properties": {
+              "source_id": {
+                "$ref": "#/definitions/slug"
+              },
+              "path": {
+                "type": "string"
+              }
+            }
           }
         }
       }
     },
+    "near_duplicate": {
+      "description": "null unless the workflow shares its logic_hash with other canonical workflows. Never merged.",
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group_id",
+            "count",
+            "representative_id",
+            "is_representative",
+            "variant_ids"
+          ],
+          "properties": {
+            "group_id": {
+              "type": "string",
+              "pattern": "^nd_[0-9a-f]{12}$"
+            },
+            "count": {
+              "type": "integer",
+              "minimum": 2
+            },
+            "representative_id": {
+              "type": "string",
+              "pattern": "^wf_[0-9a-f]{16}$"
+            },
+            "is_representative": {
+              "type": "boolean"
+            },
+            "variant_ids": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^wf_[0-9a-f]{16}$"
+              }
+            }
+          }
+        }
+      ]
+    },
     "curation": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Human curation only — never machine generated. Edited via curation/curation.json.",
-      "required": ["status", "quality_score", "featured", "why_saved", "notes"],
+      "description": "Human curation only \u2014 never machine generated. Edited via curation/curation.json.",
+      "required": [
+        "status",
+        "quality_score",
+        "featured",
+        "why_saved",
+        "notes"
+      ],
       "properties": {
-        "status": { "enum": [null, "featured", "recommended", "reference", "experimental", "archived"] },
-        "quality_score": { "type": ["number", "null"], "minimum": 0, "maximum": 10 },
-        "featured": { "type": "boolean" },
-        "why_saved": { "type": ["string", "null"] },
-        "notes": { "type": ["string", "null"] }
+        "status": {
+          "enum": [
+            null,
+            "featured",
+            "recommended",
+            "reference",
+            "experimental",
+            "archived"
+          ]
+        },
+        "quality_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "why_saved": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     }
   }

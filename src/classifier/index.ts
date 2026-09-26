@@ -2,7 +2,7 @@ import { extractFeatures, type ClassifyInput, type Features } from './features.j
 import { scoreCategories, scoreComplexity, buildTags, MIN_SCORE, type CategoryId, type Complexity } from './taxonomy.js';
 
 /** Bump when rules change so catalog consumers can tell classifications apart. */
-export const CLASSIFIER_VERSION = '1.0.0';
+export const CLASSIFIER_VERSION = '1.1.0';
 
 export interface Classification {
   primary_category: CategoryId;
@@ -19,6 +19,8 @@ export interface Classification {
 export interface ClassifyResult {
   features: Features;
   classification: Classification;
+  /** all raw category scores (incl. non-qualifying) — used for analysis reports, not written to the catalog */
+  rawCategoryScores: Partial<Record<CategoryId, number>>;
 }
 
 /** Pure, deterministic: same workflow + name/description → identical output. No I/O, no network. */
@@ -28,6 +30,7 @@ export function classifyWorkflow(input: ClassifyInput & { synthetic?: boolean })
   const cx = scoreComplexity(features);
   return {
     features,
+    rawCategoryScores: cat.scores,
     classification: {
       primary_category: cat.primary,
       secondary_categories: cat.secondary,

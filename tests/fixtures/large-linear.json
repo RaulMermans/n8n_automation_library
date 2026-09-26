@@ -1,0 +1,1536 @@
+{
+  "name": "Normalize fields step by step",
+  "nodes": [
+    {
+      "id": "start",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-0",
+      "name": "Set 0",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-1",
+      "name": "Set 1",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-2",
+      "name": "Set 2",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-3",
+      "name": "Set 3",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-4",
+      "name": "Set 4",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-5",
+      "name": "Set 5",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-6",
+      "name": "Set 6",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-7",
+      "name": "Set 7",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-8",
+      "name": "Set 8",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-9",
+      "name": "Set 9",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-10",
+      "name": "Set 10",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-11",
+      "name": "Set 11",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-12",
+      "name": "Set 12",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-13",
+      "name": "Set 13",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-14",
+      "name": "Set 14",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-15",
+      "name": "Set 15",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-16",
+      "name": "Set 16",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-17",
+      "name": "Set 17",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-18",
+      "name": "Set 18",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-19",
+      "name": "Set 19",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-20",
+      "name": "Set 20",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-21",
+      "name": "Set 21",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-22",
+      "name": "Set 22",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-23",
+      "name": "Set 23",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-24",
+      "name": "Set 24",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-25",
+      "name": "Set 25",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-26",
+      "name": "Set 26",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-27",
+      "name": "Set 27",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-28",
+      "name": "Set 28",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-29",
+      "name": "Set 29",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-30",
+      "name": "Set 30",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-31",
+      "name": "Set 31",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-32",
+      "name": "Set 32",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-33",
+      "name": "Set 33",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-34",
+      "name": "Set 34",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-35",
+      "name": "Set 35",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-36",
+      "name": "Set 36",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-37",
+      "name": "Set 37",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-38",
+      "name": "Set 38",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-39",
+      "name": "Set 39",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-40",
+      "name": "Set 40",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-41",
+      "name": "Set 41",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-42",
+      "name": "Set 42",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-43",
+      "name": "Set 43",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-44",
+      "name": "Set 44",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-45",
+      "name": "Set 45",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-46",
+      "name": "Set 46",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-47",
+      "name": "Set 47",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-48",
+      "name": "Set 48",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-49",
+      "name": "Set 49",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-50",
+      "name": "Set 50",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-51",
+      "name": "Set 51",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-52",
+      "name": "Set 52",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-53",
+      "name": "Set 53",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-54",
+      "name": "Set 54",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-55",
+      "name": "Set 55",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-56",
+      "name": "Set 56",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-57",
+      "name": "Set 57",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-58",
+      "name": "Set 58",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-59",
+      "name": "Set 59",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-60",
+      "name": "Set 60",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-61",
+      "name": "Set 61",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-62",
+      "name": "Set 62",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-63",
+      "name": "Set 63",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-64",
+      "name": "Set 64",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-65",
+      "name": "Set 65",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-66",
+      "name": "Set 66",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-67",
+      "name": "Set 67",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "set-68",
+      "name": "Set 68",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Set 0",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 0": {
+      "main": [
+        [
+          {
+            "node": "Set 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 1": {
+      "main": [
+        [
+          {
+            "node": "Set 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 2": {
+      "main": [
+        [
+          {
+            "node": "Set 3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 3": {
+      "main": [
+        [
+          {
+            "node": "Set 4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 4": {
+      "main": [
+        [
+          {
+            "node": "Set 5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 5": {
+      "main": [
+        [
+          {
+            "node": "Set 6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 6": {
+      "main": [
+        [
+          {
+            "node": "Set 7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 7": {
+      "main": [
+        [
+          {
+            "node": "Set 8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 8": {
+      "main": [
+        [
+          {
+            "node": "Set 9",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 9": {
+      "main": [
+        [
+          {
+            "node": "Set 10",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 10": {
+      "main": [
+        [
+          {
+            "node": "Set 11",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 11": {
+      "main": [
+        [
+          {
+            "node": "Set 12",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 12": {
+      "main": [
+        [
+          {
+            "node": "Set 13",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 13": {
+      "main": [
+        [
+          {
+            "node": "Set 14",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 14": {
+      "main": [
+        [
+          {
+            "node": "Set 15",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 15": {
+      "main": [
+        [
+          {
+            "node": "Set 16",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 16": {
+      "main": [
+        [
+          {
+            "node": "Set 17",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 17": {
+      "main": [
+        [
+          {
+            "node": "Set 18",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 18": {
+      "main": [
+        [
+          {
+            "node": "Set 19",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 19": {
+      "main": [
+        [
+          {
+            "node": "Set 20",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 20": {
+      "main": [
+        [
+          {
+            "node": "Set 21",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 21": {
+      "main": [
+        [
+          {
+            "node": "Set 22",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 22": {
+      "main": [
+        [
+          {
+            "node": "Set 23",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 23": {
+      "main": [
+        [
+          {
+            "node": "Set 24",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 24": {
+      "main": [
+        [
+          {
+            "node": "Set 25",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 25": {
+      "main": [
+        [
+          {
+            "node": "Set 26",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 26": {
+      "main": [
+        [
+          {
+            "node": "Set 27",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 27": {
+      "main": [
+        [
+          {
+            "node": "Set 28",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 28": {
+      "main": [
+        [
+          {
+            "node": "Set 29",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 29": {
+      "main": [
+        [
+          {
+            "node": "Set 30",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 30": {
+      "main": [
+        [
+          {
+            "node": "Set 31",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 31": {
+      "main": [
+        [
+          {
+            "node": "Set 32",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 32": {
+      "main": [
+        [
+          {
+            "node": "Set 33",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 33": {
+      "main": [
+        [
+          {
+            "node": "Set 34",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 34": {
+      "main": [
+        [
+          {
+            "node": "Set 35",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 35": {
+      "main": [
+        [
+          {
+            "node": "Set 36",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 36": {
+      "main": [
+        [
+          {
+            "node": "Set 37",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 37": {
+      "main": [
+        [
+          {
+            "node": "Set 38",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 38": {
+      "main": [
+        [
+          {
+            "node": "Set 39",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 39": {
+      "main": [
+        [
+          {
+            "node": "Set 40",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 40": {
+      "main": [
+        [
+          {
+            "node": "Set 41",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 41": {
+      "main": [
+        [
+          {
+            "node": "Set 42",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 42": {
+      "main": [
+        [
+          {
+            "node": "Set 43",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 43": {
+      "main": [
+        [
+          {
+            "node": "Set 44",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 44": {
+      "main": [
+        [
+          {
+            "node": "Set 45",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 45": {
+      "main": [
+        [
+          {
+            "node": "Set 46",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 46": {
+      "main": [
+        [
+          {
+            "node": "Set 47",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 47": {
+      "main": [
+        [
+          {
+            "node": "Set 48",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 48": {
+      "main": [
+        [
+          {
+            "node": "Set 49",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 49": {
+      "main": [
+        [
+          {
+            "node": "Set 50",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 50": {
+      "main": [
+        [
+          {
+            "node": "Set 51",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 51": {
+      "main": [
+        [
+          {
+            "node": "Set 52",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 52": {
+      "main": [
+        [
+          {
+            "node": "Set 53",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 53": {
+      "main": [
+        [
+          {
+            "node": "Set 54",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 54": {
+      "main": [
+        [
+          {
+            "node": "Set 55",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 55": {
+      "main": [
+        [
+          {
+            "node": "Set 56",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 56": {
+      "main": [
+        [
+          {
+            "node": "Set 57",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 57": {
+      "main": [
+        [
+          {
+            "node": "Set 58",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 58": {
+      "main": [
+        [
+          {
+            "node": "Set 59",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 59": {
+      "main": [
+        [
+          {
+            "node": "Set 60",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 60": {
+      "main": [
+        [
+          {
+            "node": "Set 61",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 61": {
+      "main": [
+        [
+          {
+            "node": "Set 62",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 62": {
+      "main": [
+        [
+          {
+            "node": "Set 63",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 63": {
+      "main": [
+        [
+          {
+            "node": "Set 64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 64": {
+      "main": [
+        [
+          {
+            "node": "Set 65",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 65": {
+      "main": [
+        [
+          {
+            "node": "Set 66",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 66": {
+      "main": [
+        [
+          {
+            "node": "Set 67",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set 67": {
+      "main": [
+        [
+          {
+            "node": "Set 68",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

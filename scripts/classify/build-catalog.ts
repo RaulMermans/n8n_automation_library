@@ -1,20 +1,38 @@
 /**
  * npm run build
- * manifests → exact-dedup (content_hash) → pick representative → classify → library copies → catalog + stats.
- * Output is fully deterministic: no timestamps or run-dependent values are written to catalog/.
+ *
+ * Phase 1 (per workflow): manifests → exact dedup → representative source file → classify → discovery (pre-group)
+ *                          → byte-identical library copy (redistributable only)
+ * Phase 2 (corpus-wide):   near-duplicate groups → near-duplicate caution → shards, search index, manifest,
+ *                          stats, candidate queues, Other analysis
+ *
+ * Fully deterministic: no timestamps or run-dependent values are written. Human curation is only ever
+ * COPIED from curation/curation.json into entries; nothing here writes that file.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { loadRegistry, policyFor, sourceUrl, n8nTemplateUrl, upstreamCategory, ROOT, type Source } from '../../src/core/registry.js';
+import { gzipSync } from 'node:zlib';
+import { loadRegistry, policyFor, sourceUrl, n8nTemplateUrl, upstreamCategory, ROOT } from '../../src/core/registry.js';
 import { readManifest, readSidecar, RAW_DIR, type ManifestRecord } from '../../src/core/manifest.js';
 import { workflowId } from '../../src/core/hash.js';
 import { classifyWorkflow, CLASSIFIER_VERSION, CATEGORIES } from '../../src/classifier/index.js';
+import { ARCH_ORDER } from '../../src/classifier/features.js';
+import { TRIGGER_TAGS } from '../../src/classifier/taxonomy.js';
 import { deriveName, deriveDescription } from '../../src/core/naming.js';
 import { SCHEMA_VERSION, emptyCuration, type CatalogEntry } from '../../src/core/catalog.js';
+import { loadCurationFile } from '../../src/core/check.js';
+import { toShards, writeShards } from '../../src/core/shards.js';
+import { computeDiscovery, withCaution, DISCOVERY_VERSION, SIGNAL_WEIGHTS, CAUTION_PENALTIES, COMPLEXITY_BAND } from '../../src/discovery/score.js';
+import { nearDuplicateGroups } from '../../src/discovery/near-duplicates.js';
+import { QUEUES, buildQueue } from '../../src/discovery/queues.js';
+import { toSearchRecord, SEARCH_INDEX_VERSION } from '../../src/discovery/search-index.js';
+import { otherAnalysis } from '../../src/discovery/other-analysis.js';
 
 const LIBRARY_DIR = join(ROOT, 'workflows/library');
 const CATALOG_DIR = join(ROOT, 'catalog');
-const CURATION_PATH = join(ROOT, 'curation/curation.json');
+const QUEUE_DIR = join(ROOT, 'curation/queues');
+const REPORT_DIR = join(ROOT, 'reports');
+const json = (v: unknown, pretty = false) => (pretty ? JSON.stringify(v, null, 2) : JSON.stringify(v)) + '\n';
 
 const sources = loadRegistry().filter((s) => s.enabled);
 const byId = new Map(sources.map((s) => [s.id, s]));
@@ -44,15 +62,14 @@ const cmp = (a: ManifestRecord, b: ManifestRecord) => {
   return 0;
 };
 
-// ---------- curation (human layer, never generated) ----------
-const curation: Record<string, Partial<CatalogEntry['curation']>> = existsSync(CURATION_PATH)
-  ? JSON.parse(readFileSync(CURATION_PATH, 'utf8')).workflows ?? {}
-  : {};
+// ---------- curation (human layer: read-only here) ----------
+const curation = loadCurationFile();
 
-// ---------- classify ----------
+// ---------- phase 1: classify ----------
 const hashes = [...groups.keys()].sort();
 const ids = new Set<string>();
 const entries: CatalogEntry[] = [];
+const rawScores = new Map<string, Partial<Record<string, number>>>();
 const libraryFiles = new Set<string>();
 const t0 = Date.now();
 
@@ -70,7 +87,11 @@ for (const [i, hash] of hashes.entries()) {
   const sidecar = src.sidecar_description ? readSidecar(join(RAW_DIR, src.id), rep.path, src.sidecar_description) : null;
   const name = deriveName(workflow, rep.path, sidecar);
   const description = deriveDescription(workflow, sidecar);
-  const { features, classification } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic });
+  const { features, classification, rawCategoryScores } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic });
+  rawScores.set(id, rawCategoryScores);
+  const discovery = computeDiscovery(features, classification, {
+    name: name.value, nameOrigin: name.origin, hasDescription: !!description, synthetic: pol.synthetic, redistributable: pol.redistributable,
+  });
 
   let library_path: string | null = null;
   if (pol.redistributable) {
@@ -80,8 +101,6 @@ for (const [i, hash] of hashes.entries()) {
     mkdirSync(dirname(dest), { recursive: true });
     copyFileSync(absPath, dest); // byte-identical copy of the original source file
   }
-
-  const ref = (r: ManifestRecord) => ({ source_id: r.source_id, path: r.path });
 
   entries.push({
     id,
@@ -107,6 +126,7 @@ for (const [i, hash] of hashes.entries()) {
     },
     library_path,
     classification,
+    discovery,
     integrations: features.integrations.map((x) => x.name),
     triggers: features.triggers,
     metrics: features.metrics,
@@ -114,42 +134,61 @@ for (const [i, hash] of hashes.entries()) {
       content_hash: hash,
       logic_hash: rep.logic_hash!,
       duplicate_count: members.length - 1,
-      duplicate_sources: members.slice(1).map(ref),
+      duplicate_sources: members.slice(1).map((r) => ({ source_id: r.source_id, path: r.path })),
     },
+    near_duplicate: null,
     curation: { ...emptyCuration(), ...(curation[id] ?? {}) },
   });
-  if ((i + 1) % 2500 === 0) console.log(`  classified ${i + 1}/${hashes.length} (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+  if ((i + 1) % 5000 === 0) console.log(`  classified ${i + 1}/${hashes.length} (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
 }
 
 // remove library files that are no longer canonical/redistributable
 if (existsSync(LIBRARY_DIR)) {
   for (const d of readdirSync(LIBRARY_DIR)) {
-    const dir = join(LIBRARY_DIR, d);
     if (d === 'README.md') continue;
+    const dir = join(LIBRARY_DIR, d);
     for (const f of readdirSync(dir)) if (!libraryFiles.has(join(dir, f))) rmSync(join(dir, f));
     if (!readdirSync(dir).length) rmSync(dir, { recursive: true });
   }
 }
 
+// ---------- phase 2: near-duplicates → final discovery ----------
 entries.sort((a, b) => (a.id < b.id ? -1 : 1));
+const nd = nearDuplicateGroups(entries);
+for (const e of entries) {
+  const info = nd.get(e.id);
+  if (!info) continue;
+  e.near_duplicate = info;
+  if (!info.is_representative) e.discovery = withCaution(e.discovery, 'near-duplicate', e.classification.complexity);
+}
+
+// ---------- outputs ----------
 mkdirSync(CATALOG_DIR, { recursive: true });
-const generated_from = sources.map((s) => ({ source_id: s.id, repository: s.repository ?? null, commit: readManifest(s.id)[0]?.commit ?? null }));
-writeFileSync(join(CATALOG_DIR, 'workflows.json'), JSON.stringify({
-  schema_version: SCHEMA_VERSION,
-  classifier_version: CLASSIFIER_VERSION,
-  generated_from,
-  count: entries.length,
-  workflows: entries,
-}) + '\n');
+if (existsSync(join(CATALOG_DIR, 'workflows.json'))) rmSync(join(CATALOG_DIR, 'workflows.json')); // superseded by shards (Sprint 2)
+const shards = toShards(entries, SCHEMA_VERSION);
+writeShards(shards);
+
+const searchRecords = entries.map(toSearchRecord);
+const searchText = json({ version: SEARCH_INDEX_VERSION, schema_version: SCHEMA_VERSION, count: searchRecords.length, workflows: searchRecords });
+writeFileSync(join(CATALOG_DIR, 'search-index.json'), searchText);
+
+// queues
+mkdirSync(QUEUE_DIR, { recursive: true });
+for (const f of readdirSync(QUEUE_DIR)) if (!QUEUES.some((q) => `${q.id}.json` === f)) rmSync(join(QUEUE_DIR, f));
+const queues = QUEUES.map((q) => buildQueue(q, entries));
+for (const q of queues) writeFileSync(join(QUEUE_DIR, `${q.queue}.json`), json(q, true));
+
+// Other analysis
+mkdirSync(REPORT_DIR, { recursive: true });
+writeFileSync(join(REPORT_DIR, 'other-analysis.json'), json({ classifier_version: CLASSIFIER_VERSION, ...otherAnalysis(entries, rawScores) }, true));
 
 // ---------- stats ----------
-const count = <T extends string>(xs: T[]) => {
+const count = (xs: string[]) => {
   const m: Record<string, number> = {};
   for (const x of xs) m[x] = (m[x] ?? 0) + 1;
   return Object.fromEntries(Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
 };
-const logicCounts = count(entries.map((e) => e.provenance.logic_hash));
-const bySource: Record<string, any> = {};
+const bySource: Record<string, unknown> = {};
 for (const s of sources) {
   const recs = allRecords.filter((r) => r.source_id === s.id);
   const v = recs.filter((r) => r.status === 'valid');
@@ -167,9 +206,19 @@ for (const s of sources) {
 }
 const cat = Object.fromEntries(CATEGORIES.map((c) => [c.id, 0]));
 for (const e of entries) cat[e.classification.primary_category]++;
+const band = (n: number) => { const lo = Math.min(90, Math.floor(n / 10) * 10); return `${String(lo).padStart(2, '0')}-${lo === 90 ? 100 : lo + 9}`; };
+const bands = Object.fromEntries(Array.from({ length: 10 }, (_, i) => [band(i * 10), 0]));
+for (const e of entries) bands[band(e.discovery.score)]++;
+const sorted = entries.map((e) => e.discovery.score).sort((a, b) => a - b);
+const pct = (p: number) => sorted[Math.min(sorted.length - 1, Math.floor((p / 100) * sorted.length))] ?? 0;
+const shardSizes = [...shards.values()].map((s) => ({ shard: s.shard, count: s.count, bytes: Buffer.byteLength(json(s)) }));
+const largest = shardSizes.reduce((a, b) => (b.bytes > a.bytes ? b : a));
+const ndGroups = new Set([...nd.values()].map((x) => x.group_id));
+
 const stats = {
   schema_version: SCHEMA_VERSION,
   classifier_version: CLASSIFIER_VERSION,
+  discovery_version: DISCOVERY_VERSION,
   totals: {
     files_discovered: allRecords.length,
     valid_workflows: valid.length,
@@ -178,11 +227,13 @@ const stats = {
     unique_workflows: entries.length,
     duplicate_groups: entries.filter((e) => e.provenance.duplicate_count > 0).length,
     cross_source_duplicate_groups: entries.filter((e) => new Set([e.source.source_id, ...e.provenance.duplicate_sources.map((d) => d.source_id)]).size > 1).length,
-    near_duplicate_logic_groups: Object.values(logicCounts).filter((n) => n > 1).length,
-    workflows_in_near_duplicate_groups: Object.values(logicCounts).filter((n) => n > 1).reduce((a, b) => a + b, 0),
+    near_duplicate_logic_groups: ndGroups.size,
+    workflows_in_near_duplicate_groups: nd.size,
+    near_duplicate_variants_suppressed: [...nd.values()].filter((x) => !x.is_representative).length,
     in_library: entries.filter((e) => e.library_path).length,
     catalog_only: entries.filter((e) => !e.library_path).length,
     synthetic: entries.filter((e) => e.source.synthetic).length,
+    curated: entries.filter((e) => e.curation.status !== null || e.curation.featured || e.curation.quality_score !== null).length,
   },
   invalid_by_reason: count(allRecords.filter((r) => r.status !== 'valid').map((r) => r.status)),
   by_source: bySource,
@@ -194,6 +245,74 @@ const stats = {
   by_architecture: count(entries.flatMap((e) => e.classification.architecture)),
   by_integration: count(entries.flatMap((e) => e.integrations)),
   top_tags: Object.fromEntries(Object.entries(count(entries.flatMap((e) => e.classification.tags))).slice(0, 100)),
+  discovery: {
+    score_bands: bands,
+    percentiles: { p10: pct(10), p25: pct(25), p50: pct(50), p75: pct(75), p90: pct(90), p99: pct(99), max: sorted[sorted.length - 1] ?? 0 },
+    median_non_synthetic: (() => { const x = entries.filter((e) => !e.source.synthetic).map((e) => e.discovery.score).sort((a, b) => a - b); return x[Math.floor(x.length / 2)] ?? 0; })(),
+    median_synthetic: (() => { const x = entries.filter((e) => e.source.synthetic).map((e) => e.discovery.score).sort((a, b) => a - b); return x[Math.floor(x.length / 2)] ?? 0; })(),
+    by_signal: count(entries.flatMap((e) => e.discovery.signals)),
+    by_caution: count(entries.flatMap((e) => e.discovery.cautions)),
+  },
+  queues: Object.fromEntries(queues.map((q) => [q.queue, {
+    size: q.candidates.length, eligible_total: q.eligible_total, suppressed_near_duplicates: q.suppressed_near_duplicates,
+    synthetic_in_queue: q.candidates.filter((c) => c.synthetic).length, catalog_only_in_queue: q.candidates.filter((c) => !c.redistributable).length,
+  }])),
+  artifacts: {
+    search_index_bytes: Buffer.byteLength(searchText),
+    search_index_gzip_bytes: gzipSync(searchText, { level: 9 }).length,
+    search_index_bytes_per_workflow: Math.round(Buffer.byteLength(searchText) / Math.max(1, entries.length)),
+    shards: shards.size,
+    shard_bytes_total: shardSizes.reduce((a, b) => a + b.bytes, 0),
+    largest_shard: largest,
+  },
 };
-writeFileSync(join(CATALOG_DIR, 'stats.json'), JSON.stringify(stats, null, 2) + '\n');
-console.log(`✓ ${entries.length} canonical workflows (${stats.totals.exact_duplicates} exact duplicates) — library ${stats.totals.in_library}, catalog-only ${stats.totals.catalog_only} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+writeFileSync(join(CATALOG_DIR, 'stats.json'), json(stats, true));
+
+// ---------- manifest (entry point for static clients) ----------
+const manifest = {
+  schema_version: SCHEMA_VERSION,
+  classifier_version: CLASSIFIER_VERSION,
+  discovery_version: DISCOVERY_VERSION,
+  search_index_version: SEARCH_INDEX_VERSION,
+  counts: {
+    workflows: entries.length,
+    redistributable: stats.totals.in_library,
+    catalog_only: stats.totals.catalog_only,
+    synthetic: stats.totals.synthetic,
+    near_duplicate_groups: ndGroups.size,
+  },
+  files: {
+    search_index: 'catalog/search-index.json',
+    stats: 'catalog/stats.json',
+    shards: { path_template: 'catalog/workflows/{shard}.json', shard_rule: 'shard = id.slice(3, 5) (two hex chars after "wf_")', count: shards.size },
+    workflow_json: { path_template: 'workflows/library/{shard}/{id}.json', rule: 'only when redistributable; equals the entry\'s library_path' },
+    queues: QUEUES.map((q) => `curation/queues/${q.id}.json`),
+    reports: ['reports/other-analysis.json'],
+  },
+  sources: sources.map((s) => ({
+    source_id: s.id,
+    repository: s.repository ?? null,
+    url: s.url ?? null,
+    commit: s.commit ?? null,
+    license: s.license.spdx,
+    license_status: s.license.status,
+    redistribute: s.license.redistribute,
+    license_file: s.license.file ?? null,
+    file_url_template: s.url && s.commit ? `${s.url}/blob/${s.commit}/{path}` : null,
+    subsets: (s.subsets ?? []).map((x) => ({ path: x.path, license_status: x.license_status ?? s.license.status, redistribute: x.redistribute ?? s.license.redistribute, synthetic: x.synthetic ?? false })),
+  })),
+  vocabularies: {
+    categories: CATEGORIES.map((c) => ({ id: c.id, label: c.label })),
+    complexity: ['beginner', 'intermediate', 'advanced', 'expert'],
+    triggers: Object.keys(TRIGGER_TAGS),
+    architecture: ARCH_ORDER,
+    license_status: ['declared', 'unclear', 'unknown'],
+    discovery_signals: Object.entries(SIGNAL_WEIGHTS).map(([id, weight]) => ({ id, weight })),
+    discovery_cautions: Object.entries(CAUTION_PENALTIES).map(([id, penalty]) => ({ id, penalty })),
+    discovery_complexity_band: COMPLEXITY_BAND,
+    curation_status: ['featured', 'recommended', 'reference', 'experimental', 'archived'],
+  },
+};
+writeFileSync(join(CATALOG_DIR, 'manifest.json'), json(manifest, true));
+
+console.log(`✓ ${entries.length} canonical workflows · ${shards.size} shards (largest ${largest.shard}: ${(largest.bytes / 1024).toFixed(0)} KB) · search index ${(stats.artifacts.search_index_bytes / 1e6).toFixed(2)} MB (${(stats.artifacts.search_index_gzip_bytes / 1e6).toFixed(2)} MB gz) · ${queues.length} queues · ${((Date.now() - t0) / 1000).toFixed(1)}s`);

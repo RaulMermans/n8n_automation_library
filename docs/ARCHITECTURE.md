@@ -1,6 +1,6 @@
 # Architecture
 
-## Three concepts, never collapsed
+## Layers, never collapsed
 
 ```text
 SOURCE WORKFLOW        one file in one upstream at one commit            sources/manifests/<id>.jsonl
@@ -9,8 +9,11 @@ SOURCE WORKFLOW        one file in one upstream at one commit            sources
 CANONICAL WORKFLOW     one entry per distinct content_hash               workflows/library/<xx>/<id>.json
       │                byte-identical copy of a representative file      (redistributable sources only)
       ▼
-CLASSIFICATION         our metadata about the canonical workflow         catalog/workflows.json
-                       (+ a separate human CURATION layer)               curation/curation.json
+CLASSIFICATION         what it is + how complex it is (machine)          catalog/workflows/<xx>.json
+      │
+DISCOVERY              how promising to inspect first (machine)          catalog/workflows/<xx>.json, curation/queues/
+      │
+CURATION               is it worth recommending? (humans only)           curation/curation.json
 ```
 
 ## Layout
@@ -24,13 +27,19 @@ workflows/
   raw/                     upstream checkouts / manual dumps (gitignored, reproducible from registry)
   library/<xx>/<id>.json   canonical workflow JSON, byte-identical to the chosen source file
 catalog/
-  workflows.json           all canonical workflows + classification + provenance + curation
-  stats.json               aggregate statistics
-curation/curation.json     human-only fields, keyed by workflow id
-schemas/workflow-metadata.schema.json   JSON Schema for one catalog entry
-src/core/                  hashing, validation, registry, manifests, naming, catalog checks
+  manifest.json            entry point for clients: versions, counts, path templates, sources, vocabularies
+  search-index.json        compact browse/filter/search record per workflow
+  workflows/00..ff.json    FULL metadata, sharded by id.slice(3,5) (256 files, every id in exactly one)
+  stats.json               aggregate statistics (incl. discovery distribution, queue stats, artifact sizes)
+curation/
+  curation.json            human-only fields, keyed by workflow id (written only by `npm run curate`)
+  queues/*.json            machine-generated review candidates (never curation decisions)
+reports/other-analysis.json  breakdown of workflows classified `other`
+schemas/                   workflow-metadata + search-index JSON Schemas
+src/core/                  hashing, validation, registry, manifests, naming, shards, curation edits, checks
 src/classifier/            vocabulary → features → taxonomy (pure functions)
-scripts/ingest|classify|validate/   CLI entry points
+src/discovery/             discovery score, near-duplicates, queues, search-index projection, Other analysis
+scripts/ingest|classify|validate|curate/   CLI entry points
 tests/                     fixtures + vitest suites
 ```
 
@@ -80,7 +89,8 @@ byte-identical `catalog/` and `workflows/library/`.
 
 ## Known limits
 
-* `catalog/workflows.json` is ~56 MB (minified): above GitHub's 50 MB warning, below its 100 MB limit. A UI should not load
-  it directly; next sprint should emit a compact search index and/or shard by category (see README).
-* Category rules are heuristic. ~15 % of non-synthetic workflows land in `other`, mostly generically named files with
-  a single integration (e.g. "Set Workflow", "Stickynote Workflow" in Zie619).
+* Sprint 2 replaced the 54 MB monolithic `catalog/workflows.json` with 256 shards (largest ≈ 300 KB) plus a compact
+  search index. See `docs/FRONTEND_DATA_CONTRACT.md`.
+* Category rules are heuristic. ~13 % of non-synthetic workflows remain `other`, mostly single-node demos and generically
+  named exports with at most one integration (see `reports/other-analysis.json`).
+* The discovery score and queues are documented in `docs/DISCOVERY.md`.

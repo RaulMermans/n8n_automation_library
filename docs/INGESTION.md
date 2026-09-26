@@ -6,7 +6,7 @@ The whole pipeline is local: Node ≥ 20, no database, no services, no API keys.
 npm install
 npm run fetch-sources        # clone every enabled git source at its pinned commit → workflows/raw/<id>/ (gitignored)
 npm run ingest -- --all      # discover → validate → hash, per source → sources/manifests/<id>.jsonl
-npm run build                # dedupe → classify → workflows/library/ + catalog/workflows.json + catalog/stats.json
+npm run build                # dedupe → classify → discovery → library, shards, search index, manifest, stats, queues, reports
 npm run validate             # schema + invariants over the whole catalog and every library file
 npm test
 ```
@@ -23,7 +23,8 @@ npm test
 | hash | `ingest` | each valid file | `raw_sha256`, `content_hash`, `logic_hash` |
 | deduplicate | `build` | manifests | canonical groups |
 | classify | `build` | representative file per group (+ sidecar README) | classification |
-| catalog | `build` | everything above | `workflows/library/`, `catalog/` |
+| near-duplicates + discovery | `build` | all entries | `discovery`, `near_duplicate` |
+| catalog | `build` | everything above | `workflows/library/`, `catalog/`, `curation/queues/`, `reports/` |
 
 Ingestion is **incremental and idempotent**: a file whose bytes and commit are unchanged keeps its existing manifest record,
 including its original `ingested_at`. Re-running ingest + build on the same inputs produces byte-identical outputs.

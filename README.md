@@ -6,32 +6,39 @@ Every workflow keeps its **original JSON untouched**, its **full provenance** (r
 layer of **machine-generated metadata**: category, complexity, integrations, triggers, architecture patterns, tags and
 structural metrics. Human curation lives in a separate layer that the pipeline never writes to.
 
-## Current stage: dataset + classification infrastructure
+## Current stage: discoverable dataset (Sprint 2)
 
 | | |
 |---|---|
 | Source files discovered | **48,107** from 4 repositories |
 | Valid n8n workflows | **48,099** (8 malformed JSON) |
 | Unique canonical workflows | **25,018** after exact deduplication (23,081 duplicates consolidated) |
+| Classified `other` | **2,131** (8.5 %, classifier 1.1.0) |
 | JSON redistributed in `workflows/library/` | **14,482** (license declared) |
 | Cataloged only, linked upstream | **10,536** (license unclear, see [Licensing](#licensing)) |
 | Distinct integrations detected | **520** |
+| Near-duplicate groups (never merged) | **3,310** covering 8,366 workflows |
+| Human-review queues | **11** (top 100–250 candidates each) |
 
 Full numbers are in [`catalog/stats.json`](catalog/stats.json).
 
 ## What's in the repo
 
 ```text
-catalog/workflows.json     every canonical workflow + metadata (the dataset)
+catalog/manifest.json      entry point: versions, counts, path templates, sources, vocabularies
+catalog/search-index.json  compact browse/filter/search record per workflow (22 MB raw · 2.6 MB gzip)
+catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 300 KB)
 catalog/stats.json         aggregate statistics
 workflows/library/         canonical workflow JSON, byte-identical to upstream (redistributable sources only)
+curation/queues/           machine-ranked candidates for human review
+reports/                   analyses (e.g. other-analysis.json)
 sources/registry.yaml      where workflows come from: pinned commits, globs, license policy
 sources/manifests/         one record per upstream file (provenance, validity, hashes)
 sources/licenses/          upstream license texts
-curation/curation.json     human curation (featured / recommended / reference / experimental / archived)
+curation/curation.json     human curation (featured / recommended / reference / experimental / archived) — edited via `npm run curate`
 schemas/                   JSON Schema for a catalog entry
 src/ scripts/ tests/       the local TypeScript pipeline
-docs/                      TAXONOMY · INGESTION · ARCHITECTURE
+docs/                      TAXONOMY · DISCOVERY · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
 ```
 
 ## Quick start
@@ -43,6 +50,9 @@ npm run ingest -- --all    # discover → validate → hash
 npm run build              # deduplicate → classify → library + catalog
 npm run validate           # schema + integrity checks
 npm test
+
+npm run curate -- --next ai-agents                            # inspect the next review candidate
+npm run curate -- wf_… --status recommended --quality 8 --why "…"   # record a human decision
 ```
 
 Add your own dump:
@@ -56,30 +66,19 @@ npm run build
 No database, no cloud, no API keys, no LLM. The pipeline takes about a minute on the full corpus and is deterministic:
 running it twice gives byte-identical output.
 
-## A catalog entry
+## Four separate judgements
 
-```jsonc
-{
-  "id": "wf_3f9c…",                         // content-addressed, stable
-  "name": "…", "name_origin": "workflow", "description": "…",
-  "source": { "source_id": "zie619", "repository": "Zie619/n8n-workflows", "path": "…", "url": "…/blob/<commit>/…",
-              "commit": "…", "license": "MIT", "license_status": "declared", "redistributable": true, "synthetic": false, … },
-  "library_path": "workflows/library/3f/wf_3f9c….json",
-  "classification": {
-    "primary_category": "content-media", "secondary_categories": ["ai-agents"],
-    "complexity": "advanced", "complexity_score": 47,
-    "complexity_breakdown": { "structural": 12, "integration": 15, "logic": 3, "architecture": 17 },
-    "architecture": ["ai-agent", "llm", "tool-calling", "scheduled-automation"],
-    "tags": ["ai-agent", "openai", "scheduled", "youtube", …], "category_scores": { … }, "classifier_version": "1.0.0"
-  },
-  "integrations": ["OpenAI", "Slack", "YouTube"], "triggers": ["schedule"],
-  "metrics": { "nodes": 31, "connections": 37, "branches": 2, "ai_nodes": 4, "code_nodes": 1, "http_nodes": 2, … },
-  "provenance": { "content_hash": "…", "logic_hash": "…", "duplicate_count": 1, "duplicate_sources": [{ "source_id": "…", "path": "…" }] },
-  "curation": { "status": null, "quality_score": null, "featured": false, "why_saved": null, "notes": null }
-}
-```
+| | Question | Field | Written by |
+|---|---|---|---|
+| Classification | What is it, how does it work? | `classification` | deterministic classifier |
+| Complexity | How technically complex is it? | `classification.complexity*` | deterministic classifier |
+| Discovery | How promising is it to inspect first? | `discovery` | deterministic score, **not quality** |
+| Curation | Is it worth recommending? | `curation` | **humans only** |
 
-Formal definition: [`schemas/workflow-metadata.schema.json`](schemas/workflow-metadata.schema.json).
+A full entry (`catalog/workflows/<xx>.json`) holds source and licence provenance, classification, discovery
+(score + signals + cautions), integrations, triggers, metrics, exact- and near-duplicate information, and curation.
+Formal definition: [`schemas/workflow-metadata.schema.json`](schemas/workflow-metadata.schema.json). Consuming it from a
+static site: [`docs/FRONTEND_DATA_CONTRACT.md`](docs/FRONTEND_DATA_CONTRACT.md). Scoring rules: [`docs/DISCOVERY.md`](docs/DISCOVERY.md).
 
 ## Classification in one paragraph
 
@@ -109,7 +108,9 @@ The license for this repository's own tooling has not been chosen yet.
 ## Long-term direction
 
 ```text
-Curated workflow corpus          ← this sprint
+Curated workflow corpus          ← Sprint 1
+        ↓
+Discovery index + curation       ← Sprint 2 (static data contract ready)
         ↓
 Interactive web library          (not implemented)
         ↓
@@ -120,5 +121,5 @@ Workflow similarity              (not implemented; logic_hash is the first hook)
 Automation intelligence          (not implemented)
 ```
 
-Only the first layer exists today. There is no web UI, database, embeddings, semantic search, automated source monitoring,
+Only the first two layers exist today. There is no web UI, database, embeddings, semantic search, automated source monitoring,
 or LLM-based classification.
