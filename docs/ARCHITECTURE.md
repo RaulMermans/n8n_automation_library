@@ -34,11 +34,15 @@ catalog/
 curation/
   curation.json            human-only fields, keyed by workflow id (written only by `npm run curate`)
   queues/*.json            machine-generated review candidates (never curation decisions)
-reports/other-analysis.json  breakdown of workflows classified `other`
+reports/                   other-analysis · curation-calibration · graph-quality
+catalog/curated.json       human-curated workflows for the site (derived from curation/curation.json)
+curation/review-pack.json  100-workflow calibration sample for human review
 schemas/                   workflow-metadata + search-index JSON Schemas
 src/core/                  hashing, validation, registry, manifests, naming, shards, curation edits, checks
 src/classifier/            vocabulary → features → taxonomy (pure functions)
-src/discovery/             discovery score, near-duplicates, queues, search-index projection, Other analysis
+src/discovery/             discovery score, near-duplicates, queues, search-index projection, Other analysis,
+                           review pack, calibration report, curated list
+src/graph/                 workflow JSON → graph model, layout, summaries, sanitisation (shared with web/ and the CLI)
 scripts/ingest|classify|validate|curate/   CLI entry points
 tests/                     fixtures + vitest suites
 ```

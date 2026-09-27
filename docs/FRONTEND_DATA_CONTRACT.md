@@ -17,7 +17,8 @@ changes bump the minor version; renames or removals bump the major version.
 | `catalog/workflows/{shard}.json` | ≤ ~300 KB each, 256 files | detail page | full metadata for ~100 workflows |
 | `workflows/library/{shard}/{id}.json` | per workflow | JSON preview / copy / download | the original workflow JSON, byte-identical to upstream (redistributable only) |
 | `catalog/stats.json` | ~20 KB | optional | facet counts, distributions |
-| `curation/queues/*.json` | ~50–120 KB | curator views only | review candidates |
+| `catalog/curated.json` | small | home page | human-curated workflows only (Featured / recommendations). Never machine-ranked |
+| `curation/queues/*.json` | ~50–120 KB | home "High signal" rows | machine-ranked review candidates |
 
 Schemas: `schemas/search-index.schema.json`, `schemas/workflow-metadata.schema.json`.
 
@@ -145,3 +146,9 @@ the matching `manifest.sources` item's `file_url_template.replace('{path}', path
 * `id`s are stable across rebuilds and never reused for different content.
 * Index ⇄ shard consistency, shard membership, library file hashes and curation integrity are checked by `npm run validate`.
 * Machine fields (`classification`, `discovery`) never alter `curation`.
+
+## 7. Workflow graphs
+
+The Graph view and the "How it works" summary are built in the browser from the same `library_path` JSON used for
+download, with the shared `src/graph/` module (see `docs/GRAPH.md`). Nothing extra is generated, and catalog-only workflows
+are never fetched. The detail page state is `?id=<id>&view=overview|graph|json` (default: overview).

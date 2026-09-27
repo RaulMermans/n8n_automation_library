@@ -6,7 +6,7 @@
   "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 100,
-  "eligible_total": 409,
+  "eligible_total": 406,
   "suppressed_near_duplicates": 129,
   "candidates": [
     {
@@ -1486,30 +1486,6 @@
     },
     {
       "rank": 56,
-      "id": "wf_02c2e89e8a796be6",
-      "name": "Automated Social Media Content Publishing Factory + System Prompt Composition",
-      "discovery_score": 54,
-      "primary_category": "social-media",
-      "complexity": "advanced",
-      "signals": [
-        "human-in-the-loop",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "error-handling",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [],
-      "near_duplicate_count": 2,
-      "source_id": "ker102",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 57,
       "id": "wf_01ed033aa21c22ba",
       "name": "Suno Music Generation Chatbot",
       "discovery_score": 54,
@@ -1535,7 +1511,7 @@
       "redistributable": false
     },
     {
-      "rank": 58,
+      "rank": 57,
       "id": "wf_836c86a66027e641",
       "name": "Telegram_Bot_Template",
       "discovery_score": 53,
@@ -1561,7 +1537,7 @@
       "redistributable": false
     },
     {
-      "rank": 59,
+      "rank": 58,
       "id": "wf_e42b995133dfd601",
       "name": "AI Video Avatar Generator: Turn URLs into Shorts (Using Free Tier APIS)",
       "discovery_score": 53,
@@ -1587,7 +1563,7 @@
       "redistributable": false
     },
     {
-      "rank": 60,
+      "rank": 59,
       "id": "wf_61323ddf596c1b0d",
       "name": "Create & auto-publish YouTube content with Gemini AI, face thumbnails & human review",
       "discovery_score": 53,
@@ -1613,59 +1589,7 @@
       "redistributable": false
     },
     {
-      "rank": 61,
-      "id": "wf_4fa3636cf2366083",
-      "name": "Agent Workflow",
-      "discovery_score": 52,
-      "primary_category": "content-media",
-      "complexity": "expert",
-      "signals": [
-        "human-in-the-loop",
-        "tool-rich",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "content-pipeline",
-        "multi-channel",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "generic-name"
-      ],
-      "near_duplicate_count": 2,
-      "source_id": "zie619",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 62,
-      "id": "wf_c7da29e6f9b35522",
-      "name": "Realtime Notion Todoist 2-way Sync Template",
-      "discovery_score": 52,
-      "primary_category": "data-analytics",
-      "complexity": "expert",
-      "signals": [
-        "human-in-the-loop",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "advanced-api-orchestration",
-        "error-handling",
-        "documented",
-        "described"
-      ],
-      "cautions": [],
-      "near_duplicate_count": 2,
-      "source_id": "zie619",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 63,
+      "rank": 60,
       "id": "wf_7e9ee6fe01132210",
       "name": "Universal Social Media Content Generator with AI",
       "discovery_score": 52,
@@ -1690,7 +1614,7 @@
       "redistributable": false
     },
     {
-      "rank": 64,
+      "rank": 61,
       "id": "wf_61edf0aae13441a9",
       "name": "Rewrite viral LinkedIn posts in your voice with Google Gemini and Telegram approval",
       "discovery_score": 52,
@@ -1715,7 +1639,7 @@
       "redistributable": false
     },
     {
-      "rank": 65,
+      "rank": 62,
       "id": "wf_b241e6bc37f11654",
       "name": "AI-Powered n8n Workflow Documentation Generator",
       "discovery_score": 51,
@@ -1740,7 +1664,7 @@
       "redistributable": false
     },
     {
-      "rank": 66,
+      "rank": 63,
       "id": "wf_dcc4893ddd05c7c7",
       "name": "E-commerce Intelligence & Automated Customer Engagement Platform",
       "discovery_score": 51,
@@ -1765,30 +1689,7 @@
       "redistributable": false
     },
     {
-      "rank": 67,
-      "id": "wf_791172851dc287e2",
-      "name": "Automated Social Media Content Publishing Factory + System Prompt Composition",
-      "discovery_score": 51,
-      "primary_category": "social-media",
-      "complexity": "advanced",
-      "signals": [
-        "human-in-the-loop",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "error-handling",
-        "documented",
-        "described"
-      ],
-      "cautions": [],
-      "near_duplicate_count": 2,
-      "source_id": "zie619",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 68,
+      "rank": 64,
       "id": "wf_4b896acaea963678",
       "name": "Automate post-meeting tasks with Fireflies, GPT-4o & ClickUp",
       "discovery_score": 51,
@@ -1813,7 +1714,7 @@
       "redistributable": false
     },
     {
-      "rank": 69,
+      "rank": 65,
       "id": "wf_7204afe15a1f2008",
       "name": "Smart quality event risk orchestration for human supervision",
       "discovery_score": 51,
@@ -1838,7 +1739,7 @@
       "redistributable": false
     },
     {
-      "rank": 70,
+      "rank": 66,
       "id": "wf_7955fbeeac48478e",
       "name": "Extract timesheet data with Mistral OCR & Gmail human verification",
       "discovery_score": 50,
@@ -1863,7 +1764,7 @@
       "redistributable": false
     },
     {
-      "rank": 71,
+      "rank": 67,
       "id": "wf_28f8f030a7d12216",
       "name": "Generate long-form SEO articles from news with LINE approvals and Google Docs",
       "discovery_score": 50,
@@ -1888,7 +1789,7 @@
       "redistributable": false
     },
     {
-      "rank": 72,
+      "rank": 68,
       "id": "wf_f5a96c20903f46bf",
       "name": "LinkedIn content automation: AI post creation & images with sheet approval workflow",
       "discovery_score": 50,
@@ -1913,7 +1814,7 @@
       "redistributable": false
     },
     {
-      "rank": 73,
+      "rank": 69,
       "id": "wf_de49f94ab0872830",
       "name": "Analyze contract risk from PDFs with OpenAI, Supabase and Slack alerts",
       "discovery_score": 50,
@@ -1940,7 +1841,7 @@
       "redistributable": false
     },
     {
-      "rank": 74,
+      "rank": 70,
       "id": "wf_830d4518582c58c8",
       "name": "Lead analysis & personalized email generation with OpenAI, Firecrawl & gotoHuman",
       "discovery_score": 50,
@@ -1964,7 +1865,7 @@
       "redistributable": false
     },
     {
-      "rank": 75,
+      "rank": 71,
       "id": "wf_577b0adfba11b28b",
       "name": "Marketing Content Creating",
       "discovery_score": 50,
@@ -1989,7 +1890,7 @@
       "redistributable": false
     },
     {
-      "rank": 76,
+      "rank": 72,
       "id": "wf_19448ab114afc093",
       "name": "AI content creation and auto WordPress publishing with Pexels API image workflow",
       "discovery_score": 50,
@@ -2014,7 +1915,7 @@
       "redistributable": false
     },
     {
-      "rank": 77,
+      "rank": 73,
       "id": "wf_908540e6fd851a3e",
       "name": "JiraAgent",
       "discovery_score": 50,
@@ -2040,7 +1941,7 @@
       "redistributable": false
     },
     {
-      "rank": 78,
+      "rank": 74,
       "id": "wf_6b87fd4164ffd991",
       "name": "Realtime Notion Todoist 2 way Sync Template V2",
       "discovery_score": 49,
@@ -2066,7 +1967,7 @@
       "redistributable": false
     },
     {
-      "rank": 79,
+      "rank": 75,
       "id": "wf_3b6f723e52b300db",
       "name": "Create & track LinkedIn posts with Google Sheets, GPT-5.1, Unsplash, and Sona",
       "discovery_score": 49,
@@ -2090,7 +1991,7 @@
       "redistributable": false
     },
     {
-      "rank": 80,
+      "rank": 76,
       "id": "wf_3289f4a5781e1083",
       "name": "How to connect Google ecosystem with ChatGPT App & OpenAI Agent Builder (using MCP)",
       "discovery_score": 49,
@@ -2114,7 +2015,7 @@
       "redistributable": false
     },
     {
-      "rank": 81,
+      "rank": 77,
       "id": "wf_e29ca7080ce7420c",
       "name": "Social Media Tutorial",
       "discovery_score": 49,
@@ -2138,7 +2039,7 @@
       "redistributable": false
     },
     {
-      "rank": 82,
+      "rank": 78,
       "id": "wf_37318721be30e517",
       "name": "AI-generated LinkedIn posts with human approval using GPT-4, GoToHuman & Blotato",
       "discovery_score": 49,
@@ -2163,7 +2064,7 @@
       "redistributable": false
     },
     {
-      "rank": 83,
+      "rank": 79,
       "id": "wf_1439adb490b256fc",
       "name": "Fashion size estimator v2",
       "discovery_score": 49,
@@ -2189,7 +2090,7 @@
       "redistributable": false
     },
     {
-      "rank": 84,
+      "rank": 80,
       "id": "wf_d5291d2046e5b680",
       "name": "2025 Nov - Quality Assurance: review newsletter before sending to subscribers (LLM Judge)",
       "discovery_score": 49,
@@ -2215,7 +2116,7 @@
       "redistributable": false
     },
     {
-      "rank": 85,
+      "rank": 81,
       "id": "wf_04839b8d187367d3",
       "name": "Sync tasks between Notion and Todoist in both directions with Redis",
       "discovery_score": 48,
@@ -2241,7 +2142,7 @@
       "redistributable": false
     },
     {
-      "rank": 86,
+      "rank": 82,
       "id": "wf_ea9a05596a499ee6",
       "name": "Sync tasks between Todoist and Notion with Redis-powered 2-way logic",
       "discovery_score": 48,
@@ -2267,7 +2168,7 @@
       "redistributable": false
     },
     {
-      "rank": 87,
+      "rank": 83,
       "id": "wf_45c57d9a0b74dd45",
       "name": "Auto-Extract & Approve Invoices with OpenAI, Jotform - Fraud Detection",
       "discovery_score": 48,
@@ -2291,7 +2192,7 @@
       "redistributable": false
     },
     {
-      "rank": 88,
+      "rank": 84,
       "id": "wf_733cb97214183024",
       "name": "Generate personalized sales outreach with GPT across LinkedIn, Email & WhatsApp",
       "discovery_score": 48,
@@ -2315,7 +2216,7 @@
       "redistributable": false
     },
     {
-      "rank": 89,
+      "rank": 85,
       "id": "wf_a0e43240e7011850",
       "name": "AI-driven academic promotion governance and performance validation system",
       "discovery_score": 48,
@@ -2339,7 +2240,7 @@
       "redistributable": false
     },
     {
-      "rank": 90,
+      "rank": 86,
       "id": "wf_fc4ea6c761acc185",
       "name": "AI-Powered Hiring: Resume Screening & Candidate Routing using Jotform",
       "discovery_score": 48,
@@ -2363,7 +2264,7 @@
       "redistributable": false
     },
     {
-      "rank": 91,
+      "rank": 87,
       "id": "wf_de27fe02bea50ef3",
       "name": "Generate blog articles from RSS feeds with AI review",
       "discovery_score": 48,
@@ -2387,7 +2288,7 @@
       "redistributable": false
     },
     {
-      "rank": 92,
+      "rank": 88,
       "id": "wf_d8af3d5c2a135836",
       "name": "VEED AI Talking Head Video Generator with Multi-Platform Publishing",
       "discovery_score": 47,
@@ -2413,7 +2314,7 @@
       "redistributable": false
     },
     {
-      "rank": 93,
+      "rank": 89,
       "id": "wf_5f6dd621af351f17",
       "name": "AI-powered YouTube meta generator with GPT-4o, Gemini & content enrichment",
       "discovery_score": 47,
@@ -2437,7 +2338,7 @@
       "redistributable": false
     },
     {
-      "rank": 94,
+      "rank": 90,
       "id": "wf_2c863d57538050b9",
       "name": "Contract Template Generator with E-Signature Integration",
       "discovery_score": 47,
@@ -2461,7 +2362,7 @@
       "redistributable": false
     },
     {
-      "rank": 95,
+      "rank": 91,
       "id": "wf_8b2a4f415f5d8089",
       "name": "[astro/nextjs] Assign cattegories / tags for article / post",
       "discovery_score": 47,
@@ -2485,7 +2386,7 @@
       "redistributable": false
     },
     {
-      "rank": 96,
+      "rank": 92,
       "id": "wf_211ca2d750dd4d38",
       "name": "AI email reply based on HubSpot data + Slack approval",
       "discovery_score": 47,
@@ -2509,7 +2410,7 @@
       "redistributable": false
     },
     {
-      "rank": 97,
+      "rank": 93,
       "id": "wf_e02963bbbc4110e5",
       "name": "Transform documents into engaging LinkedIn posts with GPT-4.1 and email approval",
       "discovery_score": 47,
@@ -2533,7 +2434,7 @@
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 94,
       "id": "wf_ef75c3c57cc81feb",
       "name": "Google form, AI, SEO, GEO optimization, human approval",
       "discovery_score": 47,
@@ -2557,7 +2458,7 @@
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 95,
       "id": "wf_d33bc807dcfab655",
       "name": "Automate RSS to Medium publishing with Groq, Gemini & Slack approval system",
       "discovery_score": 46,
@@ -2582,7 +2483,7 @@
       "redistributable": false
     },
     {
-      "rank": 100,
+      "rank": 96,
       "id": "wf_b73a7de5886f75de",
       "name": "SOL/USDT Multi-Timeframe AI Market Analyzer and Trader with Telegram Approval",
       "discovery_score": 46,
@@ -2594,6 +2495,98 @@
         "multi-stage",
         "multi-integration",
         "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 97,
+      "id": "wf_05d1fb65ef892c9a",
+      "name": "HR Job Posting and Evaluation with AI",
+      "discovery_score": 46,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "integration-rich",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 0,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 98,
+      "id": "wf_6bd655419aa54b2a",
+      "name": "HR Job Posting and Evaluation with AI",
+      "discovery_score": 46,
+      "primary_category": "operations",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "integration-rich",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 99,
+      "id": "wf_bc8111b96aeb6b93",
+      "name": "Calendly Onboarding and Offboarding",
+      "discovery_score": 46,
+      "primary_category": "operations",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 100,
+      "id": "wf_377ef8b8d303c629",
+      "name": "Easy Wordpress Content Creation from PDF Document + Human In The Loop with Gmail Approval",
+      "discovery_score": 46,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "multi-channel",
         "documented",
         "described"
       ],

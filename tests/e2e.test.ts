@@ -15,6 +15,8 @@ let root: string;
 
 const run = (script: string, ...args: string[]) =>
   execFileSync(process.execPath, ['--import', 'tsx', join(CODE, script), ...args], { cwd: CODE, env: { ...process.env, N8N_LIBRARY_ROOT: root }, encoding: 'utf8', stdio: 'pipe' });
+const runWithInput = (input: string, script: string, ...args: string[]) =>
+  execFileSync(process.execPath, ['--import', 'tsx', join(CODE, script), ...args], { cwd: CODE, env: { ...process.env, N8N_LIBRARY_ROOT: root, NO_COLOR: '1' }, encoding: 'utf8', input });
 
 /** sha256 of every generated file (catalog/, curation/queues/, reports/, workflows/library/). */
 function snapshot(): Record<string, string> {
@@ -122,5 +124,27 @@ describe('end-to-end pipeline on fixtures', () => {
     expect(run('scripts/validate/validate-catalog.ts')).toMatch(/curation intact/);
     // machine fields of the curated entry are unchanged by curation
     expect(shardFor(id).discovery.score).toBeGreaterThan(0);
+  }, 120_000);
+
+  it('review pack + interactive CLI session: decisions persist and survive rebuilds; reports reflect them', () => {
+    run('scripts/classify/build-catalog.ts');
+    const pack = JSON.parse(readFileSync(join(root, 'curation/review-pack.json'), 'utf8'));
+    expect(pack.size).toBeGreaterThan(0);
+    const before = JSON.parse(readFileSync(join(root, 'curation/curation.json'), 'utf8')).workflows;
+    const out = runWithInput('why Solid pattern\nf\nq\n', 'scripts/curate/curate.ts', '--pack', '--all');
+    expect(out).toMatch(/Workflow 1\//);
+    expect(out).toMatch(/featured saved/);
+    const first = pack.candidates[0].id;
+    const after = JSON.parse(readFileSync(join(root, 'curation/curation.json'), 'utf8')).workflows;
+    expect(after[first]).toEqual({ status: 'featured', featured: true, why_saved: 'Solid pattern' });
+    for (const [id, v] of Object.entries(before)) if (id !== first) expect(after[id]).toEqual(v);
+    run('scripts/classify/build-catalog.ts');
+    expect(JSON.parse(readFileSync(join(root, 'curation/curation.json'), 'utf8')).workflows).toEqual(after);
+    const curated = JSON.parse(readFileSync(join(root, 'catalog/curated.json'), 'utf8'));
+    expect(curated.workflows.find((w: { id: string }) => w.id === first)).toMatchObject({ curation: { featured: true, why_saved: 'Solid pattern' } });
+    expect(curated.workflows.every((w: { curation: { status: string | null } }) => w.curation.status !== 'archived')).toBe(true);
+    const cal = JSON.parse(readFileSync(join(root, 'reports/curation-calibration.json'), 'utf8'));
+    expect(cal.by_status.featured).toBeGreaterThanOrEqual(1);
+    expect(run('scripts/validate/validate-catalog.ts')).toMatch(/curation intact/);
   }, 120_000);
 });

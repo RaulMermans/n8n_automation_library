@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "classifier_version": "1.1.0",
-  "discovery_version": "1.1.0",
+  "discovery_version": "1.2.0",
   "extraction_version": "1.1.0",
   "search_index_version": "1.0.0",
   "counts": {
@@ -36,8 +36,12 @@
       "curation/queues/human-in-the-loop.json",
       "curation/queues/advanced-expert.json"
     ],
+    "curated": "catalog/curated.json",
+    "review_pack": "curation/review-pack.json",
     "reports": [
-      "reports/other-analysis.json"
+      "reports/other-analysis.json",
+      "reports/curation-calibration.json",
+      "reports/graph-quality.json"
     ]
   },
   "sources": [
@@ -370,6 +374,10 @@
       {
         "id": "mostly-unconnected",
         "penalty": 30
+      },
+      {
+        "id": "broken-connections",
+        "penalty": 15
       },
       {
         "id": "very-small",

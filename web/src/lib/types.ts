@@ -5,6 +5,10 @@
 export type { CatalogEntry } from '../../../src/core/catalog';
 export type { SearchRecord } from '../../../src/discovery/search-index';
 export type { QueueFile } from '../../../src/discovery/queues';
+import type { curatedList } from '../../../src/discovery/calibration';
+/** catalog/curated.json — human-curated workflows only (never machine-ranked). */
+export type CuratedFile = ReturnType<typeof curatedList>;
+export type CuratedWorkflow = CuratedFile['workflows'][number];
 
 export interface ManifestSource {
   source_id: string;

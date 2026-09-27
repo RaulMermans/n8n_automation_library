@@ -6,7 +6,7 @@ Every workflow keeps its **original JSON untouched**, its **full provenance** (r
 layer of **machine-generated metadata**: category, complexity, integrations, triggers, architecture patterns, tags and
 structural metrics. Human curation lives in a separate layer that the pipeline never writes to.
 
-## Current stage: interactive static library (Sprint 3)
+## Current stage: visual explorer + curation calibration (Sprint 4)
 
 | | |
 |---|---|
@@ -38,7 +38,7 @@ sources/licenses/          upstream license texts
 curation/curation.json     human curation (featured / recommended / reference / experimental / archived) — edited via `npm run curate`
 schemas/                   JSON Schema for a catalog entry
 src/ scripts/ tests/       the local TypeScript pipeline
-docs/                      TAXONOMY · DISCOVERY · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
+docs/                      TAXONOMY · DISCOVERY · GRAPH · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
 web/                       static Next.js library (see web/README.md)
 ```
 
@@ -54,7 +54,7 @@ npm test
 
 npm run web:install && npm run web:build && npm run web:serve  # static site on http://localhost:4173
 
-npm run curate -- --next ai-agents                            # inspect the next review candidate
+npm run curate -- --pack                                      # review session over the 100-workflow calibration pack
 npm run curate -- wf_… --status recommended --quality 8 --why "…"   # record a human decision
 ```
 

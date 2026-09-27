@@ -6,7 +6,7 @@
   "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 100,
-  "eligible_total": 441,
+  "eligible_total": 440,
   "suppressed_near_duplicates": 41,
   "candidates": [
     {
@@ -2502,31 +2502,6 @@
     },
     {
       "rank": 96,
-      "id": "wf_824fab7d2371f551",
-      "name": "Personal Assistant",
-      "discovery_score": 48,
-      "primary_category": "ai-agents",
-      "complexity": "intermediate",
-      "signals": [
-        "agentic",
-        "mcp-enabled",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-integration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 97,
       "id": "wf_701ce1e60de1b7f2",
       "name": "Build an MCP server with Airtable",
       "discovery_score": 48,
@@ -2551,7 +2526,7 @@
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 97,
       "id": "wf_779bba223043810d",
       "name": "Build an MCP Server with Google Calendar",
       "discovery_score": 48,
@@ -2576,7 +2551,7 @@
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 98,
       "id": "wf_05f625e844058458",
       "name": "BrightData Weekly Comparison",
       "discovery_score": 47,
@@ -2600,9 +2575,33 @@
       "redistributable": false
     },
     {
-      "rank": 100,
+      "rank": 99,
       "id": "wf_b48b75b1cb4ea9ec",
       "name": "Automated Lead Collection to SendPulse and AI-Generated Welcome Emails/SMS",
+      "discovery_score": 47,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-calling",
+        "multi-stage",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 100,
+      "id": "wf_4b637ee31fcd9e1f",
+      "name": "Generate personalized email to stakeholder",
       "discovery_score": 47,
       "primary_category": "ai-agents",
       "complexity": "advanced",

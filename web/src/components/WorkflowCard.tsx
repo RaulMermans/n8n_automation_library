@@ -43,7 +43,8 @@ export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLa
         <AvailabilityBadge redistributable={r.redistributable} />
         {r.synthetic && <SyntheticBadge />}
         {r.near_duplicate_count > 1 && <span className="badge badge--variants" title="Other workflows share this logic">{r.near_duplicate_count - 1} variant{r.near_duplicate_count > 2 ? 's' : ''}</span>}
-        {(r.featured || r.curation_status) && <span className="badge badge--curated">{r.featured ? 'Featured' : r.curation_status}</span>}
+        {r.featured && <span className="badge badge--curated" title="Explicitly selected by a human curator">★ Featured</span>}
+        {!r.featured && r.curation_status && r.curation_status !== 'archived' && <span className="badge badge--recommended" title="Human curation status">{r.curation_status}</span>}
       </div>
     </article>
   );
@@ -72,3 +73,27 @@ export function CandidateCard({ c, categoryLabel }: { c: Candidate; categoryLabe
 }
 
 export { ArchChip };
+
+/** Human-curated card: visually distinct from machine-ranked cards (no discovery score shown as the headline). */
+export function CuratedCard({ w, categoryLabel }: { w: import('@/lib/types').CuratedWorkflow; categoryLabel?: string }) {
+  const featured = w.curation.featured || w.curation.status === 'featured';
+  return (
+    <article className={`${cardClass(w.primary_category)}${featured ? ' card--featured' : ''}`} style={hueStyle(w.primary_category)} aria-labelledby={`c-${w.id}`}>
+      <div className="card__top">
+        <span className="curator-label">{featured ? 'Featured by a curator' : `${w.curation.status ?? 'Rated'} by a curator`}</span>
+        <CategoryTag id={w.primary_category} label={categoryLabel} />
+      </div>
+      <h3 className="card__title" id={`c-${w.id}`}><Link href={workflowHref(w.id)}>{w.name}</Link></h3>
+      {w.curation.why_saved ? <p className="curator-why">{w.curation.why_saved}</p> : w.description && <p className="card__desc">{w.description}</p>}
+      <div className="card__meta">
+        <ComplexityMeter level={w.complexity} />
+        {w.integrations.length > 0 && <span className="card__integrations">{w.integrations.filter((i) => i !== 'HTTP/API').slice(0, 4).map((i) => <span key={i}>{i}</span>)}</span>}
+      </div>
+      <div className="card__foot">
+        {w.curation.quality_score !== null && <span className="chip chip--accent" title="Score given by the human curator (0–10)">curator {w.curation.quality_score}/10</span>}
+        <AvailabilityBadge redistributable={w.redistributable} />
+        {w.synthetic && <SyntheticBadge />}
+      </div>
+    </article>
+  );
+}

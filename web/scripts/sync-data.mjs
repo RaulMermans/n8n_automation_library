@@ -15,6 +15,7 @@ const items = [
   ['catalog/manifest.json', 'catalog/manifest.json'],
   ['catalog/search-index.json', 'catalog/search-index.json'],
   ['catalog/stats.json', 'catalog/stats.json'],
+  ['catalog/curated.json', 'catalog/curated.json'],
   ['catalog/workflows', 'catalog/workflows'],
   ['curation/queues', 'curation/queues'],
   ['workflows/library', 'workflows/library'],

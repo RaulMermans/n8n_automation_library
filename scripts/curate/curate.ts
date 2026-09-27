@@ -1,20 +1,27 @@
 /**
- * npm run curate -- <wf_id>                              inspect a workflow
- * npm run curate -- <wf_id> --status recommended         set human curation (writes curation/curation.json only)
- *   --status <featured|recommended|reference|experimental|archived|none>
- *   --quality <0-10|none>   --featured | --no-featured   --why "<text>"   --notes "<text>"   --clear
- * npm run curate -- --next <queue>                       show the next uncurated candidate from a queue
+ * Human curation CLI. The ONLY code that writes curation/curation.json, and only on explicit human input.
  *
- * This is the ONLY code path that writes curation/curation.json, and only on explicit flags.
- * Run `npm run build` afterwards to propagate decisions into shards, index and queues.
+ *   npm run curate -- <wf_id>                                inspect one workflow
+ *   npm run curate -- <wf_id> --status recommended …         record a decision non-interactively
+ *       --status <featured|recommended|reference|experimental|archived|none>  --quality <0-10|none>
+ *       --featured | --no-featured   --why "<text>"   --notes "<text>"   --clear
+ *   npm run curate -- --pack                                 review session over curation/review-pack.json
+ *   npm run curate -- --queue <name>                         review session over curation/queues/<name>.json
+ *       [--all] include already-decided · [--from <n>] start position
+ *   npm run curate -- --next <queue>                         show the next undecided candidate
+ *
+ * Run `npm run build` afterwards to propagate decisions into shards, index, queues and reports.
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
+import { createInterface } from 'node:readline';
 import { ROOT } from '../../src/core/registry.js';
 import { readEntry, shardPath } from '../../src/core/shards.js';
-import { emptyCuration, type CatalogEntry, type CurationStatus } from '../../src/core/catalog.js';
+import { type CurationStatus } from '../../src/core/catalog.js';
 import { applyCurationEdit, type CurationEdit } from '../../src/core/curation.js';
+import { runReviewSession } from '../../src/core/review-session.js';
+import { renderCard, pathsText } from './card.js';
 
 const CURATION_PATH = join(ROOT, 'curation/curation.json');
 const STATUSES = ['featured', 'recommended', 'reference', 'experimental', 'archived'];
@@ -24,13 +31,61 @@ const { values, positionals } = parseArgs({
   options: {
     status: { type: 'string' }, quality: { type: 'string' }, featured: { type: 'boolean' }, 'no-featured': { type: 'boolean' },
     why: { type: 'string' }, notes: { type: 'string' }, clear: { type: 'boolean' }, next: { type: 'string' },
+    queue: { type: 'string' }, pack: { type: 'boolean' }, all: { type: 'boolean' }, from: { type: 'string' },
   },
 });
 
-function loadFile() {
+const HEADER = '$comment';
+function loadFile(): { [HEADER]?: string; workflows: Record<string, any> } {
   return existsSync(CURATION_PATH) ? JSON.parse(readFileSync(CURATION_PATH, 'utf8')) : { workflows: {} };
 }
+function saveMap(map: Record<string, any>) {
+  const file = loadFile();
+  file.workflows = map;
+  writeFileSync(CURATION_PATH, JSON.stringify(file, null, 2) + '\n');
+}
 
+// ---------- review sessions ----------
+if (values.queue || values.pack) {
+  const file = values.pack ? join(ROOT, 'curation/review-pack.json') : join(ROOT, 'curation/queues', `${values.queue}.json`);
+  if (!existsSync(file)) {
+    const available = existsSync(join(ROOT, 'curation/queues')) ? readdirSync(join(ROOT, 'curation/queues')).map((f) => f.replace(/\.json$/, '')).join(', ') : '';
+    console.error(`No ${values.pack ? 'review pack' : `queue "${values.queue}"`}. ${available ? `Available queues: ${available}` : 'Run npm run build first.'}`);
+    process.exit(1);
+  }
+  const ids: string[] = JSON.parse(readFileSync(file, 'utf8')).candidates.map((c: { id: string }) => c.id);
+  const rl = createInterface({ input: process.stdin, output: process.stdout, terminal: process.stdin.isTTY });
+  const lines: string[] = [];
+  const waiters: ((l: string | null) => void)[] = [];
+  let closed = false;
+  rl.on('line', (l) => (waiters.length ? waiters.shift()!(l) : lines.push(l)));
+  rl.on('close', () => { closed = true; while (waiters.length) waiters.shift()!(null); });
+  const from = values.from ? Number(values.from) - 1 : undefined;
+  await runReviewSession({
+    ids,
+    title: values.pack ? 'review pack (curation/review-pack.json)' : `queue ${values.queue}`,
+    load: readEntry,
+    render: renderCard,
+    paths: pathsText,
+    read: () => loadFile().workflows ?? {},
+    persist: saveMap,
+    includeDecided: values.all,
+    startAt: from !== undefined && Number.isInteger(from) && from >= 0 ? from : undefined,
+    io: {
+      print: (t) => console.log(t),
+      prompt: (q) => {
+        process.stdout.write(q);
+        if (lines.length) { const l = lines.shift()!; if (!process.stdin.isTTY) process.stdout.write(l + '\n'); return Promise.resolve(l); }
+        if (closed) return Promise.resolve(null);
+        return new Promise((res) => waiters.push((l) => { if (l !== null && !process.stdin.isTTY) process.stdout.write(l + '\n'); res(l); }));
+      },
+    },
+  });
+  rl.close();
+  process.exit(0);
+}
+
+// ---------- single workflow ----------
 if (values.next) {
   const qp = join(ROOT, 'curation/queues', `${values.next}.json`);
   if (!existsSync(qp)) { console.error(`No queue "${values.next}".`); process.exit(1); }
@@ -43,13 +98,12 @@ if (values.next) {
 
 const id = positionals[0];
 if (!id || !/^wf_[0-9a-f]{16}$/.test(id)) {
-  console.error('Usage: npm run curate -- <wf_id> [--status s] [--quality n] [--featured|--no-featured] [--why t] [--notes t] [--clear]\n       npm run curate -- --next <queue>');
+  console.error('Usage: npm run curate -- <wf_id> [--status s] [--quality n] [--featured|--no-featured] [--why t] [--notes t] [--clear]\n       npm run curate -- --pack | --queue <name> [--all] [--from n]\n       npm run curate -- --next <queue>');
   process.exit(1);
 }
 const e = readEntry(id);
 if (!e) { console.error(`Unknown workflow ${id} (looked in ${shardPath(id)}).`); process.exit(1); }
 
-// ---------- optional edit ----------
 const edit: CurationEdit = {};
 if (values.clear) edit.clear = true;
 if (values.status !== undefined) {
@@ -66,44 +120,12 @@ if (values['no-featured']) edit.featured = false;
 if (values.why !== undefined) edit.why_saved = values.why || null;
 if (values.notes !== undefined) edit.notes = values.notes || null;
 
-let curation: CatalogEntry['curation'] = e.curation;
+let current = loadFile().workflows?.[id];
 if (Object.keys(edit).length) {
-  const file = loadFile();
-  file.workflows = applyCurationEdit(file.workflows ?? {}, id, edit);
-  writeFileSync(CURATION_PATH, JSON.stringify(file, null, 2) + '\n');
-  curation = { ...emptyCuration(), ...(file.workflows[id] ?? {}) };
+  const map = applyCurationEdit(loadFile().workflows ?? {}, id, edit);
+  saveMap(map);
+  current = map[id];
   console.log('✓ curation/curation.json updated — run `npm run build` to propagate.\n');
 }
-
-// ---------- display ----------
-const c = e.classification, m = e.metrics, s = e.source, d = e.discovery, nd = e.near_duplicate;
-const line = (k: string, v: unknown) => console.log(`${k.padEnd(18)} ${v === null || v === undefined || v === '' ? '—' : v}`);
-console.log(`${e.name}\n${'─'.repeat(Math.min(80, e.name.length))}`);
-if (e.description) console.log(e.description + '\n');
-line('id', e.id);
-line('category', `${c.primary_category}${c.secondary_categories.length ? ` (+ ${c.secondary_categories.join(', ')})` : ''}`);
-line('complexity', `${c.complexity} · ${c.complexity_score}/100 (structural ${c.complexity_breakdown.structural}, integration ${c.complexity_breakdown.integration}, logic ${c.complexity_breakdown.logic}, architecture ${c.complexity_breakdown.architecture})`);
-line('discovery', `${d.score}/100  (machine inspection priority — not a quality score)`);
-line('  signals', d.signals.join(', '));
-line('  cautions', d.cautions.join(', '));
-line('integrations', e.integrations.join(', '));
-line('architecture', c.architecture.join(', '));
-line('triggers', e.triggers.join(', '));
-line('metrics', `${m.nodes} nodes · ${m.connections} connections · ${m.branches} branches · ${m.triggers} triggers · ${m.ai_nodes} AI · ${m.code_nodes} code · ${m.http_nodes} HTTP · ${m.subworkflow_nodes} sub-workflow · ${m.sticky_notes} notes`);
-line('tags', c.tags.join(', '));
-line('source', `${s.source_id} (${s.repository ?? 'local'}) @ ${s.commit?.slice(0, 10) ?? '—'}`);
-line('source path', s.path);
-line('source url', s.url);
-line('n8n template', s.n8n_template_url);
-line('license', `${s.license ?? 'unknown'} · status ${s.license_status}${s.upstream_license ? ` · upstream ${s.upstream_license}` : ''}`);
-line('synthetic', s.synthetic ? 'YES (machine-generated upstream)' : 'no');
-line('redistributable', s.redistributable ? 'yes' : 'no — catalog only');
-line('workflow json', e.library_path ?? '— (not redistributed; use source url)');
-line('exact duplicates', e.provenance.duplicate_count ? `${e.provenance.duplicate_count}: ${e.provenance.duplicate_sources.map((x) => `${x.source_id}:${x.path}`).slice(0, 3).join('; ')}${e.provenance.duplicate_count > 3 ? ' …' : ''}` : 'none');
-line('near-duplicates', nd ? `${nd.group_id} · ${nd.count} variants · ${nd.is_representative ? 'THIS is the representative' : `representative ${nd.representative_id}`} · others: ${nd.variant_ids.join(', ')}` : 'none');
-console.log('\nHuman curation');
-line('  status', curation.status);
-line('  quality_score', curation.quality_score);
-line('  featured', curation.featured);
-line('  why_saved', curation.why_saved);
-line('  notes', curation.notes);
+console.log(renderCard(e, current));
+console.log('\n' + pathsText(e));

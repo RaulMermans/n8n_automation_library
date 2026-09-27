@@ -1,6 +1,8 @@
 'use client';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { useCallback, useRef, type KeyboardEvent } from 'react';
+import { GraphPanel, HowItWorks } from './graph/GraphPanel';
 import { loadEntries, loadEntry, loadManifest, ID_RE, DataError } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
 import { duplicateSourceUrl } from '@/lib/json-actions';
@@ -13,7 +15,13 @@ import { ErrorState, LoadingGrid } from './States';
 import { libraryHref } from '@/lib/url-state';
 
 export function WorkflowView() {
-  const id = useSearchParams().get('id') ?? '';
+  const params = useSearchParams();
+  const id = params.get('id') ?? '';
+  const rawView = params.get('view');
+  const view: View = rawView === 'graph' || rawView === 'json' ? rawView : 'overview';
+  const router = useRouter();
+  const pathname = usePathname();
+  const setView = useCallback((v: View) => router.replace(`${pathname}?id=${id}${v === 'overview' ? '' : `&view=${v}`}`, { scroll: false }), [router, pathname, id]);
   const data = useAsync(async () => {
     const [manifest, entry] = await Promise.all([loadManifest(), loadEntry(id)]);
     return { manifest, entry };
@@ -31,10 +39,35 @@ export function WorkflowView() {
     return <div className="container detail"><ErrorState title={notFound ? 'Workflow not found' : 'This workflow could not be loaded'} error={data.error} onRetry={notFound ? undefined : data.retry} /></div>;
   }
   if (!data.data) return <div className="container detail"><LoadingGrid count={2} label="Loading workflow" /></div>;
-  return <Detail entry={data.data.entry} manifest={data.data.manifest} />;
+  return <Detail entry={data.data.entry} manifest={data.data.manifest} view={view} setView={setView} />;
 }
 
-function Detail({ entry: e, manifest }: { entry: CatalogEntry; manifest: Manifest }) {
+type View = 'overview' | 'graph' | 'json';
+const VIEWS: { id: View; label: string }[] = [{ id: 'overview', label: 'Overview' }, { id: 'graph', label: 'Graph' }, { id: 'json', label: 'JSON' }];
+
+function DetailTabs({ view, setView, local }: { view: View; setView: (v: View) => void; local: boolean }) {
+  const refs = useRef<(HTMLButtonElement | null)[]>([]);
+  const onKey = (e: KeyboardEvent, i: number) => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!d) return;
+    e.preventDefault();
+    const n = (i + d + VIEWS.length) % VIEWS.length;
+    setView(VIEWS[n].id);
+    refs.current[n]?.focus();
+  };
+  return (
+    <div className="tabs" role="tablist" aria-label="Workflow views">
+      {VIEWS.map((v, i) => (
+        <button key={v.id} ref={(el) => { refs.current[i] = el; }} type="button" role="tab" id={`tab-${v.id}`} aria-selected={view === v.id} aria-controls="view-panel"
+          tabIndex={view === v.id ? 0 : -1} className="tab" onClick={() => setView(v.id)} onKeyDown={(e) => onKey(e, i)}>
+          {v.label}{v.id !== 'overview' && !local && <span className="tab__note"> · source only</span>}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function Detail({ entry: e, manifest, view, setView }: { entry: CatalogEntry; manifest: Manifest; view: View; setView: (v: View) => void }) {
   const labels = Object.fromEntries(manifest.vocabularies.categories.map((c) => [c.id, c.label]));
   const src = manifest.sources.find((s) => s.source_id === e.source.source_id);
   const sourceLabel = SOURCE_LABEL[e.source.source_id] ?? e.source.repository ?? e.source.source_id;
@@ -60,12 +93,18 @@ function Detail({ entry: e, manifest }: { entry: CatalogEntry; manifest: Manifes
           <ComplexityMeter level={c.complexity} score={c.complexity_score} />
           <AvailabilityBadge redistributable={e.source.redistributable} />
           {e.source.synthetic && <SyntheticBadge />}
-          {e.curation.featured && <span className="badge badge--curated">Featured</span>}
+          {e.curation.featured && <span className="badge badge--curated" title="Explicitly selected by a human curator">Featured · curator pick</span>}
+          {!e.curation.featured && e.curation.status && e.curation.status !== 'archived' && <span className="badge badge--recommended" title="Human curation status">{humanize(e.curation.status)} · curator</span>}
         </div>
       </header>
 
+      <DetailTabs view={view} setView={setView} local={e.source.redistributable} />
+      <div id="view-panel" role="tabpanel" aria-labelledby={`tab-${view}`}>
+      {view === 'graph' ? <div style={{ paddingTop: 20 }}><GraphPanel entry={e} /></div> : (
       <div className="detail__layout">
         <div>
+          {view === 'json' ? <JsonPanel entry={e} sourceLabel={sourceLabel} /> : (<>
+          <HowItWorks entry={e} onOpenGraph={() => setView('graph')} />
           <section className="panel" aria-labelledby="arch-h">
             <h2 id="arch-h">Architecture</h2>
             {c.architecture.length ? <div className="chips">{c.architecture.map((a) => <ArchChip key={a} id={a} />)}</div> : <p className="caption">No special architecture detected: a straightforward trigger → action workflow.</p>}
@@ -101,14 +140,13 @@ function Detail({ entry: e, manifest }: { entry: CatalogEntry; manifest: Manifes
             ) : <p className="caption">Uses only built-in n8n nodes.</p>}
           </section>
 
-          <div style={{ marginTop: 16 }}><JsonPanel entry={e} sourceLabel={sourceLabel} /></div>
-
           <Variants entry={e} labels={labels} />
+          </>)}
         </div>
 
         <aside className="detail__aside" aria-label="Workflow facts">
           <section className="panel" aria-labelledby="disc-h" id="discovery">
-            <h2 id="disc-h">Discovery signal</h2>
+            <h2 id="disc-h">Discovery signal · machine</h2>
             <div className="discovery-score"><b>{d.score}</b><span>/ 100</span></div>
             <p className="caption">Machine-generated inspection priority from documented rules: <strong>not a quality rating</strong>. <Link href="/about/#discovery">How it is computed</Link></p>
             {d.signals.length > 0 && <div className="chips" style={{ marginTop: 10 }}>{d.signals.map((s) => <SignalChip key={s} id={s} />)}</div>}
@@ -150,7 +188,7 @@ function Detail({ entry: e, manifest }: { entry: CatalogEntry; manifest: Manifes
 
           {curated && (
             <section className="panel" aria-labelledby="cur-h">
-              <h2 id="cur-h">Curation</h2>
+              <h2 id="cur-h">Human curation</h2>
               <dl className="facts">
                 {e.curation.status && (<><dt>Status</dt><dd>{humanize(e.curation.status)}</dd></>)}
                 <dt>Featured</dt><dd>{e.curation.featured ? 'Yes' : 'No'}</dd>
@@ -162,6 +200,8 @@ function Detail({ entry: e, manifest }: { entry: CatalogEntry; manifest: Manifes
             </section>
           )}
         </aside>
+      </div>
+      )}
       </div>
     </article>
   );

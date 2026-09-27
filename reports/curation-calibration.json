@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "note": "No human curation recorded yet. Review workflows with `npm run curate -- --pack` and rebuild.",
+  "reviewed": 0,
+  "review_pack": {
+    "size": 100,
+    "reviewed": 0
+  },
+  "by_status": {},
+  "featured_flag": 0,
+  "quality_score": null,
+  "by_human_status": {},
+  "signals_among_featured_or_recommended": {},
+  "cautions_among_archived": {}
+}

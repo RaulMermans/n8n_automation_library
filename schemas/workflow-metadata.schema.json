@@ -135,6 +135,7 @@
       "enum": [
         "synthetic",
         "mostly-unconnected",
+        "broken-connections",
         "very-small",
         "near-duplicate",
         "generic-name",

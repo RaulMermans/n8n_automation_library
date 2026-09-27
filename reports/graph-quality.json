@@ -1,0 +1,36 @@
+{
+  "graph_version": "1.0.0",
+  "scope": "redistributable workflows (graphs are only rendered for these)",
+  "workflows": 14482,
+  "layout": {
+    "original": 13832,
+    "computed": 650
+  },
+  "node_count": {
+    "p50": 5,
+    "p90": 14,
+    "p99": 34,
+    "max": 174,
+    "above_interactive_limit": 0,
+    "interactive_limit": 250
+  },
+  "broken_connections": {
+    "workflows": 2731,
+    "with_dangling_targets": 2731,
+    "with_id_keyed_only": 0,
+    "by_source": {
+      "ker102:workflows/initial_megapack/": 1363,
+      "zie619:": 1363,
+      "ker102:workflows/ai-automation-lab/": 5
+    }
+  },
+  "duplicate_node_names": 6,
+  "fully_unconnected": {
+    "workflows": 4116,
+    "by_source": {
+      "ker102:workflows/initial_megapack/": 2057,
+      "zie619:": 2057,
+      "ker102:workflows/ai-automation-lab/": 2
+    }
+  }
+}

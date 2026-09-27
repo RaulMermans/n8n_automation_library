@@ -117,6 +117,7 @@
   "by_caution": {
     "near-duplicate": 994,
     "catalog-only": 810,
+    "broken-connections": 570,
     "generic-name": 559,
     "mostly-unconnected": 339,
     "sparse-metadata": 242,

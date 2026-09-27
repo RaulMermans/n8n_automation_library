@@ -2,11 +2,11 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
-import { loadManifest, loadQueue, loadStats } from '@/lib/data';
+import { loadCurated, loadManifest, loadQueue, loadStats } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
 import { libraryHref } from '@/lib/url-state';
 import type { Filters } from '@/lib/search';
-import { CandidateCard } from './WorkflowCard';
+import { CandidateCard, CuratedCard } from './WorkflowCard';
 import { ErrorState, LoadingGrid } from './States';
 import { hueStyle } from './Chips';
 import { categoryIsNeutral } from '@/lib/labels';
@@ -28,6 +28,7 @@ export function HomeView() {
     const [manifest, stats] = await Promise.all([loadManifest(), loadStats()]);
     return { manifest, stats };
   }, 'home');
+  const curatedData = useAsync(() => loadCurated().catch(() => null), 'curated');
   const queues = useAsync(async () => {
     const settled = await Promise.allSettled(ROWS.map((r) => loadQueue(r.queue)));
     return settled.map((s) => (s.status === 'fulfilled' ? s.value : null));
@@ -35,7 +36,9 @@ export function HomeView() {
 
   const labels = meta.data ? Object.fromEntries(meta.data.manifest.vocabularies.categories.map((c) => [c.id, c.label])) : {};
   const counts = meta.data?.manifest.counts;
-  const curated = meta.data?.stats.totals.curated ?? 0;
+  const curatedList = curatedData.data?.workflows ?? [];
+  const featured = curatedList.filter((w) => w.curation.featured || w.curation.status === 'featured');
+  const recommended = curatedList.filter((w) => !(w.curation.featured || w.curation.status === 'featured'));
 
   return (
     <>
@@ -68,10 +71,24 @@ export function HomeView() {
       <div className="container">
         {meta.error && <div className="section"><ErrorState title="Library data could not be loaded" error={meta.error} onRetry={meta.retry} /></div>}
 
-        {curated === 0 && meta.data && (
+        {featured.length > 0 && (
+          <section className="section--featured" aria-labelledby="featured-h">
+            <div className="section__head"><div><h2 id="featured-h">Featured</h2><p>Explicitly selected by a human curator after reviewing the workflow.</p></div></div>
+            <div className="grid">{featured.slice(0, 8).map((w) => <CuratedCard key={w.id} w={w} categoryLabel={labels[w.primary_category]} />)}</div>
+          </section>
+        )}
+        {recommended.length > 0 && (
+          <section className="section--featured" aria-labelledby="recommended-h">
+            <div className="section__head"><div><h2 id="recommended-h">Curator recommendations</h2><p>Human judgement: recommended, reference and experimental picks.</p></div>
+              <Link className="btn btn--small" href={libraryHref({ curated: true })}>All curated →</Link></div>
+            <div className="grid">{recommended.slice(0, 8).map((w) => <CuratedCard key={w.id} w={w} categoryLabel={labels[w.primary_category]} />)}</div>
+          </section>
+        )}
+        {curatedData.data && meta.data && (
           <div className="section">
             <div className="notice">
-              <span><strong>No human-featured workflows yet.</strong> The sections below are ranked by a machine discovery signal: a starting point for inspection, not a verdict on quality.</span>
+              <span>{curatedList.length === 0 ? <><strong>No human-featured workflows yet.</strong> </> : <><strong>Below: machine-ranked, not curated.</strong> </>}
+                The sections below are ranked by a machine discovery signal: a starting point for inspection, not a verdict on quality.</span>
             </div>
           </div>
         )}
@@ -84,8 +101,9 @@ export function HomeView() {
             <section key={row.queue} className="section" aria-labelledby={`row-${row.queue}`}>
               <div className="section__head">
                 <div>
+                  <p className="machine-label">High signal · machine-ranked</p>
                   <h2 id={`row-${row.queue}`}>{row.title}</h2>
-                  <p>{row.blurb} · machine-ranked by discovery signal</p>
+                  <p>{row.blurb}</p>
                 </div>
                 <Link className="btn btn--small" href={libraryHref({ ...row.browse, sort: 'discovery' })}>Browse all →</Link>
               </div>

@@ -27,6 +27,9 @@ import { nearDuplicateGroups } from '../../src/discovery/near-duplicates.js';
 import { QUEUES, buildQueue } from '../../src/discovery/queues.js';
 import { toSearchRecord, SEARCH_INDEX_VERSION } from '../../src/discovery/search-index.js';
 import { otherAnalysis } from '../../src/discovery/other-analysis.js';
+import { buildReviewPack } from '../../src/discovery/review-pack.js';
+import { calibrationReport, curatedList } from '../../src/discovery/calibration.js';
+import { buildGraph, connectionIntegrity, MAX_INTERACTIVE_NODES, GRAPH_VERSION } from '../../src/graph/index.js';
 
 const LIBRARY_DIR = join(ROOT, 'workflows/library');
 const CATALOG_DIR = join(ROOT, 'catalog');
@@ -71,6 +74,7 @@ const ids = new Set<string>();
 const entries: CatalogEntry[] = [];
 const rawScores = new Map<string, Partial<Record<string, number>>>();
 const libraryFiles = new Set<string>();
+const graphStats: { source: string; nodes: number; layout: string; dangling: number; byId: number; dup: number; unconnected: number }[] = [];
 const t0 = Date.now();
 
 for (const [i, hash] of hashes.entries()) {
@@ -89,9 +93,15 @@ for (const [i, hash] of hashes.entries()) {
   const description = deriveDescription(workflow, sidecar, name.value);
   const { features, classification, rawCategoryScores } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic });
   rawScores.set(id, rawCategoryScores);
+  const integrity = connectionIntegrity(workflow);
   const discovery = computeDiscovery(features, classification, {
     name: name.value, nameOrigin: name.origin, hasDescription: !!description, synthetic: pol.synthetic, redistributable: pol.redistributable,
+    brokenConnections: integrity.dangling > 0 || integrity.byId > 0,
   });
+  if (pol.redistributable) {
+    const g = buildGraph(workflow);
+    graphStats.push({ source: `${src.id}:${pol.subset ?? ''}`, nodes: g.nodes.length, layout: g.layout, dangling: g.issues.dangling, byId: g.issues.byId, dup: g.issues.duplicateNames, unconnected: g.nodes.filter((n) => !g.edges.some((e) => e.source === n.id || e.target === n.id)).length });
+  }
 
   let library_path: string | null = null;
   if (pol.redistributable) {
@@ -178,8 +188,28 @@ for (const f of readdirSync(QUEUE_DIR)) if (!QUEUES.some((q) => `${q.id}.json` =
 const queues = QUEUES.map((q) => buildQueue(q, entries));
 for (const q of queues) writeFileSync(join(QUEUE_DIR, `${q.queue}.json`), json(q, true));
 
-// Other analysis
+// review pack, curated list, calibration + graph-quality reports
+const pack = buildReviewPack(entries);
+writeFileSync(join(ROOT, 'curation/review-pack.json'), json(pack, true));
+writeFileSync(join(CATALOG_DIR, 'curated.json'), json(curatedList(entries), true));
 mkdirSync(REPORT_DIR, { recursive: true });
+writeFileSync(join(REPORT_DIR, 'curation-calibration.json'), json(calibrationReport(entries, pack.candidates.map((c) => c.id)), true));
+{
+  const t = (xs: string[]) => Object.fromEntries(Object.entries(xs.reduce<Record<string, number>>((m, x) => ((m[x] = (m[x] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
+  const sizes = graphStats.map((g) => g.nodes).sort((a, b) => a - b);
+  const broken = graphStats.filter((g) => g.dangling || g.byId);
+  writeFileSync(join(REPORT_DIR, 'graph-quality.json'), json({
+    graph_version: GRAPH_VERSION,
+    scope: 'redistributable workflows (graphs are only rendered for these)',
+    workflows: graphStats.length,
+    layout: t(graphStats.map((g) => g.layout)),
+    node_count: { p50: sizes[Math.floor(sizes.length * 0.5)] ?? 0, p90: sizes[Math.floor(sizes.length * 0.9)] ?? 0, p99: sizes[Math.floor(sizes.length * 0.99)] ?? 0, max: sizes[sizes.length - 1] ?? 0, above_interactive_limit: sizes.filter((n) => n > MAX_INTERACTIVE_NODES).length, interactive_limit: MAX_INTERACTIVE_NODES },
+    broken_connections: { workflows: broken.length, with_dangling_targets: graphStats.filter((g) => g.dangling).length, with_id_keyed_only: graphStats.filter((g) => g.byId).length, by_source: t(broken.map((g) => g.source)) },
+    duplicate_node_names: graphStats.filter((g) => g.dup).length,
+    fully_unconnected: { workflows: graphStats.filter((g) => g.nodes >= 2 && g.unconnected === g.nodes).length, by_source: t(graphStats.filter((g) => g.nodes >= 2 && g.unconnected === g.nodes).map((g) => g.source)) },
+  }, true));
+}
+
 writeFileSync(join(REPORT_DIR, 'other-analysis.json'), json({ classifier_version: CLASSIFIER_VERSION, ...otherAnalysis(entries, rawScores) }, true));
 
 // ---------- stats ----------
@@ -289,7 +319,9 @@ const manifest = {
     shards: { path_template: 'catalog/workflows/{shard}.json', shard_rule: 'shard = id.slice(3, 5) (two hex chars after "wf_")', count: shards.size },
     workflow_json: { path_template: 'workflows/library/{shard}/{id}.json', rule: 'only when redistributable; equals the entry\'s library_path' },
     queues: QUEUES.map((q) => `curation/queues/${q.id}.json`),
-    reports: ['reports/other-analysis.json'],
+    curated: 'catalog/curated.json',
+    review_pack: 'curation/review-pack.json',
+    reports: ['reports/other-analysis.json', 'reports/curation-calibration.json', 'reports/graph-quality.json'],
   },
   sources: sources.map((s) => ({
     source_id: s.id,

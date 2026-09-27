@@ -1,6 +1,6 @@
 # Discovery score, signals, near-duplicates & review queues
 
-Discovery version **1.1.0** (`src/discovery/`). Everything here is deterministic, local and machine-generated.
+Discovery version **1.2.0** (`src/discovery/`). Everything here is deterministic, local and machine-generated.
 
 ## Four separate concepts
 
@@ -60,6 +60,7 @@ Every point of the score is explained by the published labels; `npm run validate
 | Caution | Penalty | Rule |
 |---|---|---|
 | `mostly-unconnected` | 30 | ≥ 10 nodes and connections < 25 % of nodes, **or** ≥ 3 nodes and no connections at all (1.1.0): node showcases / stripped exports whose "architecture" is not real |
+| `broken-connections` | 15 | a connection references a node that does not exist, or resolves only by node id (n8n resolves by name) — 1.2.0; see docs/GRAPH.md |
 | `synthetic` | 25 | upstream documents the file as machine-generated |
 | `very-small` | 20 | ≤ 2 functional nodes |
 | `near-duplicate` | 10 | in a near-duplicate group but not its representative |
@@ -112,17 +113,67 @@ next candidate moves up.
 
 ## Curation workflow
 
+Human decisions live only in `curation/curation.json`, and `npm run curate` is the only code that writes it.
+
+### Review sessions
+
 ```bash
-npm run curate -- --next ai-agents                 # show the next uncurated candidate of a queue
-npm run curate -- wf_3cd3d3c529196535              # inspect any workflow
-npm run curate -- wf_3cd3d3c529196535 --status recommended --quality 8 --why "Clean modular RAG reference"
-npm run curate -- wf_3cd3d3c529196535 --featured   # or --no-featured, --notes "...", --status none, --clear
-npm run build                                      # propagate into shards, search index and queues
+npm run curate -- --pack                 # the 100-workflow calibration pack (curation/review-pack.json)
+npm run curate -- --queue ai-agents      # any queue in curation/queues/
+    [--all] include already-decided   [--from <n>] start position
 ```
 
-`scripts/curate/curate.ts` is the only code that writes `curation/curation.json`, and only on explicit flags. It
-stores only non-default fields, with ids sorted. The build copies curation into entries verbatim, and `npm run validate`
-fails if any entry's curation differs from the file.
+Each workflow is shown as a review card:
+
+* name, description, category, complexity and discovery (signals, cautions)
+* integrations, architecture, triggers, nodes and connections, near-duplicate count
+* for downloadable workflows: the graph summary (flow or longest path, broken-connection warnings)
+* source, source URL, licence and availability, synthetic flag, and current human curation
+
+| Command | Effect |
+|---|---|
+| `f` · `r` · `e` · `x` · `a` | featured · recommended · reference · experimental · archived — saved immediately, then the next workflow |
+| `score <0-10>` · `why <text>` · `note <text>` · `clear` | annotate the current workflow (saved; stays on it) |
+| `s` / `n` / Enter · `p` · `g <n>` | skip / next · previous · go to position |
+| `o` | print the local JSON path, `jq` command, source URL, n8n template and local site URL |
+| `?` · `q` | help · quit |
+
+A session resumes at the first undecided workflow. `featured` sets `status: featured` **and** `featured: true`; any other
+status clears the featured flag. Run `npm run build` afterwards to update shards, index, queues, `catalog/curated.json`
+and the calibration report.
+
+### Review pack (`curation/review-pack.json`)
+
+A deterministic, diverse sample of 100 for calibration, not simply the global top 100:
+
+* **Eligible:** queue-eligible, non-synthetic, connections ≥ max(2, nodes/2), and none of the cautions synthetic,
+  mostly-unconnected, broken-connections, very-small, generic-name or unusually-large.
+* **Themes:** 10 themes × 10 slots (AI agents, RAG, MCP, content, sales, research, data, engineering, productivity,
+  operations), filled round-robin so consecutive reviews alternate themes.
+* **Per theme:** best remaining by discovery, with ≤ 6 catalog-only while downloadable candidates remain, ≤ 15 per primary
+  category across the pack, and no repeated names.
+
+### Calibration report (`reports/curation-calibration.json`)
+
+Aggregates only, regenerated every build:
+
+* reviewed count and status distribution
+* discovery score, complexity, synthetic, source, category and availability per human status
+* the signals most common among featured/recommended, and the cautions most common among archived
+
+It never changes curation or discovery weights. It is evidence for a future manual adjustment.
+
+### Featured ≠ High signal
+
+| Term | Meaning | Source |
+|---|---|---|
+| Featured | explicitly selected by a human curator | `curation.featured` / `status: featured` |
+| Recommended / reference / experimental | explicit human judgement | `curation.status` |
+| High signal | machine discovery ranking | `discovery.score`, queues |
+| Complexity | technical complexity | `classification.complexity_score` |
+
+The site shows human picks from `catalog/curated.json` in their own "Featured" / "Curator recommendations" sections,
+styled and labelled separately from the machine-ranked "High signal" rows.
 
 ## Changing the rules
 

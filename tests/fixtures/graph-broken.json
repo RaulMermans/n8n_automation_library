@@ -1,0 +1,62 @@
+{
+  "name": "Broken export",
+  "nodes": [
+    {
+      "id": "id-start",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "id-fetch",
+      "name": "Fetch",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        250,
+        0
+      ]
+    },
+    {
+      "id": "id-save",
+      "name": "Save",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        500,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "id-start": {
+      "main": [
+        [
+          {
+            "node": "Fetch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch": {
+      "main": [
+        [
+          {
+            "node": "error-handler-xyz",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

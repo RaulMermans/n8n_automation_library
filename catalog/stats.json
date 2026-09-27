@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "classifier_version": "1.1.0",
-  "discovery_version": "1.1.0",
+  "discovery_version": "1.2.0",
   "extraction_version": "1.1.0",
   "totals": {
     "files_discovered": 48107,
@@ -785,12 +785,12 @@
   },
   "discovery": {
     "score_bands": {
-      "00-9": 15920,
-      "10-19": 2938,
-      "20-29": 2759,
-      "30-39": 1721,
-      "40-49": 960,
-      "50-59": 493,
+      "00-9": 16924,
+      "10-19": 2396,
+      "20-29": 2394,
+      "30-39": 1650,
+      "40-49": 946,
+      "50-59": 481,
       "60-69": 194,
       "70-79": 27,
       "80-89": 6,
@@ -800,12 +800,12 @@
       "p10": 0,
       "p25": 0,
       "p50": 0,
-      "p75": 19,
+      "p75": 18,
       "p90": 34,
       "p99": 59,
       "max": 84
     },
-    "median_non_synthetic": 13,
+    "median_non_synthetic": 9,
     "median_synthetic": 0,
     "by_signal": {
       "documented": 12458,
@@ -836,6 +836,7 @@
       "sparse-metadata": 9849,
       "synthetic": 8744,
       "near-duplicate": 5056,
+      "broken-connections": 2791,
       "generic-name": 2485,
       "mostly-unconnected": 1544,
       "very-small": 735,
@@ -845,73 +846,73 @@
   "queues": {
     "top-overall": {
       "size": 250,
-      "eligible_total": 9715,
+      "eligible_total": 9157,
       "suppressed_near_duplicates": 5056,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 227
     },
     "ai-agents": {
       "size": 200,
-      "eligible_total": 3457,
+      "eligible_total": 3437,
       "suppressed_near_duplicates": 492,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 184
     },
     "rag": {
       "size": 150,
-      "eligible_total": 462,
+      "eligible_total": 452,
       "suppressed_near_duplicates": 127,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 135
     },
     "mcp": {
       "size": 100,
-      "eligible_total": 441,
+      "eligible_total": 440,
       "suppressed_near_duplicates": 41,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 95
     },
     "content-media": {
       "size": 150,
-      "eligible_total": 2069,
+      "eligible_total": 2029,
       "suppressed_near_duplicates": 537,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 137
+      "catalog_only_in_queue": 138
     },
     "sales-lead-generation": {
       "size": 150,
-      "eligible_total": 1259,
+      "eligible_total": 1229,
       "suppressed_near_duplicates": 488,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 147
     },
     "research": {
       "size": 150,
-      "eligible_total": 1405,
+      "eligible_total": 1364,
       "suppressed_near_duplicates": 333,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 140
     },
     "data-analytics": {
       "size": 150,
-      "eligible_total": 1550,
+      "eligible_total": 1506,
       "suppressed_near_duplicates": 518,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 137
+      "catalog_only_in_queue": 139
     },
     "engineering-devops": {
       "size": 150,
-      "eligible_total": 1469,
+      "eligible_total": 1400,
       "suppressed_near_duplicates": 763,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 144
+      "catalog_only_in_queue": 146
     },
     "human-in-the-loop": {
       "size": 100,
-      "eligible_total": 409,
+      "eligible_total": 406,
       "suppressed_near_duplicates": 129,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 90
+      "catalog_only_in_queue": 93
     },
     "advanced-expert": {
       "size": 150,
@@ -922,15 +923,15 @@
     }
   },
   "artifacts": {
-    "search_index_bytes": 22745378,
-    "search_index_gzip_bytes": 2810266,
-    "search_index_bytes_per_workflow": 909,
+    "search_index_bytes": 22802323,
+    "search_index_gzip_bytes": 2811515,
+    "search_index_bytes_per_workflow": 911,
     "shards": 256,
-    "shard_bytes_total": 62415771,
+    "shard_bytes_total": 62472716,
     "largest_shard": {
       "shard": "23",
       "count": 120,
-      "bytes": 305599
+      "bytes": 305741
     }
   }
 }

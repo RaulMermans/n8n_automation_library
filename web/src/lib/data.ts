@@ -2,7 +2,7 @@
  * Static data access. Every path comes from the pipeline's artifacts (synced into public/data/);
  * see docs/FRONTEND_DATA_CONTRACT.md. No API, no database.
  */
-import type { CatalogEntry, Manifest, QueueFile, SearchRecord, Stats } from './types';
+import type { CatalogEntry, CuratedFile, Manifest, QueueFile, SearchRecord, Stats } from './types';
 
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const dataUrl = (path: string) => `${BASE_PATH}/data/${path.replace(/^\/+/, '')}`;
@@ -81,6 +81,7 @@ export function loadManifest(f: Fetcher = defaultFetch): Promise<Manifest> {
   return manifestPromise;
 }
 export const loadStats = (f: Fetcher = defaultFetch) => getJson<Stats>(dataUrl('catalog/stats.json'), f);
+export const loadCurated = (f: Fetcher = defaultFetch) => getJson<CuratedFile>(dataUrl('catalog/curated.json'), f);
 export const loadQueue = (queue: string, f: Fetcher = defaultFetch) => getJson<QueueFile>(dataUrl(`curation/queues/${queue}.json`), f);
 
 // ---------- full records ----------

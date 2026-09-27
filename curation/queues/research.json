@@ -6,7 +6,7 @@
   "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 1405,
+  "eligible_total": 1364,
   "suppressed_near_duplicates": 333,
   "candidates": [
     {

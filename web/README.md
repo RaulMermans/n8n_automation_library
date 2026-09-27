@@ -36,7 +36,7 @@ The contract is described in [`docs/FRONTEND_DATA_CONTRACT.md`](../docs/FRONTEND
 |---|---|
 | `/` | search entry, corpus counts, machine-ranked sections from the review queues (labelled as such), categories |
 | `/library/` | search · facets · sort · results; all state lives in the URL (`?q=…&category=…&integration=…`) |
-| `/workflow/?id=wf_…` | detail page, resolved client-side from its metadata shard |
+| `/workflow/?id=wf_…&view=overview\|graph\|json` | detail page (from its metadata shard); Graph and "How it works" parse the downloadable JSON; React Flow is lazy-loaded |
 | `/about/` | how the data is built; discovery ≠ quality; licensing; variants; synthetic |
 
 ## Structure

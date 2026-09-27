@@ -6,7 +6,7 @@
   "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 2069,
+  "eligible_total": 2029,
   "suppressed_near_duplicates": 537,
   "candidates": [
     {
@@ -3191,30 +3191,6 @@
     },
     {
       "rank": 118,
-      "id": "wf_02c2e89e8a796be6",
-      "name": "Automated Social Media Content Publishing Factory + System Prompt Composition",
-      "discovery_score": 54,
-      "primary_category": "social-media",
-      "complexity": "advanced",
-      "signals": [
-        "human-in-the-loop",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "error-handling",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [],
-      "near_duplicate_count": 2,
-      "source_id": "ker102",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 119,
       "id": "wf_5fd973d9b1d5f3e6",
       "name": "GPT-4o-Mini-Powered University Admission Finder with Eligibility Matching",
       "discovery_score": 54,
@@ -3240,7 +3216,7 @@
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 119,
       "id": "wf_7edab8b2a5080eca",
       "name": "Create a WhatsApp chatbot with GPT-4o, Whisper transcription and Redis buffer",
       "discovery_score": 54,
@@ -3267,7 +3243,7 @@
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": "wf_b865e8a1bbd2760d",
       "name": "Telegram to Email Newsletter Automation using Dumpling AI",
       "discovery_score": 54,
@@ -3294,7 +3270,7 @@
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 121,
       "id": "wf_3858d0361c76ad03",
       "name": "End-to-end Ai blog research and writer with Gemini AI, Supabase and Nano-Banana",
       "discovery_score": 53,
@@ -3320,7 +3296,7 @@
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 122,
       "id": "wf_8c05db202587af47",
       "name": "Create an all-in-one Discord assistant with Gemini, Llama Vision & Flux images",
       "discovery_score": 53,
@@ -3346,7 +3322,7 @@
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 123,
       "id": "wf_836c86a66027e641",
       "name": "Telegram_Bot_Template",
       "discovery_score": 53,
@@ -3372,7 +3348,7 @@
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": "wf_ae4ea3bb82c8fd77",
       "name": "AI-Powered Peer Review Assignment System with Automated Rubric Generation",
       "discovery_score": 53,
@@ -3398,7 +3374,7 @@
       "redistributable": false
     },
     {
-      "rank": 126,
+      "rank": 125,
       "id": "wf_517f1aaa6b51771d",
       "name": "Summarize YouTube Videos & Chat About Content with GPT-4o-mini via Telegram",
       "discovery_score": 53,
@@ -3424,7 +3400,7 @@
       "redistributable": false
     },
     {
-      "rank": 127,
+      "rank": 126,
       "id": "wf_e42b995133dfd601",
       "name": "AI Video Avatar Generator: Turn URLs into Shorts (Using Free Tier APIS)",
       "discovery_score": 53,
@@ -3450,7 +3426,7 @@
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 127,
       "id": "wf_61323ddf596c1b0d",
       "name": "Create & auto-publish YouTube content with Gemini AI, face thumbnails & human review",
       "discovery_score": 53,
@@ -3476,7 +3452,7 @@
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 128,
       "id": "wf_ed401af95562b930",
       "name": "AI-curated Indian marketing newsletter with RSS feeds and Gmail delivery",
       "discovery_score": 53,
@@ -3502,7 +3478,7 @@
       "redistributable": false
     },
     {
-      "rank": 130,
+      "rank": 129,
       "id": "wf_e88d6abb31a52d27",
       "name": "Generate Podcast Topic Ideas from RSS Feeds using Google Gemini AI, SerAPI, and Notion",
       "discovery_score": 53,
@@ -3528,7 +3504,7 @@
       "redistributable": false
     },
     {
-      "rank": 131,
+      "rank": 130,
       "id": "wf_aff1d65c50d111fb",
       "name": "Main Flow - Human-in-the-Loop Content Automation Pro - with Deep Research",
       "discovery_score": 52,
@@ -3554,7 +3530,7 @@
       "redistributable": false
     },
     {
-      "rank": 132,
+      "rank": 131,
       "id": "wf_89514d5edf4beed7",
       "name": "WordPress Blog Automation Pro (Deep Research) v1",
       "discovery_score": 52,
@@ -3580,35 +3556,7 @@
       "redistributable": false
     },
     {
-      "rank": 133,
-      "id": "wf_4fa3636cf2366083",
-      "name": "Agent Workflow",
-      "discovery_score": 52,
-      "primary_category": "content-media",
-      "complexity": "expert",
-      "signals": [
-        "human-in-the-loop",
-        "tool-rich",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "content-pipeline",
-        "multi-channel",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "generic-name"
-      ],
-      "near_duplicate_count": 2,
-      "source_id": "zie619",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 134,
+      "rank": 132,
       "id": "wf_e67168863141c647",
       "name": "Automate Shopify product CSV from images using Gemini, GPT-4o, Google Drive & Sheets",
       "discovery_score": 52,
@@ -3634,7 +3582,7 @@
       "redistributable": false
     },
     {
-      "rank": 135,
+      "rank": 133,
       "id": "wf_7c77efeb2ee91b16",
       "name": "Generate Shopify collection blog posts with Perplexity, Gemini and Google Sheets",
       "discovery_score": 52,
@@ -3660,7 +3608,7 @@
       "redistributable": false
     },
     {
-      "rank": 136,
+      "rank": 134,
       "id": "wf_cfc228c22fdd9cf9",
       "name": "newsapi without credentials",
       "discovery_score": 52,
@@ -3685,7 +3633,7 @@
       "redistributable": false
     },
     {
-      "rank": 137,
+      "rank": 135,
       "id": "wf_895559f21306f936",
       "name": "HeyGen - From Idea to Post: GPT-5 Video Automation for YouTube, TikTok & Instagram - vide",
       "discovery_score": 52,
@@ -3711,7 +3659,7 @@
       "redistributable": false
     },
     {
-      "rank": 138,
+      "rank": 136,
       "id": "wf_2b07a46c4d75db2d",
       "name": "HeyGen II - CLONE ME - From Idea to Post: GPT-5 Video Automation for YouTube, TikTok & Instagram - vide",
       "discovery_score": 52,
@@ -3737,7 +3685,7 @@
       "redistributable": false
     },
     {
-      "rank": 139,
+      "rank": 137,
       "id": "wf_310b280b6a74e2c2",
       "name": "Automated AI YouTube Shorts Factory for ASMR (Seedance)",
       "discovery_score": 52,
@@ -3763,7 +3711,7 @@
       "redistributable": false
     },
     {
-      "rank": 140,
+      "rank": 138,
       "id": "wf_706c7fa4b757e207",
       "name": "Shopify 3D Product Video Maker from Images Using VEO3",
       "discovery_score": 52,
@@ -3789,7 +3737,7 @@
       "redistributable": false
     },
     {
-      "rank": 141,
+      "rank": 139,
       "id": "wf_7e9ee6fe01132210",
       "name": "Universal Social Media Content Generator with AI",
       "discovery_score": 52,
@@ -3814,7 +3762,7 @@
       "redistributable": false
     },
     {
-      "rank": 142,
+      "rank": 140,
       "id": "wf_1c832e383eb113ed",
       "name": "Automate Multi-Platform Social Media Specific Content Creation with AI",
       "discovery_score": 52,
@@ -3840,7 +3788,7 @@
       "redistributable": false
     },
     {
-      "rank": 143,
+      "rank": 141,
       "id": "wf_8c236460fa927ed9",
       "name": "Generate UGC product video ads from a reference image with OpenAI and Kie.ai",
       "discovery_score": 52,
@@ -3866,7 +3814,7 @@
       "redistributable": false
     },
     {
-      "rank": 144,
+      "rank": 142,
       "id": "wf_bc6b922b678da1f4",
       "name": "Create Viral AI Health Videos",
       "discovery_score": 52,
@@ -3892,7 +3840,7 @@
       "redistributable": false
     },
     {
-      "rank": 145,
+      "rank": 143,
       "id": "wf_e4f1c645611160be",
       "name": "AI-Powered YouTube Shorts Automation: Create & Publish with OpenAI & ElevenLabs",
       "discovery_score": 52,
@@ -3918,7 +3866,7 @@
       "redistributable": false
     },
     {
-      "rank": 146,
+      "rank": 144,
       "id": "wf_61edf0aae13441a9",
       "name": "Rewrite viral LinkedIn posts in your voice with Google Gemini and Telegram approval",
       "discovery_score": 52,
@@ -3943,7 +3891,7 @@
       "redistributable": false
     },
     {
-      "rank": 147,
+      "rank": 145,
       "id": "wf_372b63efa747de98",
       "name": "EU sustainability news curation with RSS, GPT, Gmail, ElevenLabs & Telegram",
       "discovery_score": 52,
@@ -3969,7 +3917,7 @@
       "redistributable": false
     },
     {
-      "rank": 148,
+      "rank": 146,
       "id": "wf_99596f810a0131dd",
       "name": "Content _Creator",
       "discovery_score": 52,
@@ -3995,7 +3943,7 @@
       "redistributable": false
     },
     {
-      "rank": 149,
+      "rank": 147,
       "id": "wf_3a522f38bf4b0dc5",
       "name": "Complete Youtube",
       "discovery_score": 52,
@@ -4021,7 +3969,7 @@
       "redistributable": false
     },
     {
-      "rank": 150,
+      "rank": 148,
       "id": "wf_8910c7066419d68c",
       "name": "Analyze stock sentiment with AI and create Asana tasks with Slack alerts",
       "discovery_score": 52,
@@ -4034,6 +3982,55 @@
         "integration-rich",
         "error-handling",
         "monitoring-system",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 149,
+      "id": "wf_af0ca79776362c93",
+      "name": "Complete Youtube",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [],
+      "near_duplicate_count": 0,
+      "source_id": "enescingoz",
+      "synthetic": false,
+      "redistributable": true
+    },
+    {
+      "rank": 150,
+      "id": "wf_5c8aa032916494fa",
+      "name": "Create AI intelligence briefs from newsletters with Gemini, Slack, and Notion",
+      "discovery_score": 52,
+      "primary_category": "research",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "content-pipeline",
+        "research-pipeline",
+        "multi-channel",
         "documented",
         "described"
       ],

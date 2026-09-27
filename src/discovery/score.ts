@@ -13,7 +13,7 @@
 import type { Features } from '../classifier/features.js';
 import type { Classification } from '../classifier/index.js';
 
-export const DISCOVERY_VERSION = '1.1.0';
+export const DISCOVERY_VERSION = '1.2.0';
 
 export const SIGNAL_WEIGHTS = {
   agentic: 10,
@@ -44,6 +44,7 @@ export type Signal = keyof typeof SIGNAL_WEIGHTS;
 export const CAUTION_PENALTIES = {
   synthetic: 25,
   'mostly-unconnected': 30,
+  'broken-connections': 15,
   'very-small': 20,
   'near-duplicate': 10,
   'generic-name': 8,
@@ -72,6 +73,8 @@ export interface DiscoveryContext {
   hasDescription: boolean;
   synthetic: boolean;
   redistributable: boolean;
+  /** connections that n8n cannot resolve by node name (dangling targets or id-keyed) — 1.2.0 */
+  brokenConnections?: boolean;
   /** true when the workflow is in a near-duplicate group but is not its representative */
   nearDuplicateVariant?: boolean;
 }
@@ -128,6 +131,7 @@ export function discoverySignals(f: Features, c: Classification, ctx: DiscoveryC
   // node showcases / broken exports: most nodes are not wired, so their 'architecture' is not real.
   // 1.1.0: also ≥ 3 nodes with no connections at all (694 stripped Zie619 exports)
   if ((m.nodes >= 10 && m.connections < m.nodes * 0.25) || (m.nodes >= 3 && m.connections === 0)) k.add('mostly-unconnected');
+  if (ctx.brokenConnections) k.add('broken-connections');
   if (m.nodes <= 2) k.add('very-small');
   if (ctx.nearDuplicateVariant) k.add('near-duplicate');
   if (isGenericName(ctx.name, ctx.nameOrigin)) k.add('generic-name');

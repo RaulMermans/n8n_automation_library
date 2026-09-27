@@ -1,4 +1,4 @@
-import { analyzeNodeType, displayNameFromBase, groupsOf, DISPLAY, type NodeTypeInfo } from './vocabulary.js';
+import { analyzeNodeType, displayNameFromBase, groupsOf, DISPLAY, type NodeTypeInfo } from './vocabulary';
 
 export type TriggerType =
   | 'manual' | 'webhook' | 'schedule' | 'email' | 'form' | 'chat' | 'messaging' | 'database' | 'file'
