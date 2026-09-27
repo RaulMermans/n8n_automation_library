@@ -15,7 +15,12 @@
     "pipeline": "npm run ingest -- --all && npm run build && npm run validate",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "curate": "tsx scripts/curate/curate.ts"
+    "curate": "tsx scripts/curate/curate.ts",
+    "web:install": "npm --prefix web ci",
+    "web:build": "npm --prefix web run build",
+    "web:test": "npm --prefix web test",
+    "web:serve": "npm --prefix web run serve",
+    "check": "npm run typecheck && npm test && npm run validate && npm --prefix web run typecheck && npm --prefix web run lint && npm --prefix web test"
   },
   "license": "UNLICENSED",
   "devDependencies": {

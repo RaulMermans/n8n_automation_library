@@ -28,26 +28,92 @@ export function deriveName(wf: any, path: string, sidecar: string | null): { val
   return { value: fromPath(path).slice(0, 200), origin: 'filename' };
 }
 
-function stripMarkdown(s: string): string {
+/** Bump when description/name extraction changes generated metadata. */
+export const EXTRACTION_VERSION = '1.1.0';
+
+function stripInline(s: string): string {
   return s
-    .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-    .replace(/^[#>\-*\s]+/gm, '')
-    .replace(/[*_`]/g, '');
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ') // images
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // links → text
+    .replace(/<[^>]+>/g, ' ') // inline html
+    .replace(/[*_`~]/g, '');
 }
 
-/** First meaningful description: workflow.description → sidecar "## Description" section. Capped at 400 chars. */
-export function deriveDescription(wf: any, sidecar: string | null): string | null {
-  const direct = typeof wf?.description === 'string' ? wf.description : typeof wf?.meta?.description === 'string' ? wf.meta.description : null;
-  if (direct && clean(direct)) return clean(stripMarkdown(direct)).slice(0, 400);
-  if (sidecar) {
-    const i = sidecar.search(/^##\s+Description\s*$/im);
-    if (i !== -1) {
-      const body = sidecar.slice(i).replace(/^##\s+Description\s*$/gim, '').split(/^##\s+/m)[0];
-      const text = clean(stripMarkdown(body).replace(/^\s*Note:.*$/gim, ''));
-      if (text) return text.slice(0, 400);
-    }
+/** Headline-only / boilerplate descriptions that say nothing about the workflow. */
+const PLACEHOLDER = [
+  /^(detailed |complete |full )?(n8n )?workflow (description|documentation|overview)\b/i,
+  /^setting up (an? )?(n8n )?workflow$/i,
+  /^(description|overview|introduction|summary|about|how it works)$/i,
+  // generated boilerplate added by an upstream aggregator (Zie619): "Automated workflow: <name>. This workflow processes data and performs automated tasks."
+  /^(automated workflow: .*\. )?this workflow processes data and performs automated tasks\.?$/i,
+];
+const isPlaceholder = (t: string) => PLACEHOLDER.some((r) => r.test(t));
+const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
+const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+type Block = { text: string; list: boolean };
+
+/** Markdown → prose blocks. Headings, images, rules, code, quotes/notes and link-only lines are dropped. */
+function proseBlocks(md: string, name?: string): Block[] {
+  const out: Block[] = [];
+  const unfenced = md
+    .replace(/```(?:markdown|md)[^\n]*\n([\s\S]*?)```/gi, '\n\n$1\n\n') // prose wrapped in a markdown fence
+    .replace(/```[\s\S]*?```/g, '\n\n'); // real code
+  for (const raw of unfenced.split(/\n\s*\n/)) {
+    const lines = raw.split('\n').map((l) => l.trim()).filter(Boolean)
+      .filter((l) => !/^#{1,6}\s/.test(l) && !/^([-*_=]\s*){3,}$/.test(l) && !/^>/.test(l) && !/^!\[/.test(l) && !/^\|/.test(l))
+      // short label lines ("Workflow Overview", "Description") and a repeated title are not content
+      .filter((l) => { const t = clean(stripInline(l)); return !(words(t) <= 6 && isPlaceholder(t)) && !(name && norm(t) === norm(name)); });
+    if (!lines.length) continue;
+    const list = lines.every((l) => /^([-*+•]|\d+[.)])\s/.test(l));
+    const text = clean(stripInline(lines.map((l) => l.replace(/^([-*+•]|\d+[.)])\s+/, '')).join(list ? '; ' : ' ')));
+    if (!text || /^note:/i.test(text) || isPlaceholder(text)) continue;
+    out.push({ text, list });
   }
-  return null;
+  return out;
+}
+
+/**
+ * First substantive prose (≥ 8 words) from markdown, continuing into following paragraphs until ~200 chars.
+ * Falls back to a short plain line (≥ 3 words) only when no substantive paragraph exists. Never returns
+ * a heading, a placeholder, or text equal to the workflow name. Capped at 400 chars.
+ */
+export function extractDescription(md: string, name?: string): string | null {
+  const blocks = proseBlocks(md, name);
+  const paragraphs = blocks.filter((b) => !b.list);
+  const start = paragraphs.findIndex((b) => words(b.text) >= 8);
+  let out: string | null = null;
+  if (start !== -1) {
+    const parts: string[] = [];
+    for (const b of paragraphs.slice(start)) {
+      if (words(b.text) < 8) break;
+      parts.push(b.text);
+      if (parts.join(' ').length >= 200) break;
+    }
+    out = parts.join(' ');
+  } else {
+    const list = blocks.find((b) => b.list && words(b.text) >= 8);
+    const short = blocks.find((b) => !b.list && words(b.text) >= 3);
+    out = (short ?? list)?.text ?? null;
+  }
+  if (!out || (name && norm(out) === norm(name))) return null;
+  return out.length > 400 ? out.slice(0, 399).trimEnd() + '…' : out;
+}
+
+/** The README's description section: after "## Description" until the generated "Nodes Used"/"Import" footer. */
+export function sidecarDescriptionSection(sidecar: string): string | null {
+  const i = sidecar.search(/^##\s+Description\s*$/im);
+  if (i === -1) return null;
+  const body = sidecar.slice(i).replace(/^##\s+Description\s*$/gim, '');
+  const end = body.search(/^##\s+(🔗\s*)?Nodes Used\b|^##\s+(📥\s*)?Import\b/im);
+  return end === -1 ? body : body.slice(0, end);
+}
+
+/** workflow.description / meta.description → sidecar description section. */
+export function deriveDescription(wf: any, sidecar: string | null, name?: string): string | null {
+  const direct = typeof wf?.description === 'string' ? wf.description : typeof wf?.meta?.description === 'string' ? wf.meta.description : null;
+  const fromDirect = direct ? extractDescription(direct, name) : null;
+  if (fromDirect) return fromDirect;
+  const section = sidecar ? sidecarDescriptionSection(sidecar) : null;
+  return section ? extractDescription(section, name) : null;
 }

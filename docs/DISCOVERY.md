@@ -1,6 +1,6 @@
 # Discovery score, signals, near-duplicates & review queues
 
-Discovery version **1.0.0** (`src/discovery/`). Everything here is deterministic, local and machine-generated.
+Discovery version **1.1.0** (`src/discovery/`). Everything here is deterministic, local and machine-generated.
 
 ## Four separate concepts
 
@@ -59,7 +59,7 @@ Every point of the score is explained by the published labels; `npm run validate
 
 | Caution | Penalty | Rule |
 |---|---|---|
-| `mostly-unconnected` | 30 | ≥ 10 nodes and connections < 25 % of nodes: node showcases / broken exports whose "architecture" is not real |
+| `mostly-unconnected` | 30 | ≥ 10 nodes and connections < 25 % of nodes, **or** ≥ 3 nodes and no connections at all (1.1.0): node showcases / stripped exports whose "architecture" is not real |
 | `synthetic` | 25 | upstream documents the file as machine-generated |
 | `very-small` | 20 | ≤ 2 functional nodes |
 | `near-duplicate` | 10 | in a near-duplicate group but not its representative |

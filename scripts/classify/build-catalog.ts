@@ -18,7 +18,7 @@ import { workflowId } from '../../src/core/hash.js';
 import { classifyWorkflow, CLASSIFIER_VERSION, CATEGORIES } from '../../src/classifier/index.js';
 import { ARCH_ORDER } from '../../src/classifier/features.js';
 import { TRIGGER_TAGS } from '../../src/classifier/taxonomy.js';
-import { deriveName, deriveDescription } from '../../src/core/naming.js';
+import { deriveName, deriveDescription, EXTRACTION_VERSION } from '../../src/core/naming.js';
 import { SCHEMA_VERSION, emptyCuration, type CatalogEntry } from '../../src/core/catalog.js';
 import { loadCurationFile } from '../../src/core/check.js';
 import { toShards, writeShards } from '../../src/core/shards.js';
@@ -86,7 +86,7 @@ for (const [i, hash] of hashes.entries()) {
   const workflow = JSON.parse(readFileSync(absPath, 'utf8').replace(/^﻿/, ''));
   const sidecar = src.sidecar_description ? readSidecar(join(RAW_DIR, src.id), rep.path, src.sidecar_description) : null;
   const name = deriveName(workflow, rep.path, sidecar);
-  const description = deriveDescription(workflow, sidecar);
+  const description = deriveDescription(workflow, sidecar, name.value);
   const { features, classification, rawCategoryScores } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic });
   rawScores.set(id, rawCategoryScores);
   const discovery = computeDiscovery(features, classification, {
@@ -219,6 +219,7 @@ const stats = {
   schema_version: SCHEMA_VERSION,
   classifier_version: CLASSIFIER_VERSION,
   discovery_version: DISCOVERY_VERSION,
+  extraction_version: EXTRACTION_VERSION,
   totals: {
     files_discovered: allRecords.length,
     valid_workflows: valid.length,
@@ -273,6 +274,7 @@ const manifest = {
   schema_version: SCHEMA_VERSION,
   classifier_version: CLASSIFIER_VERSION,
   discovery_version: DISCOVERY_VERSION,
+  extraction_version: EXTRACTION_VERSION,
   search_index_version: SEARCH_INDEX_VERSION,
   counts: {
     workflows: entries.length,

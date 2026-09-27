@@ -157,7 +157,7 @@ describe('complexity scoring', () => {
     expect(cx('rag.json').complexity).toBe('intermediate');
   });
   it('breakdown sums to the score (within rounding) and respects caps', () => {
-    for (const f of readdirSync(FIX).filter((x) => !/malformed|not-n8n/.test(x))) {
+    for (const f of readdirSync(FIX).filter((x) => x.endsWith('.json') && !/malformed|not-n8n/.test(x))) {
       const c = cx(f);
       const b = c.complexity_breakdown;
       expect(Math.abs(b.structural + b.integration + b.logic + b.architecture - c.complexity_score)).toBeLessThanOrEqual(1);
@@ -185,7 +185,7 @@ describe('tags', () => {
 
 describe('determinism', () => {
   it('classifying every fixture twice yields identical output', () => {
-    for (const f of readdirSync(FIX).filter((x) => !/malformed|not-n8n/.test(x))) {
+    for (const f of readdirSync(FIX).filter((x) => x.endsWith('.json') && !/malformed|not-n8n/.test(x))) {
       expect(JSON.stringify(classify(f).classification)).toBe(JSON.stringify(classify(f).classification));
     }
   });

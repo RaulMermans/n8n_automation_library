@@ -79,3 +79,18 @@ To update a git source, change its pinned `commit`, fetch, ingest, build. Files 
 Files are streamed one at a time; only compact manifest records (~500 B each) are held in memory. On the current corpus
 (48,107 files, ~800 MB) ingest takes ~20 s cold / ~3 s warm and build takes ~25 s. Progress is printed every 2,000 files
 (ingest) and 2,500 workflows (build).
+
+## Description extraction
+
+Version `EXTRACTION_VERSION` in `src/core/naming.ts` (current **1.1.0**, Sprint 3). Deterministic, never generated:
+
+1. workflow JSON `description` / `meta.description`, then the sidecar README's `## Description` section, up to the
+   generated "Nodes Used" / "Import" footer;
+2. headings, images, rules, code, quotes/notes, table rows and link-only lines are dropped; a ```markdown fence is unwrapped;
+3. placeholders are rejected: headline-only text such as "Detailed n8n Workflow Description", short label lines such as
+   "Workflow Overview", text equal to the workflow name, and an aggregator's generated boilerplate
+   ("Automated workflow: X. This workflow processes data and performs automated tasks.");
+4. the first paragraph of ≥ 8 words is taken, continuing into following paragraphs up to about 200 chars (400 max). A
+   shorter plain line is used only when nothing longer exists. Otherwise the description is left empty.
+
+Regression fixtures: `tests/fixtures/readmes/`, `tests/descriptions.test.ts`.

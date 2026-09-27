@@ -6,14 +6,14 @@ Every workflow keeps its **original JSON untouched**, its **full provenance** (r
 layer of **machine-generated metadata**: category, complexity, integrations, triggers, architecture patterns, tags and
 structural metrics. Human curation lives in a separate layer that the pipeline never writes to.
 
-## Current stage: discoverable dataset (Sprint 2)
+## Current stage: interactive static library (Sprint 3)
 
 | | |
 |---|---|
 | Source files discovered | **48,107** from 4 repositories |
 | Valid n8n workflows | **48,099** (8 malformed JSON) |
 | Unique canonical workflows | **25,018** after exact deduplication (23,081 duplicates consolidated) |
-| Classified `other` | **2,131** (8.5 %, classifier 1.1.0) |
+| Classified `other` | **2,042** (8.2 %) |
 | JSON redistributed in `workflows/library/` | **14,482** (license declared) |
 | Cataloged only, linked upstream | **10,536** (license unclear, see [Licensing](#licensing)) |
 | Distinct integrations detected | **520** |
@@ -39,6 +39,7 @@ curation/curation.json     human curation (featured / recommended / reference / 
 schemas/                   JSON Schema for a catalog entry
 src/ scripts/ tests/       the local TypeScript pipeline
 docs/                      TAXONOMY · DISCOVERY · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
+web/                       static Next.js library (see web/README.md)
 ```
 
 ## Quick start
@@ -50,6 +51,8 @@ npm run ingest -- --all    # discover → validate → hash
 npm run build              # deduplicate → classify → library + catalog
 npm run validate           # schema + integrity checks
 npm test
+
+npm run web:install && npm run web:build && npm run web:serve  # static site on http://localhost:4173
 
 npm run curate -- --next ai-agents                            # inspect the next review candidate
 npm run curate -- wf_… --status recommended --quality 8 --why "…"   # record a human decision
@@ -110,9 +113,9 @@ The license for this repository's own tooling has not been chosen yet.
 ```text
 Curated workflow corpus          ← Sprint 1
         ↓
-Discovery index + curation       ← Sprint 2 (static data contract ready)
+Discovery index + curation       ← Sprint 2
         ↓
-Interactive web library          (not implemented)
+Interactive web library          ← Sprint 3 (static, read-only)
         ↓
 Advanced search                  (not implemented)
         ↓
@@ -121,5 +124,5 @@ Workflow similarity              (not implemented; logic_hash is the first hook)
 Automation intelligence          (not implemented)
 ```
 
-Only the first two layers exist today. There is no web UI, database, embeddings, semantic search, automated source monitoring,
+Only the first three layers exist today. There is no backend, database, embeddings, semantic search, automated source monitoring,
 or LLM-based classification.

@@ -1,0 +1,158 @@
+/**
+ * Client-side keyword search, filtering, faceting and sorting over the compact index.
+ * Deterministic, no embeddings. Tokenization mirrors normalizeText() in src/discovery/search-index.ts
+ * (verified by a parity test).
+ */
+import type { SearchRecord } from './types';
+
+export type SyntheticMode = 'hide' | 'show' | 'only';
+export type SortKey = 'relevance' | 'discovery' | 'complexity' | 'name';
+
+export interface Filters {
+  q: string;
+  category: string[];
+  complexity: string[];
+  architecture: string[];
+  integration: string[];
+  source: string[];
+  synthetic: SyntheticMode;
+  downloadable: boolean;
+  curated: boolean;
+  variants: boolean; // true = show every near-duplicate variant; false = representatives only
+  sort: SortKey;
+}
+
+export const DEFAULT_FILTERS: Filters = {
+  q: '', category: [], complexity: [], architecture: [], integration: [], source: [],
+  synthetic: 'hide', downloadable: false, curated: false, variants: false, sort: 'discovery',
+};
+
+const STOP = new Set('a an and are as at be by for from how in into is it of on or the this to using via when with your you n8n'.split(' '));
+
+export function tokenize(text: string): string[] {
+  const seen = new Set<string>();
+  const folded = text.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  for (const t of folded.split(/[^a-z0-9]+/)) if (t.length > 1 && !STOP.has(t)) seen.add(t);
+  return [...seen];
+}
+
+const fold = (s: string) => ' ' + tokenize(s).join(' ');
+
+export interface Prepared {
+  r: SearchRecord;
+  name: string;
+  text: string;
+  integrations: string;
+  meta: string;
+  description: string;
+  lowerName: string;
+}
+
+/** One-time preprocessing of the index (≈ tens of ms for 25k records). */
+export function prepare(records: SearchRecord[]): Prepared[] {
+  return records.map((r) => ({
+    r,
+    name: fold(r.name),
+    text: ' ' + r.search_text,
+    integrations: fold(r.integrations.join(' ')),
+    meta: fold([...r.tags, ...r.architecture, ...r.discovery_signals, ...r.triggers].join(' ')),
+    description: fold(r.description ?? ''),
+    lowerName: r.name.toLowerCase(),
+  }));
+}
+
+const WEIGHTS: [keyof Prepared, number][] = [['name', 5], ['integrations', 3], ['text', 3], ['meta', 2], ['description', 1]];
+
+/** Every query token must prefix-match a word in some field. Returns 0 when not matched. */
+export function relevance(p: Prepared, tokens: string[]): number {
+  let score = 0;
+  for (const t of tokens) {
+    let best = 0;
+    for (const [field, w] of WEIGHTS) if (w > best && (p[field] as string).includes(' ' + t)) best = w;
+    if (!best) return 0;
+    score += best;
+  }
+  return score;
+}
+
+type FacetKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source';
+
+function passes(p: Prepared, f: Filters, skip?: FacetKey): boolean {
+  const r = p.r;
+  if (f.synthetic === 'hide' && r.synthetic) return false;
+  if (f.synthetic === 'only' && !r.synthetic) return false;
+  if (f.downloadable && !r.redistributable) return false;
+  if (f.curated && !(r.curation_status || r.featured)) return false;
+  if (!f.variants && !r.near_duplicate_representative) return false;
+  // single-valued facets: OR within the facet
+  if (skip !== 'category' && f.category.length && !f.category.includes(r.primary_category)) return false;
+  if (skip !== 'complexity' && f.complexity.length && !f.complexity.includes(r.complexity)) return false;
+  if (skip !== 'source' && f.source.length && !f.source.includes(r.source_id)) return false;
+  // multi-valued facets: a workflow must have ALL selected values
+  if (skip !== 'architecture' && f.architecture.some((a) => !r.architecture.includes(a))) return false;
+  if (skip !== 'integration' && f.integration.some((i) => !r.integrations.includes(i))) return false;
+  return true;
+}
+
+export interface QueryResult {
+  results: SearchRecord[];
+  total: number;
+  sort: SortKey;
+}
+
+export function effectiveSort(f: Filters): SortKey {
+  return f.sort === 'relevance' && !f.q.trim() ? 'discovery' : f.sort;
+}
+
+export function runQuery(prepared: Prepared[], f: Filters): QueryResult {
+  const tokens = tokenize(f.q);
+  const hits: { p: Prepared; rel: number }[] = [];
+  for (const p of prepared) {
+    if (!passes(p, f)) continue;
+    const rel = tokens.length ? relevance(p, tokens) : 0;
+    if (tokens.length && !rel) continue;
+    hits.push({ p, rel });
+  }
+  const sort = effectiveSort(f);
+  const byId = (a: Prepared, b: Prepared) => (a.r.id < b.r.id ? -1 : 1);
+  hits.sort((a, b) => {
+    const x = a.p.r, y = b.p.r;
+    switch (sort) {
+      case 'relevance': return b.rel - a.rel || y.discovery_score - x.discovery_score || byId(a.p, b.p);
+      case 'complexity': return y.complexity_score - x.complexity_score || y.discovery_score - x.discovery_score || byId(a.p, b.p);
+      case 'name': return a.p.lowerName.localeCompare(b.p.lowerName) || byId(a.p, b.p);
+      default: return y.discovery_score - x.discovery_score || y.complexity_score - x.complexity_score || byId(a.p, b.p);
+    }
+  });
+  return { results: hits.map((h) => h.p.r), total: hits.length, sort };
+}
+
+export type FacetCounts = Record<FacetKey, Map<string, number>>;
+
+/**
+ * Counts per facet value. OR facets (category, complexity, source) ignore their own selection, so siblings show
+ * what you would get by switching. AND facets (architecture, integration) honour it, so each count is the size of
+ * the result if that value were added.
+ */
+export function facetCounts(prepared: Prepared[], f: Filters): FacetCounts {
+  const tokens = tokenize(f.q);
+  const out: FacetCounts = { category: new Map(), complexity: new Map(), architecture: new Map(), integration: new Map(), source: new Map() };
+  const bump = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+  for (const p of prepared) {
+    if (tokens.length && !relevance(p, tokens)) continue;
+    const r = p.r;
+    if (passes(p, f, 'category')) bump(out.category, r.primary_category);
+    if (passes(p, f, 'complexity')) bump(out.complexity, r.complexity);
+    if (passes(p, f, 'source')) bump(out.source, r.source_id);
+    if (passes(p, f)) {
+      for (const a of r.architecture) bump(out.architecture, a);
+      for (const i of r.integrations) bump(out.integration, i);
+    }
+  }
+  return out;
+}
+
+export function activeFilterCount(f: Filters): number {
+  return f.category.length + f.complexity.length + f.architecture.length + f.integration.length + f.source.length
+    + (f.synthetic !== DEFAULT_FILTERS.synthetic ? 1 : 0) + (f.downloadable ? 1 : 0) + (f.curated ? 1 : 0) + (f.variants ? 1 : 0);
+}

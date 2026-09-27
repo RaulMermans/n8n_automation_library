@@ -1,5 +1,7 @@
 # Frontend data contract
 
+> Implemented by the static site in [`web/`](../web/README.md) (Sprint 3). Deviations from the suggestions below are noted inline.
+
 How a future **static** frontend (any framework, no backend, no database) consumes this repository. Every path below is
 relative to the repository root and can be served as-is, e.g. from GitHub Pages, a CDN, or `raw.githubusercontent.com`.
 
@@ -80,6 +82,8 @@ Deterministic keyword search only (no embeddings). Suggested approach:
 2. Match each query token (prefix match) against, in priority order: `name` → `search_text` (folded name + category
    labels + upstream folder) → `integrations` → `tags`/`architecture` → `description`.
 3. Rank by weighted field hits, then `discovery_score`.
+
+   *Implemented in `web/src/lib/search.ts`: weights name 5 · integrations 3 · search_text 3 · tags/architecture/signals/triggers 2 · description 1. Every query token must match. A parity test keeps the tokenizer identical to the pipeline's.*
 
 A client-side library (MiniSearch, FlexSearch, Fuse) can index these same fields directly from the loaded records.
 

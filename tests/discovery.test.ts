@@ -49,6 +49,11 @@ describe('discovery scoring', () => {
     expect(s.discovery.cautions).toContain('mostly-unconnected');
     expect(s.discovery.score).toBeLessThan(makeEntry('ai-agent.json').discovery.score);
   });
+  it('workflows with ≥ 3 nodes and no connections are cautioned (stripped exports)', () => {
+    const wf = { name: 'Stripped', nodes: ['manualTrigger', 'set', 'noOp'].map((t, i) => ({ name: `n${i}`, type: `n8n-nodes-base.${t}`, parameters: {} })), connections: {} };
+    expect(makeEntry(wf).discovery.cautions).toContain('mostly-unconnected');
+    expect(makeEntry('basic.json').discovery.cautions).not.toContain('mostly-unconnected');
+  });
   it('synthetic penalty', () => {
     const real = makeEntry('ai-agent.json');
     const syn = makeEntry('ai-agent.json', { synthetic: true });

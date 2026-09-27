@@ -1,0 +1,74 @@
+import Link from 'next/link';
+import type { QueueFile, SearchRecord } from '@/lib/types';
+import { CARD_ARCH, SIGNAL_LABEL } from '@/lib/labels';
+import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, DiscoverySignal, SyntheticBadge, hueStyle } from './Chips';
+import { categoryIsNeutral } from '@/lib/labels';
+
+export const workflowHref = (id: string) => `/workflow/?id=${id}`;
+
+const cardClass = (category: string) => `card${categoryIsNeutral(category) ? ' card--neutral' : ''}`;
+
+/**
+ * Answers, at a glance: what does it do (name + description) · how complex · what does it connect ·
+ * why is it interesting (architecture + top discovery signal).
+ */
+export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLabel?: string }) {
+  const arch = CARD_ARCH.filter((a) => r.architecture.includes(a)).slice(0, 3);
+  const integrations = r.integrations.filter((i) => i !== 'HTTP/API');
+  const shown = integrations.slice(0, 4);
+  const why = r.discovery_signals.find((s) => !['documented', 'described', 'multi-integration'].includes(s));
+  return (
+    <article className={cardClass(r.primary_category)} style={hueStyle(r.primary_category)} aria-labelledby={`t-${r.id}`}>
+      <div className="card__top">
+        <CategoryTag id={r.primary_category} label={categoryLabel} />
+        <DiscoverySignal score={r.discovery_score} />
+      </div>
+      <h3 className="card__title" id={`t-${r.id}`}><Link href={workflowHref(r.id)}>{r.name}</Link></h3>
+      {r.description
+        ? <p className="card__desc">{r.description}</p>
+        : <p className="card__desc card__desc--missing">No description provided upstream.</p>}
+      <div className="card__meta">
+        <ComplexityMeter level={r.complexity} />
+        {shown.length > 0 && (
+          <span className="card__integrations" title={integrations.join(', ')}>
+            <span className="visually-hidden">Integrations: </span>
+            {shown.map((i) => <span key={i}>{i}</span>)}
+            {integrations.length > shown.length && <span>+{integrations.length - shown.length}</span>}
+          </span>
+        )}
+      </div>
+      <div className="card__foot">
+        {arch.map((a) => <ArchChip key={a} id={a} />)}
+        {why && !arch.length && <span className="chip chip--signal">{SIGNAL_LABEL[why] ?? why}</span>}
+        <AvailabilityBadge redistributable={r.redistributable} />
+        {r.synthetic && <SyntheticBadge />}
+        {r.near_duplicate_count > 1 && <span className="badge badge--variants" title="Other workflows share this logic">{r.near_duplicate_count - 1} variant{r.near_duplicate_count > 2 ? 's' : ''}</span>}
+        {(r.featured || r.curation_status) && <span className="badge badge--curated">{r.featured ? 'Featured' : r.curation_status}</span>}
+      </div>
+    </article>
+  );
+}
+
+type Candidate = QueueFile['candidates'][number];
+
+/** Compact card for queue previews (queue files carry no description/integrations). */
+export function CandidateCard({ c, categoryLabel }: { c: Candidate; categoryLabel?: string }) {
+  const top = c.signals.filter((s) => !['documented', 'described'].includes(s)).slice(0, 3);
+  return (
+    <article className={cardClass(c.primary_category)} style={hueStyle(c.primary_category)} aria-labelledby={`q-${c.id}`}>
+      <div className="card__top">
+        <CategoryTag id={c.primary_category} label={categoryLabel} />
+        <DiscoverySignal score={c.discovery_score} />
+      </div>
+      <h3 className="card__title" id={`q-${c.id}`}><Link href={workflowHref(c.id)}>{c.name}</Link></h3>
+      <div className="card__meta"><ComplexityMeter level={c.complexity} /></div>
+      <div className="card__foot">
+        {top.map((s) => <span key={s} className="chip chip--signal">{SIGNAL_LABEL[s] ?? s}</span>)}
+        <AvailabilityBadge redistributable={c.redistributable} />
+        {c.synthetic && <SyntheticBadge />}
+      </div>
+    </article>
+  );
+}
+
+export { ArchChip };
