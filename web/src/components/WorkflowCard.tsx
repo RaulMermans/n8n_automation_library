@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { QueueFile, SearchRecord } from '@/lib/types';
 import { CARD_ARCH, SIGNAL_LABEL } from '@/lib/labels';
-import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, DiscoverySignal, SyntheticBadge, hueStyle } from './Chips';
+import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, DiscoverySignal, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
 import { categoryIsNeutral } from '@/lib/labels';
 
 export const workflowHref = (id: string) => `/workflow/?id=${id}`;
@@ -41,6 +41,7 @@ export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLa
         {arch.map((a) => <ArchChip key={a} id={a} />)}
         {why && !arch.length && <span className="chip chip--signal">{SIGNAL_LABEL[why] ?? why}</span>}
         <AvailabilityBadge redistributable={r.redistributable} />
+        <StructureBadge importability={r.importability} />
         {r.synthetic && <SyntheticBadge />}
         {r.near_duplicate_count > 1 && <span className="badge badge--variants" title="Other workflows share this logic">{r.near_duplicate_count - 1} variant{r.near_duplicate_count > 2 ? 's' : ''}</span>}
         {r.featured && <span className="badge badge--curated" title="Explicitly selected by a human curator">★ Featured</span>}
@@ -66,6 +67,7 @@ export function CandidateCard({ c, categoryLabel }: { c: Candidate; categoryLabe
       <div className="card__foot">
         {top.map((s) => <span key={s} className="chip chip--signal">{SIGNAL_LABEL[s] ?? s}</span>)}
         <AvailabilityBadge redistributable={c.redistributable} />
+        <StructureBadge importability={c.importability} />
         {c.synthetic && <SyntheticBadge />}
       </div>
     </article>
@@ -92,6 +94,8 @@ export function CuratedCard({ w, categoryLabel }: { w: import('@/lib/types').Cur
       <div className="card__foot">
         {w.curation.quality_score !== null && <span className="chip chip--accent" title="Score given by the human curator (0–10)">curator {w.curation.quality_score}/10</span>}
         <AvailabilityBadge redistributable={w.redistributable} />
+        {/* human curation is never hidden by machine data: both truths are shown */}
+        <StructureBadge importability={w.importability} />
         {w.synthetic && <SyntheticBadge />}
       </div>
     </article>

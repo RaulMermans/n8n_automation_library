@@ -3,9 +3,10 @@ import type { Metrics, TriggerType } from '../classifier/features.js';
 import type { LicenseStatus } from './registry.js';
 import type { Discovery } from '../discovery/score.js';
 import type { NearDuplicateInfo } from '../discovery/near-duplicates.js';
+import type { WorkflowHealth, Importability } from '../graph/health';
 
 /** Bump on any breaking change to the catalog entry shape (see schemas/workflow-metadata.schema.json). */
-export const SCHEMA_VERSION = '1.1.0';
+export const SCHEMA_VERSION = '2.0.0';
 
 export type CurationStatus = 'featured' | 'recommended' | 'reference' | 'experimental' | 'archived';
 
@@ -44,7 +45,12 @@ export interface CatalogEntry {
   discovery: Discovery;
   integrations: string[];
   triggers: TriggerType[];
+  /** 2.0.0: connections / branches are graph-derived (resolved); see docs/WORKFLOW_HEALTH.md */
   metrics: Metrics;
+  /** structural validity only — not quality, not usefulness (docs/WORKFLOW_HEALTH.md) */
+  workflow_health: WorkflowHealth;
+  /** static structural expectation for importing into n8n; never an execution guarantee */
+  importability_status: Importability;
   provenance: {
     content_hash: string;
     logic_hash: string;

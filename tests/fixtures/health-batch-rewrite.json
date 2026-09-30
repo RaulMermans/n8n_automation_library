@@ -1,0 +1,94 @@
+{
+  "name": "Lmchatopenai Workflow",
+  "nodes": [
+    {
+      "id": "a1",
+      "name": "When chat message received",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ],
+      "notes": "This chatTrigger node performs automated tasks as part of the workflow."
+    },
+    {
+      "id": "a2",
+      "name": "AI Agent",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        250,
+        0
+      ],
+      "notes": "This agent node performs automated tasks as part of the workflow."
+    },
+    {
+      "id": "a3",
+      "name": "OpenAI Chat Model",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        250,
+        0
+      ],
+      "notes": "This lmChatOpenAi node performs automated tasks as part of the workflow."
+    },
+    {
+      "id": "a4",
+      "name": "Send",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        500,
+        0
+      ],
+      "notes": "This slack node performs automated tasks as part of the workflow."
+    }
+  ],
+  "connections": {
+    "a2": {
+      "main": [
+        [
+          {
+            "node": "error-handler-a2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "error-handler-a2-1f2e3d4c",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "a4": {
+      "main": [
+        [
+          {
+            "node": "error-handler-a4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "instanceId": "workflow-1a2b3c4d",
+    "owner": "n8n-user",
+    "versionId": "1.0.0"
+  },
+  "tags": [
+    "automation",
+    "n8n",
+    "production-ready"
+  ]
+}

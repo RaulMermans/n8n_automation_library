@@ -44,7 +44,9 @@ Each record (see the schema for full types):
   "synthetic": false, "redistributable": false,
   "near_duplicate_group_id": null, "near_duplicate_count": 0, "near_duplicate_representative": true,
   "curation_status": null, "featured": false,
-  "search_text": "build all source knowledge assistant … rag knowledge ai agents internal wiki"
+  "search_text": "build all source knowledge assistant … rag knowledge ai agents internal wiki",
+  "health": "healthy",                              // index 1.1.0: healthy · degraded · disconnected · broken · unknown
+  "importability": "likely-importable"              // likely-importable · structurally-degraded · structurally-broken · reference-showcase · unknown
 }
 ```
 
@@ -68,6 +70,7 @@ All filters are plain field predicates:
 | licence | `license_status` (`declared` · `unclear` · `unknown`) |
 | collapse variants | `near_duplicate_representative === true` (**default suggestion: on**) |
 | curated | `curation_status`, `featured` |
+| structure | `importability` (labels: Likely importable · Minor structural issues · Structural issues · Reference workflow). Suggested: no default filter, plus an opt-in "hide workflows with structural issues" (`importability === 'likely-importable'`) |
 
 Sorting: `discovery_score` (suggested default: "worth a look"), `complexity_score`, `name`. Label the discovery score as a
 machine ranking, not a rating.
@@ -145,9 +148,38 @@ the matching `manifest.sources` item's `file_url_template.replace('{path}', path
 * Deterministic: an unchanged corpus gives byte-identical files (safe to cache by content hash).
 * `id`s are stable across rebuilds and never reused for different content.
 * Index ⇄ shard consistency, shard membership, library file hashes and curation integrity are checked by `npm run validate`.
-* Machine fields (`classification`, `discovery`) never alter `curation`.
+* Machine fields (`classification`, `discovery`, `workflow_health`) never alter `curation`.
+* `workflow_health` follows the documented rules, agrees with `metrics`, and (for library files) equals a fresh analysis of the file (validated).
 
-## 7. Workflow graphs
+## 7. Structural health (schema 2.0.0)
+
+Each full record carries `workflow_health` and `importability_status` (docs/WORKFLOW_HEALTH.md):
+
+```jsonc
+"metrics": { "connections": 31, "raw_connections": 39, "unresolved_connections": 8, "branches": 2, … },   // connections = RESOLVED
+"workflow_health": {
+  "status": "degraded", "score": 79, "basis": "library-file",          // or "upstream-snapshot" for catalog-only
+  "issues": [{ "code": "unresolved-connections", "severity": "warning", "count": 8 }],
+  "metrics": { "nodes": 24, "raw_connections": 39, "resolved_connections": 31, "unresolved_connections": 8, "repeated_connections": 0,
+               "unresolved_by_cause": { "missing-target": 8 }, "branches": 2, "connected_nodes": 21, "disconnected_nodes": 3,
+               "connected_components": 1, "largest_component": 21, "trigger_connected_nodes": 21, "triggers": 1,
+               "duplicate_node_names": 0, "ambiguous_connections": 0, "malformed": 0, "node_type_mismatches": 0 },
+  "version": "1.0.0"
+},
+"importability_status": "structurally-degraded"
+```
+
+**Breaking change in 2.0.0:** `metrics.connections` now counts resolved connections, and `metrics.branches` is derived from
+resolved `main` connections. The old raw count is `metrics.raw_connections`.
+
+UI guidance:
+
+* Always pair a status with "static analysis of the JSON; does not guarantee successful execution in n8n".
+* For `basis: "upstream-snapshot"` (catalog-only), present it as catalog metadata, not a locally validated file.
+* Keep downloads available and put the warning next to them. `curated.json` records carry `importability`, so
+  featured workflows can show "Featured" alongside "Structural issues".
+
+## 8. Workflow graphs
 
 The Graph view and the "How it works" summary are built in the browser from the same `library_path` JSON used for
 download, with the shared `src/graph/` module (see `docs/GRAPH.md`). Nothing extra is generated, and catalog-only workflows

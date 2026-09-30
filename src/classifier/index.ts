@@ -2,7 +2,7 @@ import { extractFeatures, type ClassifyInput, type Features } from './features.j
 import { scoreCategories, scoreComplexity, buildTags, MIN_SCORE, type CategoryId, type Complexity } from './taxonomy.js';
 
 /** Bump when rules change so catalog consumers can tell classifications apart. */
-export const CLASSIFIER_VERSION = '1.1.0';
+export const CLASSIFIER_VERSION = '1.2.0';
 
 export interface Classification {
   primary_category: CategoryId;

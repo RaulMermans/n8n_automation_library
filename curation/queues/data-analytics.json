@@ -3,10 +3,10 @@
   "title": "Data & analytics",
   "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
   "rule": "category data-analytics",
-  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 1506,
+  "eligible_total": 1428,
   "suppressed_near_duplicates": 518,
   "candidates": [
     {
@@ -34,6 +34,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -63,6 +64,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -92,6 +94,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -120,6 +123,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -148,6 +152,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -176,6 +181,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -203,6 +209,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -232,6 +239,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -259,6 +267,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -287,6 +296,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -315,6 +325,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -341,6 +352,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
@@ -370,6 +382,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -397,6 +410,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -424,6 +438,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -450,6 +465,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -477,6 +493,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -504,6 +521,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -531,6 +549,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -558,6 +577,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -585,6 +605,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -609,6 +630,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "ker102",
       "synthetic": false,
@@ -635,6 +657,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -662,6 +685,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -689,6 +713,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -715,6 +740,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -739,6 +765,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "ker102",
       "synthetic": false,
@@ -765,6 +792,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -792,6 +820,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -816,6 +845,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "ker102",
       "synthetic": false,
@@ -842,6 +872,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -868,6 +899,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -895,6 +927,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -921,6 +954,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -948,6 +982,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -970,6 +1005,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
@@ -995,6 +1031,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1018,6 +1055,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
@@ -1041,6 +1079,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 5,
       "source_id": "ker102",
       "synthetic": false,
@@ -1067,6 +1106,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1093,6 +1133,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1119,6 +1160,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1145,6 +1187,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1170,6 +1213,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1196,6 +1240,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1222,6 +1267,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1248,6 +1294,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1273,6 +1320,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1299,6 +1347,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1325,6 +1374,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1351,6 +1401,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1377,6 +1428,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1403,6 +1455,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1428,6 +1481,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1453,6 +1507,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1479,6 +1534,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1504,6 +1560,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1531,6 +1588,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1556,6 +1614,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1581,6 +1640,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1606,6 +1666,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1631,6 +1692,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1657,6 +1719,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1683,6 +1746,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1708,6 +1772,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1733,6 +1798,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1758,6 +1824,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1783,6 +1850,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1808,6 +1876,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1833,6 +1902,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1858,6 +1928,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1883,6 +1954,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1908,6 +1980,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1934,6 +2007,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1959,6 +2033,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1985,6 +2060,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2010,6 +2086,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2032,6 +2109,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
@@ -2057,6 +2135,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2082,6 +2161,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2106,6 +2186,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2128,6 +2209,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "enescingoz",
       "synthetic": false,
@@ -2152,6 +2234,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2176,6 +2259,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2198,6 +2282,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 4,
       "source_id": "ker102",
       "synthetic": false,
@@ -2223,6 +2308,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2248,6 +2334,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2272,6 +2359,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2297,6 +2385,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2322,6 +2411,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2347,6 +2437,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2371,6 +2462,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2396,6 +2488,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2421,6 +2514,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2446,6 +2540,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2471,6 +2566,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2496,6 +2592,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2521,6 +2618,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2542,6 +2640,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
@@ -2549,30 +2648,6 @@
     },
     {
       "rank": 100,
-      "id": "wf_954b1ad024cb9d54",
-      "name": "Daily Multi-Website Analytics Reports with OpenAI Processing to Email and Slack",
-      "discovery_score": 46,
-      "primary_category": "data-analytics",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "integration-rich",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 101,
       "id": "wf_d432b8c82058d7fd",
       "name": "Monitor brand mentions on X with Gemini AI visual analysis & Telegram alerts",
       "discovery_score": 46,
@@ -2591,13 +2666,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 102,
+      "rank": 101,
       "id": "wf_3a7d83471993dff4",
       "name": "EOD Packaging for Automations",
       "discovery_score": 46,
@@ -2615,13 +2691,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 103,
+      "rank": 102,
       "id": "wf_70041cb964b43638",
       "name": "Generate SEO Content Briefs from Chat Input Using AI, DataForSEO, SERP Analysis & Google Sheets",
       "discovery_score": 46,
@@ -2640,13 +2717,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 104,
+      "rank": 103,
       "id": "wf_bb2ad350296a1760",
       "name": "Build Time Hotspot Tracker - Gradle/CocoaPods Analyzer-f",
       "discovery_score": 46,
@@ -2664,13 +2742,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 105,
+      "rank": 104,
       "id": "wf_b196c23de0a2577a",
       "name": "Automated GST/VAT Tax Return Preparation and Submission System",
       "discovery_score": 46,
@@ -2689,13 +2768,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 106,
+      "rank": 105,
       "id": "wf_1b027bd31f5cc0c9",
       "name": "AAVE Portfolio Professional AI Agent",
       "discovery_score": 46,
@@ -2713,13 +2793,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 107,
+      "rank": 106,
       "id": "wf_09d966cb8459c2ea",
       "name": "Business Intelligence copy",
       "discovery_score": 45,
@@ -2738,13 +2819,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 108,
+      "rank": 107,
       "id": "wf_658531a15b515c9d",
       "name": "Automated Google Business Reports with GPT Insights to Slack & Email",
       "discovery_score": 45,
@@ -2762,13 +2844,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": "wf_507cfbc9c45bbc4d",
       "name": "Get a daily cybersecurity news digest on Telegram and Slack with GPT-4",
       "discovery_score": 45,
@@ -2786,13 +2869,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 110,
+      "rank": 109,
       "id": "wf_6b4a1f207201dbab",
       "name": "Comprehensive SEO Audit with GPT-4 Specialists using Analytics, Search Console & PageSpeed",
       "discovery_score": 45,
@@ -2810,13 +2894,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 111,
+      "rank": 110,
       "id": "wf_ff198e9733fb2985",
       "name": "Detect and correct claims cost leakage using AI analysis and automation",
       "discovery_score": 45,
@@ -2835,13 +2920,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 112,
+      "rank": 111,
       "id": "wf_ecb5906a5c599fde",
       "name": "Qualify mortgage leads and collect documents with Gemini, Gmail, Drive, Telegram, and Supabase",
       "discovery_score": 45,
@@ -2860,13 +2946,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 113,
+      "rank": 112,
       "id": "wf_1aec5ff4b2ef1dc5",
       "name": "Generate comprehensive client brief reports with Llama 3 AI & Google Workspace",
       "discovery_score": 45,
@@ -2884,13 +2971,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 114,
+      "rank": 113,
       "id": "wf_ca2918faba7102b8",
       "name": "Automate Inventory Reordering from Airtable using GPT-4o, Slack & Email",
       "discovery_score": 45,
@@ -2908,13 +2996,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 115,
+      "rank": 114,
       "id": "wf_e033c4ea5cd0dc33",
       "name": "GPT5-Pro-Powered Smart Customer Journey Routing and Real-Time Data Sync",
       "discovery_score": 45,
@@ -2932,13 +3021,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 116,
+      "rank": 115,
       "id": "wf_3cb931e68cc74d4b",
       "name": "AI-Powered Telegram Poll Automation with Analytics and Multi-Group Deploy",
       "discovery_score": 45,
@@ -2956,13 +3046,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 117,
+      "rank": 116,
       "id": "wf_2c71daaeade76641",
       "name": "RSS AI Summarizer",
       "discovery_score": 45,
@@ -2980,13 +3071,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 118,
+      "rank": 117,
       "id": "wf_b25e566347b6d024",
       "name": "IoT Sensor Data Aggregation with AI-Powered Anomaly Detection",
       "discovery_score": 45,
@@ -3004,13 +3096,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 119,
+      "rank": 118,
       "id": "wf_d91970393f5aaf7c",
       "name": "Intelligent Submarket Trend & Investment Opportunity Analyzer",
       "discovery_score": 45,
@@ -3029,13 +3122,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 119,
       "id": "wf_0623afce0be44cbe",
       "name": "Autonomous Submarket Trend & Investment Opportunity Analyzer",
       "discovery_score": 45,
@@ -3054,13 +3148,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": "wf_82e9c26f01292b38",
       "name": "Smart AI-Driven Tenant Experience & Retention Manager",
       "discovery_score": 45,
@@ -3079,13 +3174,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 121,
       "id": "wf_23c1e0d86318780c",
       "name": "AI-Driven Brand Reputation Monitoring and Crisis Detection",
       "discovery_score": 45,
@@ -3103,13 +3199,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 122,
       "id": "wf_7a7d53a2da146a99",
       "name": "Send AI revenue forecast alerts from HubSpot via Gmail, Slack and Sheets",
       "discovery_score": 45,
@@ -3127,13 +3224,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 123,
       "id": "wf_1611436f85ed495d",
       "name": "OpenSea AI-Powered Insights via Telegram",
       "discovery_score": 45,
@@ -3152,13 +3250,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": "wf_f7ff26cdd15d6988",
       "name": "Qualify and email literary agents with GPT‑4.1, Gmail and Google Sheets",
       "discovery_score": 44,
@@ -3176,37 +3275,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 126,
-      "id": "wf_4bfe54b40f001fda",
-      "name": "选题捕手模板",
-      "discovery_score": 44,
-      "primary_category": "social-media",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "content-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 127,
+      "rank": 125,
       "id": "wf_11d8da5e8bef8d0e",
       "name": "AI-GPT-4o-mini Powered Predictive Health Monitoring & Alert System",
       "discovery_score": 44,
@@ -3224,13 +3300,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 126,
       "id": "wf_45d6641ade95b4b0",
       "name": "Event Registration with Auto-Enrichment Intelligence TEMPLATE",
       "discovery_score": 44,
@@ -3249,13 +3326,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 127,
       "id": "wf_18b006ee5aa5ba54",
       "name": "Insight of Overspent time on the task",
       "discovery_score": 44,
@@ -3273,13 +3351,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 130,
+      "rank": 128,
       "id": "wf_745b0f28c2f70e92",
       "name": "Automated Job Intelligence System using decodo",
       "discovery_score": 44,
@@ -3297,13 +3376,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 131,
+      "rank": 129,
       "id": "wf_82965830be5386da",
       "name": "Track___Analyze_Personal_Finances_with_WhatsApp_AI_Assistant_version_2.json",
       "discovery_score": 44,
@@ -3321,13 +3401,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 132,
+      "rank": 130,
       "id": "wf_b6b930ac0598ee02",
       "name": "Generate stock trading signals with Gemini 2.5 Pro & TwelveData via Telegram Bot",
       "discovery_score": 44,
@@ -3345,13 +3426,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 133,
+      "rank": 131,
       "id": "wf_f8dd708316e29414",
       "name": "Content Analysis using decodo",
       "discovery_score": 44,
@@ -3369,13 +3451,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 134,
+      "rank": 132,
       "id": "wf_433bf988ca1b32f5",
       "name": "AI-Powered Domain & IP Security Check Automation",
       "discovery_score": 44,
@@ -3393,13 +3476,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 135,
+      "rank": 133,
       "id": "wf_6d69e3c89eaa2748",
       "name": "YouTube Video Comment Analysis Agent",
       "discovery_score": 44,
@@ -3417,13 +3501,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 136,
+      "rank": 134,
       "id": "wf_c8ae85606e1a0bc8",
       "name": "Hotel receptionist with WhatsApp, Gemini model-switching, Redis & Google Sheets",
       "discovery_score": 44,
@@ -3441,13 +3526,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 137,
+      "rank": 135,
       "id": "wf_e12d682410a4d5ff",
       "name": "SEO Keyword & Content Gap Analysis Workflow (Loveable UI)",
       "discovery_score": 44,
@@ -3465,13 +3551,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 138,
+      "rank": 136,
       "id": "wf_ab21d9c0a6784e15",
       "name": "Clinical Trial Participant Consent Management with Digital Audit Trail and Claude AI",
       "discovery_score": 44,
@@ -3489,13 +3576,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 139,
+      "rank": 137,
       "id": "wf_5068cb6bda3adde1",
       "name": "Cybersecurity phishing attack prevention tool",
       "discovery_score": 44,
@@ -3513,13 +3601,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 140,
+      "rank": 138,
       "id": "wf_16273c38e14b4264",
       "name": "AI-Powered Data Rights and Governance Compliance Orchestration System",
       "discovery_score": 44,
@@ -3537,13 +3626,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 141,
+      "rank": 139,
       "id": "wf_cd5d15a47bcb89a3",
       "name": "Adverse Drug Event (ADR) Intake and PV Case Processing with Signal Detection and Claude AI",
       "discovery_score": 44,
@@ -3561,13 +3651,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 142,
+      "rank": 140,
       "id": "wf_6d918986cb77815a",
       "name": "Auto-generate and post tweet threads based on Google Trends using Gemini AI",
       "discovery_score": 44,
@@ -3586,13 +3677,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 143,
+      "rank": 141,
       "id": "wf_f264c78fe342175f",
       "name": "Tesla News and Sentiment Analyst Tool n8n",
       "discovery_score": 44,
@@ -3611,13 +3703,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 144,
+      "rank": 142,
       "id": "wf_c8e24a3a485f905a",
       "name": "Manage employee onboarding and attendance using Telegram and OpenAI",
       "discovery_score": 43,
@@ -3634,13 +3727,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 145,
+      "rank": 143,
       "id": "wf_718c8391e2e68125",
       "name": "Collect viral Instagram AI art with GPT-4 analysis and Telegram delivery",
       "discovery_score": 43,
@@ -3659,13 +3753,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 146,
+      "rank": 144,
       "id": "wf_b09510ebc1374b58",
       "name": "Capture and score multi-channel leads with GPT-4, Gmail and Google Sheets",
       "discovery_score": 43,
@@ -3684,13 +3779,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 147,
+      "rank": 145,
       "id": "wf_fcec355424d9a9e5",
       "name": "Crypto market analysis with Chart-img, BrowserAI & GPT insights to Telegram",
       "discovery_score": 43,
@@ -3708,13 +3804,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 148,
+      "rank": 146,
       "id": "wf_e7125ffc98819b77",
       "name": "Business Analysis Pro Workflow Free (20 Oct 2025)",
       "discovery_score": 43,
@@ -3732,13 +3829,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 149,
+      "rank": 147,
       "id": "wf_f013fef043ed1cd3",
       "name": "Reel Content Strategist: From URL to Viral Hook with AI + Sheets",
       "discovery_score": 43,
@@ -3756,13 +3854,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 150,
+      "rank": 148,
       "id": "wf_61ea1a2492fede93",
       "name": "Automate LinkedIn engagement with GPT-4o sentiment analysis & smart comments",
       "discovery_score": 43,
@@ -3780,6 +3879,56 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 149,
+      "id": "wf_9f8bb1b71a61a909",
+      "name": "Automated Property Document Validator",
+      "discovery_score": 43,
+      "primary_category": "documents-files",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 150,
+      "id": "wf_1856c7139437d243",
+      "name": "IoT Sensor Data Aggregation and Real-Time Anomaly Detection Pipeline",
+      "discovery_score": 43,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "integration-rich",
+        "database-backed",
+        "monitoring-system",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,

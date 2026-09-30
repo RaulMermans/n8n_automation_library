@@ -7,13 +7,14 @@
  *   discovery score  → how interesting might it be to inspect?   (this file)
  *   curation         → is it actually worth recommending?          (humans only)
  *
- * score = clamp(0, 100, Σ SIGNAL_WEIGHTS[signal] + COMPLEXITY_BAND[complexity] − Σ CAUTION_PENALTIES[caution])
+ * score = clamp(0, 100, min(Σ SIGNAL_WEIGHTS[signal] + COMPLEXITY_BAND[complexity] − Σ CAUTION_PENALTIES[caution], structural cap))
  * Every point is explained by a controlled label; see docs/DISCOVERY.md.
  */
 import type { Features } from '../classifier/features.js';
 import type { Classification } from '../classifier/index.js';
+import type { Importability } from '../graph/health';
 
-export const DISCOVERY_VERSION = '1.2.0';
+export const DISCOVERY_VERSION = '1.3.0';
 
 export const SIGNAL_WEIGHTS = {
   agentic: 10,
@@ -43,8 +44,12 @@ export type Signal = keyof typeof SIGNAL_WEIGHTS;
 
 export const CAUTION_PENALTIES = {
   synthetic: 25,
-  'mostly-unconnected': 30,
-  'broken-connections': 15,
+  // 1.3.0: structural cautions come from workflow health / importability (docs/WORKFLOW_HEALTH.md) and replace
+  // 'mostly-unconnected' and 'broken-connections'. At most one of the first three applies.
+  'structurally-broken': 35,
+  disconnected: 30,
+  'structurally-degraded': 8,
+  'ambiguous-node-names': 4,
   'very-small': 20,
   'near-duplicate': 10,
   'generic-name': 8,
@@ -73,8 +78,10 @@ export interface DiscoveryContext {
   hasDescription: boolean;
   synthetic: boolean;
   redistributable: boolean;
-  /** connections that n8n cannot resolve by node name (dangling targets or id-keyed) — 1.2.0 */
-  brokenConnections?: boolean;
+  /** static structural importability (1.3.0) */
+  importability?: Importability;
+  /** connections left unresolved because a node name is shared by several nodes (1.3.0) */
+  ambiguousConnections?: boolean;
   /** true when the workflow is in a near-duplicate group but is not its representative */
   nearDuplicateVariant?: boolean;
 }
@@ -128,10 +135,11 @@ export function discoverySignals(f: Features, c: Classification, ctx: DiscoveryC
 
   const k = new Set<Caution>();
   if (ctx.synthetic) k.add('synthetic');
-  // node showcases / broken exports: most nodes are not wired, so their 'architecture' is not real.
-  // 1.1.0: also ≥ 3 nodes with no connections at all (694 stripped Zie619 exports)
-  if ((m.nodes >= 10 && m.connections < m.nodes * 0.25) || (m.nodes >= 3 && m.connections === 0)) k.add('mostly-unconnected');
-  if (ctx.brokenConnections) k.add('broken-connections');
+  // structure (1.3.0): broken files and unwired node sheets stay searchable but are not ranked as if they worked
+  if (ctx.importability === 'structurally-broken') k.add('structurally-broken');
+  else if (ctx.importability === 'reference-showcase') k.add('disconnected');
+  else if (ctx.importability === 'structurally-degraded') k.add('structurally-degraded');
+  if (ctx.ambiguousConnections) k.add('ambiguous-node-names');
   if (m.nodes <= 2) k.add('very-small');
   if (ctx.nearDuplicateVariant) k.add('near-duplicate');
   if (isGenericName(ctx.name, ctx.nameOrigin)) k.add('generic-name');
@@ -142,10 +150,18 @@ export function discoverySignals(f: Features, c: Classification, ctx: DiscoveryC
   return { signals: SIGNAL_ORDER.filter((x) => s.has(x)), cautions: CAUTION_ORDER.filter((x) => k.has(x)) };
 }
 
+/**
+ * 1.3.0: ceilings for structurally unusable workflows. Their architecture signals describe nodes that are not wired
+ * (or whose connections do not resolve), so a large signal sum must not lift them into the top of the ranking.
+ * They stay searchable; they just never outrank structurally sound workflows on the strength of unwired nodes.
+ */
+export const STRUCTURAL_SCORE_CAP: Partial<Record<Caution, number>> = { 'structurally-broken': 15, disconnected: 25 };
+
 export function discoveryScore(signals: readonly Signal[], cautions: readonly Caution[], complexity: Classification['complexity']): number {
-  let score = COMPLEXITY_BAND[complexity];
+  let score: number = COMPLEXITY_BAND[complexity];
   for (const x of signals) score += SIGNAL_WEIGHTS[x];
   for (const x of cautions) score -= CAUTION_PENALTIES[x];
+  for (const x of cautions) { const cap = STRUCTURAL_SCORE_CAP[x]; if (cap !== undefined) score = Math.min(score, cap); }
   return Math.max(0, Math.min(100, score));
 }
 

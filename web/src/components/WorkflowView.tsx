@@ -8,8 +8,9 @@ import { useAsync } from '@/lib/use-async';
 import { duplicateSourceUrl } from '@/lib/json-actions';
 import { ARCH_LABEL, CAUTION_LABEL, SIGNAL_LABEL, SOURCE_LABEL, TRIGGER_LABEL, humanize } from '@/lib/labels';
 import type { CatalogEntry, Manifest } from '@/lib/types';
-import { ArchChip, AvailabilityBadge, CategoryTag, CautionChip, ComplexityMeter, SignalChip, SyntheticBadge } from './Chips';
+import { ArchChip, AvailabilityBadge, CategoryTag, CautionChip, ComplexityMeter, SignalChip, StructureBadge, SyntheticBadge } from './Chips';
 import { JsonPanel } from './JsonPanel';
+import { StructureHealth } from './StructureHealth';
 import { workflowHref } from './WorkflowCard';
 import { ErrorState, LoadingGrid } from './States';
 import { libraryHref } from '@/lib/url-state';
@@ -92,6 +93,7 @@ function Detail({ entry: e, manifest, view, setView }: { entry: CatalogEntry; ma
         <div className="chips" style={{ alignItems: 'center', gap: 8 }}>
           <ComplexityMeter level={c.complexity} score={c.complexity_score} />
           <AvailabilityBadge redistributable={e.source.redistributable} />
+          <StructureBadge importability={e.importability_status} />
           {e.source.synthetic && <SyntheticBadge />}
           {e.curation.featured && <span className="badge badge--curated" title="Explicitly selected by a human curator">Featured · curator pick</span>}
           {!e.curation.featured && e.curation.status && e.curation.status !== 'archived' && <span className="badge badge--recommended" title="Human curation status">{humanize(e.curation.status)} · curator</span>}
@@ -105,12 +107,13 @@ function Detail({ entry: e, manifest, view, setView }: { entry: CatalogEntry; ma
         <div>
           {view === 'json' ? <JsonPanel entry={e} sourceLabel={sourceLabel} /> : (<>
           <HowItWorks entry={e} onOpenGraph={() => setView('graph')} />
+          <StructureHealth entry={e} />
           <section className="panel" aria-labelledby="arch-h">
             <h2 id="arch-h">Architecture</h2>
             {c.architecture.length ? <div className="chips">{c.architecture.map((a) => <ArchChip key={a} id={a} />)}</div> : <p className="caption">No special architecture detected: a straightforward trigger → action workflow.</p>}
             <div className="metric-row" style={{ marginTop: 14 }}>
               <div className="metric"><b>{m.nodes}</b><span>nodes</span></div>
-              <div className="metric"><b>{m.connections}</b><span>connections</span></div>
+              <div className="metric" title={m.unresolved_connections ? `${m.unresolved_connections} more declared in the JSON do not resolve` : undefined}><b>{m.connections}</b><span>resolved connections</span></div>
               <div className="metric"><b>{m.integrations}</b><span>integrations</span></div>
               <div className="metric"><b>{m.branches}</b><span>branches</span></div>
               <div className="metric"><b>{m.ai_nodes}</b><span>AI nodes</span></div>

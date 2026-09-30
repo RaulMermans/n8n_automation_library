@@ -1,8 +1,9 @@
 {
-  "schema_version": "1.1.0",
-  "classifier_version": "1.1.0",
-  "discovery_version": "1.2.0",
+  "schema_version": "2.0.0",
+  "classifier_version": "1.2.0",
+  "discovery_version": "1.3.0",
   "extraction_version": "1.1.0",
+  "health_version": "1.0.0",
   "totals": {
     "files_discovered": 48107,
     "valid_workflows": 48099,
@@ -119,10 +120,31 @@
     "customer-support": 333
   },
   "by_complexity": {
-    "beginner": 8623,
-    "intermediate": 13985,
-    "advanced": 2035,
-    "expert": 375
+    "beginner": 9107,
+    "intermediate": 13592,
+    "advanced": 1947,
+    "expert": 372
+  },
+  "by_health": {
+    "healthy": 20703,
+    "degraded": 163,
+    "disconnected": 1401,
+    "broken": 2751,
+    "unknown": 0
+  },
+  "by_importability": {
+    "likely-importable": 20703,
+    "structurally-degraded": 163,
+    "reference-showcase": 13,
+    "structurally-broken": 4139,
+    "unknown": 0
+  },
+  "by_importability_downloadable": {
+    "likely-importable": 10342,
+    "structurally-degraded": 21,
+    "reference-showcase": 1,
+    "structurally-broken": 4118,
+    "unknown": 0
   },
   "by_trigger": {
     "manual": 5248,
@@ -147,7 +169,7 @@
     "database": 7315,
     "code-execution": 7042,
     "scheduled-automation": 4105,
-    "tool-calling": 2310,
+    "tool-calling": 2309,
     "content-generation": 1543,
     "sub-workflows": 1305,
     "memory": 1223,
@@ -702,7 +724,7 @@
     "gmail": 2815,
     "form": 2783,
     "webhook": 2667,
-    "tool-calling": 2310,
+    "tool-calling": 2309,
     "anthropic": 2166,
     "messaging-trigger": 2049,
     "ollama": 2015,
@@ -785,13 +807,13 @@
   },
   "discovery": {
     "score_bands": {
-      "00-9": 16924,
-      "10-19": 2396,
-      "20-29": 2394,
-      "30-39": 1650,
-      "40-49": 946,
-      "50-59": 481,
-      "60-69": 194,
+      "00-9": 17176,
+      "10-19": 2197,
+      "20-29": 2369,
+      "30-39": 1643,
+      "40-49": 938,
+      "50-59": 472,
+      "60-69": 190,
       "70-79": 27,
       "80-89": 6,
       "90-100": 0
@@ -800,12 +822,12 @@
       "p10": 0,
       "p25": 0,
       "p50": 0,
-      "p75": 18,
+      "p75": 17,
       "p90": 34,
-      "p99": 59,
+      "p99": 58,
       "max": 84
     },
-    "median_non_synthetic": 9,
+    "median_non_synthetic": 8,
     "median_synthetic": 0,
     "by_signal": {
       "documented": 12458,
@@ -814,14 +836,14 @@
       "integration-rich": 9573,
       "multi-integration": 8510,
       "database-backed": 7315,
-      "multi-stage": 6219,
+      "multi-stage": 5406,
       "error-handling": 3287,
       "advanced-api-orchestration": 2619,
       "reusable-pattern": 2584,
       "multi-channel": 2343,
       "sales-pipeline": 1738,
       "content-pipeline": 1456,
-      "tool-calling": 1380,
+      "tool-calling": 1379,
       "memory-enabled": 1223,
       "tool-rich": 930,
       "research-pipeline": 775,
@@ -836,102 +858,104 @@
       "sparse-metadata": 9849,
       "synthetic": 8744,
       "near-duplicate": 5056,
-      "broken-connections": 2791,
+      "structurally-broken": 4139,
       "generic-name": 2485,
-      "mostly-unconnected": 1544,
       "very-small": 735,
-      "unusually-large": 21
+      "structurally-degraded": 163,
+      "unusually-large": 21,
+      "ambiguous-node-names": 20,
+      "disconnected": 13
     }
   },
   "queues": {
     "top-overall": {
       "size": 250,
-      "eligible_total": 9157,
+      "eligible_total": 8581,
       "suppressed_near_duplicates": 5056,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 227
+      "catalog_only_in_queue": 228
     },
     "ai-agents": {
       "size": 200,
-      "eligible_total": 3437,
+      "eligible_total": 3365,
       "suppressed_near_duplicates": 492,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 184
+      "catalog_only_in_queue": 185
     },
     "rag": {
       "size": 150,
-      "eligible_total": 452,
+      "eligible_total": 439,
       "suppressed_near_duplicates": 127,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 135
     },
     "mcp": {
       "size": 100,
-      "eligible_total": 440,
+      "eligible_total": 432,
       "suppressed_near_duplicates": 41,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 95
+      "catalog_only_in_queue": 96
     },
     "content-media": {
       "size": 150,
-      "eligible_total": 2029,
+      "eligible_total": 1940,
       "suppressed_near_duplicates": 537,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 138
+      "catalog_only_in_queue": 139
     },
     "sales-lead-generation": {
       "size": 150,
-      "eligible_total": 1229,
+      "eligible_total": 1188,
       "suppressed_near_duplicates": 488,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 147
     },
     "research": {
       "size": 150,
-      "eligible_total": 1364,
+      "eligible_total": 1310,
       "suppressed_near_duplicates": 333,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 140
     },
     "data-analytics": {
       "size": 150,
-      "eligible_total": 1506,
+      "eligible_total": 1428,
       "suppressed_near_duplicates": 518,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 139
     },
     "engineering-devops": {
       "size": 150,
-      "eligible_total": 1400,
+      "eligible_total": 1275,
       "suppressed_near_duplicates": 763,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 146
     },
     "human-in-the-loop": {
       "size": 100,
-      "eligible_total": 406,
+      "eligible_total": 365,
       "suppressed_near_duplicates": 129,
       "synthetic_in_queue": 0,
-      "catalog_only_in_queue": 93
+      "catalog_only_in_queue": 94
     },
     "advanced-expert": {
       "size": 150,
-      "eligible_total": 2046,
-      "suppressed_near_duplicates": 361,
+      "eligible_total": 1964,
+      "suppressed_near_duplicates": 316,
       "synthetic_in_queue": 0,
       "catalog_only_in_queue": 137
     }
   },
   "artifacts": {
-    "search_index_bytes": 22802323,
-    "search_index_gzip_bytes": 2811515,
-    "search_index_bytes_per_workflow": 911,
+    "search_index_bytes": 24182623,
+    "search_index_gzip_bytes": 2851652,
+    "search_index_bytes_per_workflow": 967,
     "shards": 256,
-    "shard_bytes_total": 62472716,
+    "shard_bytes_total": 77589728,
     "largest_shard": {
-      "shard": "23",
-      "count": 120,
-      "bytes": 305741
+      "shard": "42",
+      "count": 124,
+      "bytes": 380123
     }
   }
 }

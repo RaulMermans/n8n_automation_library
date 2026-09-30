@@ -1,0 +1,464 @@
+{
+  "health_version": "1.0.0",
+  "method": "Counts come from the files themselves. \"patterns\" are exact, checkable conditions (see docs/WORKFLOW_HEALTH.md § Source findings); nothing here states why a file looks the way it does.",
+  "inheritance_rule": "A canonical workflow's structural problem is inherited when a workflow with identical logic (same near-duplicate group) from a higher-priority source has the same importability status. Independent failures are counted per logic group.",
+  "per_source": {
+    "enescingoz": {
+      "canonical_workflows": 359,
+      "redistributable": 359,
+      "by_health": {
+        "healthy": 352,
+        "degraded": 7,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 352,
+        "structurally-degraded": 7,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 7,
+      "inherited_from": {},
+      "native": 7,
+      "distinct_logic_groups_with_problem": 7,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "ker102:workflows/ai-automation-lab": {
+      "canonical_workflows": 1250,
+      "redistributable": 1250,
+      "by_health": {
+        "healthy": 1231,
+        "degraded": 14,
+        "disconnected": 1,
+        "broken": 4,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 1231,
+        "structurally-degraded": 14,
+        "reference-showcase": 1,
+        "structurally-broken": 4,
+        "unknown": 0
+      },
+      "with_structural_problem": 19,
+      "inherited_from": {
+        "enescingoz": 1
+      },
+      "native": 18,
+      "distinct_logic_groups_with_problem": 18,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 4
+      }
+    },
+    "ker102:workflows/box-mcp-demos": {
+      "canonical_workflows": 5,
+      "redistributable": 5,
+      "by_health": {
+        "healthy": 5,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 5,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "ker102:workflows/external": {
+      "canonical_workflows": 1878,
+      "redistributable": 0,
+      "by_health": {
+        "healthy": 1848,
+        "degraded": 22,
+        "disconnected": 2,
+        "broken": 6,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 1848,
+        "structurally-degraded": 22,
+        "reference-showcase": 2,
+        "structurally-broken": 6,
+        "unknown": 0
+      },
+      "with_structural_problem": 30,
+      "inherited_from": {
+        "enescingoz": 5
+      },
+      "native": 25,
+      "distinct_logic_groups_with_problem": 16,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 9
+      }
+    },
+    "ker102:workflows/initial_megapack": {
+      "canonical_workflows": 2057,
+      "redistributable": 2057,
+      "by_health": {
+        "healthy": 0,
+        "degraded": 0,
+        "disconnected": 694,
+        "broken": 1363,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 0,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 2057,
+        "unknown": 0
+      },
+      "with_structural_problem": 2057,
+      "inherited_from": {
+        "zie619": 2055
+      },
+      "native": 2,
+      "distinct_logic_groups_with_problem": 2035,
+      "patterns": {
+        "batch_rewrite_signature": 2057,
+        "empty_connections": 694,
+        "workflows_with_id_keyed_sources": 1363,
+        "id_keyed_source_keys": 6210,
+        "workflows_with_error_handler_targets": 1363,
+        "error_handler_targets": 27525,
+        "workflows_with_node_type_mismatch": 768,
+        "node_type_mismatches": 3950,
+        "top_node_type_mismatches": {
+          "lmChatOpenAi → noOp": 632,
+          "agent → noOp": 449,
+          "openAi → noOp": 289,
+          "chainLlm → noOp": 256,
+          "memoryBufferWindow → noOp": 218,
+          "lmChatGoogleGemini → noOp": 191,
+          "toolWorkflow → noOp": 179,
+          "chatTrigger → noOp": 178,
+          "outputParserStructured → noOp": 176,
+          "toolHttpRequest → noOp": 140,
+          "embeddingsOpenAi → noOp": 130,
+          "documentDefaultDataLoader → noOp": 101
+        },
+        "duplicate_node_names": 1
+      }
+    },
+    "ker102:workflows/pinecone-rag-kits": {
+      "canonical_workflows": 3,
+      "redistributable": 3,
+      "by_health": {
+        "healthy": 3,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 3,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "ker102:workflows/self-hosted-ai-starter": {
+      "canonical_workflows": 1,
+      "redistributable": 1,
+      "by_health": {
+        "healthy": 1,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 1,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "ker102:workflows/synapse-pro-ops": {
+      "canonical_workflows": 2,
+      "redistributable": 2,
+      "by_health": {
+        "healthy": 2,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 2,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "ker102:workflows/synthetic": {
+      "canonical_workflows": 8744,
+      "redistributable": 8744,
+      "by_health": {
+        "healthy": 8744,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 8744,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "scrapernode": {
+      "canonical_workflows": 8658,
+      "redistributable": 0,
+      "by_health": {
+        "healthy": 8513,
+        "degraded": 120,
+        "disconnected": 10,
+        "broken": 15,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 8513,
+        "structurally-degraded": 120,
+        "reference-showcase": 10,
+        "structurally-broken": 15,
+        "unknown": 0
+      },
+      "with_structural_problem": 145,
+      "inherited_from": {
+        "ker102:workflows/external": 9,
+        "ker102:workflows/ai-automation-lab": 6,
+        "enescingoz": 2
+      },
+      "native": 128,
+      "distinct_logic_groups_with_problem": 145,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 5,
+        "workflows_with_id_keyed_sources": 3,
+        "id_keyed_source_keys": 44,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 7
+      }
+    },
+    "zie619": {
+      "canonical_workflows": 2061,
+      "redistributable": 2061,
+      "by_health": {
+        "healthy": 4,
+        "degraded": 0,
+        "disconnected": 694,
+        "broken": 1363,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 4,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 2057,
+        "unknown": 0
+      },
+      "with_structural_problem": 2057,
+      "inherited_from": {},
+      "native": 2057,
+      "distinct_logic_groups_with_problem": 2035,
+      "patterns": {
+        "batch_rewrite_signature": 2057,
+        "empty_connections": 694,
+        "workflows_with_id_keyed_sources": 1363,
+        "id_keyed_source_keys": 6210,
+        "workflows_with_error_handler_targets": 1363,
+        "error_handler_targets": 27525,
+        "workflows_with_node_type_mismatch": 768,
+        "node_type_mismatches": 3950,
+        "top_node_type_mismatches": {
+          "lmChatOpenAi → noOp": 632,
+          "agent → noOp": 449,
+          "openAi → noOp": 289,
+          "chainLlm → noOp": 256,
+          "memoryBufferWindow → noOp": 218,
+          "lmChatGoogleGemini → noOp": 191,
+          "toolWorkflow → noOp": 179,
+          "chatTrigger → noOp": 178,
+          "outputParserStructured → noOp": 176,
+          "toolHttpRequest → noOp": 140,
+          "embeddingsOpenAi → noOp": 130,
+          "documentDefaultDataLoader → noOp": 101
+        },
+        "duplicate_node_names": 1
+      }
+    }
+  },
+  "per_source_files": {
+    "enescingoz": {
+      "files": 361,
+      "likely-importable": 354,
+      "structurally-degraded": 7,
+      "reference-showcase": 0,
+      "structurally-broken": 0,
+      "unknown": 0
+    },
+    "ker102": {
+      "files": 36980,
+      "likely-importable": 34471,
+      "structurally-degraded": 351,
+      "reference-showcase": 25,
+      "structurally-broken": 2133,
+      "unknown": 0
+    },
+    "scrapernode": {
+      "files": 8697,
+      "likely-importable": 8552,
+      "structurally-degraded": 120,
+      "reference-showcase": 10,
+      "structurally-broken": 15,
+      "unknown": 0
+    },
+    "zie619": {
+      "files": 2061,
+      "likely-importable": 4,
+      "structurally-degraded": 0,
+      "reference-showcase": 0,
+      "structurally-broken": 2057,
+      "unknown": 0
+    }
+  },
+  "independent_failures": {
+    "canonical_workflows_with_problem": 4315,
+    "distinct_logic_groups": 2190,
+    "logic_groups_spanning_sources": 2052,
+    "by_originating_source": {
+      "zie619": 2035,
+      "scrapernode": 128,
+      "ker102:workflows/external": 10,
+      "ker102:workflows/ai-automation-lab": 8,
+      "enescingoz": 7,
+      "ker102:workflows/initial_megapack": 2
+    }
+  }
+}

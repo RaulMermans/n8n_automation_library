@@ -11,9 +11,10 @@ export interface Vocab {
   architecture: string[];
   integrations: string[];
   sources: string[];
+  structure: string[];
 }
 
-const LIST_KEYS = ['category', 'complexity', 'architecture', 'integration', 'source'] as const;
+const LIST_KEYS = ['category', 'complexity', 'architecture', 'integration', 'source', 'structure'] as const;
 const SORTS: SortKey[] = ['relevance', 'discovery', 'complexity', 'name'];
 const SYNTH: SyntheticMode[] = ['hide', 'show', 'only'];
 const BOOL = new Set(['1', 'true', 'yes']);
@@ -22,9 +23,9 @@ export function parseFilters(params: URLSearchParams, vocab: Vocab): { filters: 
   const invalid: string[] = [];
   const allowed: Record<(typeof LIST_KEYS)[number], Set<string>> = {
     category: new Set(vocab.categories), complexity: new Set(vocab.complexity), architecture: new Set(vocab.architecture),
-    integration: new Set(vocab.integrations), source: new Set(vocab.sources),
+    integration: new Set(vocab.integrations), source: new Set(vocab.sources), structure: new Set(vocab.structure),
   };
-  const f: Filters = { ...DEFAULT_FILTERS, category: [], complexity: [], architecture: [], integration: [], source: [] };
+  const f: Filters = { ...DEFAULT_FILTERS, category: [], complexity: [], architecture: [], integration: [], source: [], structure: [] };
   f.q = (params.get('q') ?? '').slice(0, 200);
   for (const key of LIST_KEYS) {
     const values = params.getAll(key).flatMap((v) => (key === 'integration' ? [v] : v.split(','))).map((v) => v.trim()).filter(Boolean);
@@ -42,6 +43,8 @@ export function parseFilters(params: URLSearchParams, vocab: Vocab): { filters: 
     const v = params.get(key);
     if (v !== null) f[key] = BOOL.has(v.toLowerCase());
   }
+  const hide = params.get('hide_issues');
+  if (hide !== null) f.hideIssues = BOOL.has(hide.toLowerCase());
   return { filters: f, invalid };
 }
 
@@ -61,6 +64,7 @@ export function serializeFilters(f: Filters): string {
   if (f.downloadable) p.set('downloadable', '1');
   if (f.curated) p.set('curated', '1');
   if (f.variants) p.set('variants', '1');
+  if (f.hideIssues) p.set('hide_issues', '1');
   return p.toString();
 }
 

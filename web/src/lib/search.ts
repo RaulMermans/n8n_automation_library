@@ -15,6 +15,10 @@ export interface Filters {
   architecture: string[];
   integration: string[];
   source: string[];
+  /** importability values (OR); empty = all */
+  structure: string[];
+  /** show only workflows without structural issues (likely-importable, or not assessed) */
+  hideIssues: boolean;
   synthetic: SyntheticMode;
   downloadable: boolean;
   curated: boolean;
@@ -23,7 +27,7 @@ export interface Filters {
 }
 
 export const DEFAULT_FILTERS: Filters = {
-  q: '', category: [], complexity: [], architecture: [], integration: [], source: [],
+  q: '', category: [], complexity: [], architecture: [], integration: [], source: [], structure: [], hideIssues: false,
   synthetic: 'hide', downloadable: false, curated: false, variants: false, sort: 'discovery',
 };
 
@@ -75,7 +79,7 @@ export function relevance(p: Prepared, tokens: string[]): number {
   return score;
 }
 
-type FacetKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source';
+type FacetKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source' | 'structure';
 
 function passes(p: Prepared, f: Filters, skip?: FacetKey): boolean {
   const r = p.r;
@@ -84,10 +88,12 @@ function passes(p: Prepared, f: Filters, skip?: FacetKey): boolean {
   if (f.downloadable && !r.redistributable) return false;
   if (f.curated && !(r.curation_status || r.featured)) return false;
   if (!f.variants && !r.near_duplicate_representative) return false;
+  if (f.hideIssues && r.importability !== 'likely-importable' && r.importability !== 'unknown') return false;
   // single-valued facets: OR within the facet
   if (skip !== 'category' && f.category.length && !f.category.includes(r.primary_category)) return false;
   if (skip !== 'complexity' && f.complexity.length && !f.complexity.includes(r.complexity)) return false;
   if (skip !== 'source' && f.source.length && !f.source.includes(r.source_id)) return false;
+  if (skip !== 'structure' && f.structure.length && !f.structure.includes(r.importability)) return false;
   // multi-valued facets: a workflow must have ALL selected values
   if (skip !== 'architecture' && f.architecture.some((a) => !r.architecture.includes(a))) return false;
   if (skip !== 'integration' && f.integration.some((i) => !r.integrations.includes(i))) return false;
@@ -136,7 +142,7 @@ export type FacetCounts = Record<FacetKey, Map<string, number>>;
  */
 export function facetCounts(prepared: Prepared[], f: Filters): FacetCounts {
   const tokens = tokenize(f.q);
-  const out: FacetCounts = { category: new Map(), complexity: new Map(), architecture: new Map(), integration: new Map(), source: new Map() };
+  const out: FacetCounts = { category: new Map(), complexity: new Map(), architecture: new Map(), integration: new Map(), source: new Map(), structure: new Map() };
   const bump = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
   for (const p of prepared) {
     if (tokens.length && !relevance(p, tokens)) continue;
@@ -144,6 +150,7 @@ export function facetCounts(prepared: Prepared[], f: Filters): FacetCounts {
     if (passes(p, f, 'category')) bump(out.category, r.primary_category);
     if (passes(p, f, 'complexity')) bump(out.complexity, r.complexity);
     if (passes(p, f, 'source')) bump(out.source, r.source_id);
+    if (passes(p, f, 'structure')) bump(out.structure, r.importability);
     if (passes(p, f)) {
       for (const a of r.architecture) bump(out.architecture, a);
       for (const i of r.integrations) bump(out.integration, i);
@@ -153,6 +160,6 @@ export function facetCounts(prepared: Prepared[], f: Filters): FacetCounts {
 }
 
 export function activeFilterCount(f: Filters): number {
-  return f.category.length + f.complexity.length + f.architecture.length + f.integration.length + f.source.length
+  return f.category.length + f.complexity.length + f.architecture.length + f.integration.length + f.source.length + f.structure.length + (f.hideIssues ? 1 : 0)
     + (f.synthetic !== DEFAULT_FILTERS.synthetic ? 1 : 0) + (f.downloadable ? 1 : 0) + (f.curated ? 1 : 0) + (f.variants ? 1 : 0);
 }

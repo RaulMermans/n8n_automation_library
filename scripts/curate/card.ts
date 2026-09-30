@@ -18,7 +18,7 @@ export function localGraphLines(e: CatalogEntry): string[] {
   const s = graphSummary(g);
   const out = [line('graph', summaryLine(s))];
   if (s.path) out.push(line(s.path.kind === 'linear' ? '  flow' : '  longest path', s.path.steps.join(' → ')));
-  if (g.issues.dangling || g.issues.byId) out.push(line('  warning', `${g.issues.dangling + g.issues.byId} connection(s) do not resolve to node names`));
+  if (g.issues.unresolved) out.push(line('  warning', `${g.issues.unresolved} connection(s) do not resolve to node names (not drawn)`));
   if (s.unconnected) out.push(line('  unconnected', `${s.unconnected} of ${s.nodes} nodes`));
   return out;
 }
@@ -51,7 +51,9 @@ export function renderCard(e: CatalogEntry, curation: Partial<CatalogEntry['cura
     line('integrations', e.integrations.join(', ')),
     line('architecture', c.architecture.join(', ')),
     line('triggers', e.triggers.join(', ')),
-    line('structure', `${m.nodes} nodes · ${m.connections} connections · near-duplicates: ${e.near_duplicate ? e.near_duplicate.count - 1 : 0}`),
+    line('structure', `${m.nodes} nodes · ${m.connections} resolved connections${m.unresolved_connections ? ` (+${m.unresolved_connections} unresolved)` : ''} · near-duplicates: ${e.near_duplicate ? e.near_duplicate.count - 1 : 0}`),
+    line('health', `${e.workflow_health.status} · ${e.importability_status} ${dim(`(static analysis of the ${e.workflow_health.basis === 'library-file' ? 'library file' : 'upstream file'}; not an execution test)`)}`),
+    ...(e.workflow_health.issues.filter((i) => i.severity !== 'info').length ? [line('  issues', e.workflow_health.issues.filter((i) => i.severity !== 'info').map((i) => `${i.code}${i.count ? ` ×${i.count}` : ''}`).join(', '))] : []),
     ...localGraphLines(e),
     line('source', `${s.source_id} (${s.repository ?? 'local'})`),
     line('source url', s.url),

@@ -1,0 +1,349 @@
+{
+  "compared": {
+    "before": "c3bc050",
+    "after": "working tree"
+  },
+  "workflows": {
+    "before": 25018,
+    "after": 25018,
+    "compared": 25018
+  },
+  "metrics": {
+    "connections_changed": 2822,
+    "branches_changed": 2022,
+    "connections_before_total": 250672,
+    "connections_after_total_resolved": 195330,
+    "branches_before_total": 63375,
+    "branches_after_total": 20688,
+    "branches_changed_by_source": {
+      "ker102:workflows/initial_megapack": 991,
+      "zie619": 991,
+      "scrapernode": 35,
+      "enescingoz": 2,
+      "ker102:workflows/external": 2,
+      "ker102:workflows/ai-automation-lab": 1
+    }
+  },
+  "architecture_changed": {
+    "workflows": 1
+  },
+  "complexity": {
+    "score_changed": 2013,
+    "class_changed": 578,
+    "distribution_before": {
+      "beginner": 8623,
+      "intermediate": 13985,
+      "advanced": 2035,
+      "expert": 375
+    },
+    "distribution_after": {
+      "beginner": 9107,
+      "intermediate": 13592,
+      "advanced": 1947,
+      "expert": 372
+    },
+    "class_transitions": {
+      "intermediate → beginner": 484,
+      "advanced → intermediate": 91,
+      "expert → advanced": 3
+    },
+    "score_changed_by_source": {
+      "ker102:workflows/initial_megapack": 991,
+      "zie619": 991,
+      "scrapernode": 27,
+      "ker102:workflows/external": 2,
+      "enescingoz": 1,
+      "ker102:workflows/ai-automation-lab": 1
+    },
+    "class_changed_by_source": {
+      "ker102:workflows/initial_megapack": 286,
+      "zie619": 286,
+      "scrapernode": 6
+    },
+    "mean_score_delta_when_changed": -5.9
+  },
+  "discovery": {
+    "score_changed": 898,
+    "delta_bands": {
+      "-9…-1": 602,
+      "-19…-10": 215,
+      "≤ -20": 46,
+      "+1…+9": 35
+    },
+    "changed_by_importability": {
+      "structurally-broken": 754,
+      "structurally-degraded": 134,
+      "reference-showcase": 7,
+      "likely-importable": 3
+    },
+    "changed_by_source": {
+      "zie619": 387,
+      "ker102:workflows/initial_megapack": 358,
+      "scrapernode": 122,
+      "ker102:workflows/external": 14,
+      "ker102:workflows/ai-automation-lab": 11,
+      "enescingoz": 6
+    },
+    "mean_score_before": 9.8,
+    "mean_score_after": 9.5,
+    "mean_score_after_by_importability": {
+      "likely-importable": {
+        "workflows": 20703,
+        "before": 11.3,
+        "after": 11.3
+      },
+      "structurally-broken": {
+        "workflows": 4139,
+        "before": 1.5,
+        "after": 0
+      },
+      "structurally-degraded": {
+        "workflows": 163,
+        "before": 22.8,
+        "after": 19.3
+      },
+      "reference-showcase": {
+        "workflows": 13,
+        "before": 24.6,
+        "after": 11.2
+      }
+    }
+  },
+  "queues": [
+    {
+      "queue": "top-overall",
+      "before": 250,
+      "after": 250,
+      "entered": 4,
+      "left": 4,
+      "left_by_importability": {
+        "structurally-degraded": 3,
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "ai-agents",
+      "before": 200,
+      "after": 200,
+      "entered": 4,
+      "left": 4,
+      "left_by_importability": {
+        "structurally-degraded": 3,
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "rag",
+      "before": 150,
+      "after": 150,
+      "entered": 2,
+      "left": 2,
+      "left_by_importability": {
+        "reference-showcase": 1,
+        "structurally-degraded": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "mcp",
+      "before": 100,
+      "after": 100,
+      "entered": 1,
+      "left": 1,
+      "left_by_importability": {
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "content-media",
+      "before": 150,
+      "after": 150,
+      "entered": 7,
+      "left": 7,
+      "left_by_importability": {
+        "structurally-degraded": 6,
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "sales-lead-generation",
+      "before": 150,
+      "after": 150,
+      "entered": 1,
+      "left": 1,
+      "left_by_importability": {
+        "structurally-degraded": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "research",
+      "before": 150,
+      "after": 150,
+      "entered": 4,
+      "left": 4,
+      "left_by_importability": {
+        "structurally-degraded": 4
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "data-analytics",
+      "before": 150,
+      "after": 150,
+      "entered": 2,
+      "left": 2,
+      "left_by_importability": {
+        "structurally-degraded": 2
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "engineering-devops",
+      "before": 150,
+      "after": 150,
+      "entered": 1,
+      "left": 1,
+      "left_by_importability": {
+        "structurally-degraded": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "human-in-the-loop",
+      "before": 100,
+      "after": 100,
+      "entered": 1,
+      "left": 1,
+      "left_by_importability": {
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    },
+    {
+      "queue": "advanced-expert",
+      "before": 150,
+      "after": 150,
+      "entered": 5,
+      "left": 5,
+      "left_by_importability": {
+        "structurally-degraded": 4,
+        "reference-showcase": 1
+      },
+      "top10_before_now_broken": 0
+    }
+  ],
+  "review_pack": {
+    "before": {
+      "eligible_pool": 8487,
+      "by_theme": {
+        "ai-agents": 10,
+        "content": 10,
+        "data": 10,
+        "engineering": 10,
+        "mcp": 10,
+        "operations": 10,
+        "productivity": 10,
+        "rag": 10,
+        "research": 10,
+        "sales": 10
+      },
+      "by_primary_category": {
+        "rag-knowledge": 20,
+        "ai-agents": 15,
+        "content-media": 15,
+        "monitoring-alerts": 8,
+        "social-media": 8,
+        "productivity": 7,
+        "scraping-extraction": 7,
+        "data-analytics": 6,
+        "communication": 3,
+        "crm": 3,
+        "engineering": 3,
+        "sales-lead-generation": 2,
+        "devops": 1,
+        "documents-files": 1,
+        "research": 1
+      },
+      "by_source": {
+        "scrapernode": 64,
+        "ker102": 21,
+        "enescingoz": 15
+      },
+      "by_complexity": {
+        "expert": 51,
+        "advanced": 43,
+        "intermediate": 6
+      },
+      "downloadable": 36,
+      "catalog_only": 64,
+      "discovery_score": {
+        "min": 30,
+        "max": 84
+      },
+      "by_importability_now": {
+        "likely-importable": 97,
+        "structurally-degraded": 3
+      }
+    },
+    "after": {
+      "eligible_pool": 8512,
+      "by_theme": {
+        "ai-agents": 10,
+        "content": 10,
+        "data": 10,
+        "engineering": 10,
+        "mcp": 10,
+        "operations": 10,
+        "productivity": 10,
+        "rag": 10,
+        "research": 10,
+        "sales": 10
+      },
+      "by_primary_category": {
+        "rag-knowledge": 20,
+        "ai-agents": 15,
+        "content-media": 15,
+        "monitoring-alerts": 8,
+        "social-media": 8,
+        "data-analytics": 7,
+        "productivity": 7,
+        "scraping-extraction": 7,
+        "crm": 3,
+        "engineering": 3,
+        "communication": 2,
+        "sales-lead-generation": 2,
+        "devops": 1,
+        "documents-files": 1,
+        "research": 1
+      },
+      "by_source": {
+        "scrapernode": 64,
+        "ker102": 21,
+        "enescingoz": 15
+      },
+      "by_complexity": {
+        "expert": 50,
+        "advanced": 44,
+        "intermediate": 6
+      },
+      "by_importability": {
+        "likely-importable": 100
+      },
+      "downloadable": 36,
+      "catalog_only": 64,
+      "discovery_score": {
+        "min": 30,
+        "max": 84
+      },
+      "by_importability_now": {
+        "likely-importable": 100
+      }
+    },
+    "overlap": 97
+  }
+}

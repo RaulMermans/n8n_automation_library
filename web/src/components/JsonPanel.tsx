@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { loadWorkflowJson } from '@/lib/data';
 import { copyText, downloadFilename, downloadText, jsonAvailability } from '@/lib/json-actions';
 import type { CatalogEntry } from '@/lib/types';
+import { downloadWarning, STATIC_DISCLAIMER } from './StructureHealth';
 
 /** View / Copy / Download for redistributable workflows; an intentional upstream link otherwise. */
 export function JsonPanel({ entry, sourceLabel }: { entry: CatalogEntry; sourceLabel: string }) {
@@ -55,13 +56,22 @@ export function JsonPanel({ entry, sourceLabel }: { entry: CatalogEntry; sourceL
   };
 
   const lines = text ? text.split('\n').length : null;
+  // structural problems never block access: the file stays available, with the truth next to the button
+  const warning = downloadWarning(entry);
+  const broken = entry.importability_status === 'structurally-broken';
   return (
     <section className="panel" aria-labelledby="json-heading">
       <h2 id="json-heading">Workflow JSON</h2>
+      {warning && (
+        <div className={`notice notice--${warning.level}`} role="note" id="json-structure-warning">
+          <span><strong>{warning.level === 'reference' ? 'Reference workflow.' : warning.level === 'minor' ? 'Minor structural issues.' : 'Structural issues.'}</strong> {warning.text} <span className="caption">{STATIC_DISCLAIMER}</span></span>
+        </div>
+      )}
       <div className="json-actions">
         <button type="button" className="btn" aria-expanded={open} aria-controls="json-view" onClick={() => run('view')} disabled={busy}>{open ? 'Hide JSON' : 'View JSON'}</button>
         <button type="button" className="btn" onClick={() => run('copy')} disabled={busy}>Copy JSON</button>
-        <button type="button" className="btn btn--primary" onClick={() => run('download')} disabled={busy}>Download JSON</button>
+        <button type="button" className={`btn${broken ? '' : ' btn--primary'}`} onClick={() => run('download')} disabled={busy}
+          aria-describedby={warning ? 'json-structure-warning' : undefined}>{broken ? 'Download anyway' : 'Download JSON'}</button>
       </div>
       <p className={`status-msg${status?.error ? ' status-msg--error' : ''}`} role="status" aria-live="polite">{busy ? 'Loading…' : status?.msg ?? ''}</p>
       {open && text !== null && (

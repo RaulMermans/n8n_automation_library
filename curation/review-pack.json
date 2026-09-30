@@ -1,9 +1,9 @@
 {
-  "pack": "calibration-1",
-  "version": "1.0.0",
+  "pack": "calibration-2",
+  "version": "1.1.0",
   "purpose": "Diverse high-signal sample for HUMAN calibration review. Nothing here is curated, featured or rated.",
   "rules": {
-    "eligibility": "queue-eligible, non-synthetic, connections ≥ max(2, nodes/2), no cautions: synthetic, mostly-unconnected, broken-connections, very-small, generic-name, unusually-large",
+    "eligibility": "queue-eligible, non-synthetic, importability likely-importable or structurally-degraded, resolved connections ≥ max(2, nodes/2), no cautions: synthetic, structurally-broken, disconnected, very-small, generic-name, unusually-large",
     "themes": [
       {
         "id": "ai-agents",
@@ -62,9 +62,9 @@
       "no repeated normalised names",
       "unfilled slots come from the overall ranking"
     ],
-    "ordering": "round-robin across themes; within a theme: discovery score desc, complexity score desc, id asc"
+    "ordering": "round-robin across themes; within a theme: likely-importable first, then discovery score desc, complexity score desc, id asc"
   },
-  "eligible_pool": 8487,
+  "eligible_pool": 8512,
   "size": 100,
   "composition": {
     "by_theme": {
@@ -85,12 +85,12 @@
       "content-media": 15,
       "monitoring-alerts": 8,
       "social-media": 8,
+      "data-analytics": 7,
       "productivity": 7,
       "scraping-extraction": 7,
-      "data-analytics": 6,
-      "communication": 3,
       "crm": 3,
       "engineering": 3,
+      "communication": 2,
       "sales-lead-generation": 2,
       "devops": 1,
       "documents-files": 1,
@@ -102,9 +102,12 @@
       "enescingoz": 15
     },
     "by_complexity": {
-      "expert": 51,
-      "advanced": 43,
+      "expert": 50,
+      "advanced": 44,
       "intermediate": 6
+    },
+    "by_importability": {
+      "likely-importable": 100
     },
     "downloadable": 36,
     "catalog_only": 64,
@@ -122,6 +125,7 @@
       "discovery_score": 84,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -134,6 +138,7 @@
       "discovery_score": 81,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -146,6 +151,7 @@
       "discovery_score": 80,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -158,6 +164,7 @@
       "discovery_score": 81,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -170,6 +177,7 @@
       "discovery_score": 74,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -182,6 +190,7 @@
       "discovery_score": 73,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -194,6 +203,7 @@
       "discovery_score": 80,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -206,6 +216,7 @@
       "discovery_score": 74,
       "primary_category": "rag-knowledge",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -218,6 +229,7 @@
       "discovery_score": 80,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -230,6 +242,7 @@
       "discovery_score": 77,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -242,6 +255,7 @@
       "discovery_score": 77,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -254,6 +268,7 @@
       "discovery_score": 77,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -266,6 +281,7 @@
       "discovery_score": 74,
       "primary_category": "rag-knowledge",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -278,6 +294,7 @@
       "discovery_score": 76,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -290,6 +307,7 @@
       "discovery_score": 70,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -302,6 +320,7 @@
       "discovery_score": 69,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -314,6 +333,7 @@
       "discovery_score": 74,
       "primary_category": "social-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 2
@@ -326,6 +346,7 @@
       "discovery_score": 66,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -338,6 +359,7 @@
       "discovery_score": 75,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -350,6 +372,7 @@
       "discovery_score": 75,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -362,6 +385,7 @@
       "discovery_score": 74,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -374,6 +398,7 @@
       "discovery_score": 72,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -386,6 +411,7 @@
       "discovery_score": 72,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -398,6 +424,7 @@
       "discovery_score": 72,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 2
@@ -410,6 +437,7 @@
       "discovery_score": 67,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -422,6 +450,7 @@
       "discovery_score": 67,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -429,11 +458,12 @@
     {
       "position": 27,
       "theme": "data",
-      "id": "wf_1714c9b566a500ba",
-      "name": "DELIVERY HAMBURGUERIA MVP",
+      "id": "wf_75b8283e5e0743cf",
+      "name": "AI-powered MIS agent",
       "discovery_score": 69,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -446,6 +476,7 @@
       "discovery_score": 64,
       "primary_category": "ai-agents",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -458,6 +489,7 @@
       "discovery_score": 70,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -470,6 +502,7 @@
       "discovery_score": 67,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -482,6 +515,7 @@
       "discovery_score": 70,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -489,11 +523,12 @@
     {
       "position": 32,
       "theme": "rag",
-      "id": "wf_75b8283e5e0743cf",
-      "name": "AI-powered MIS agent",
-      "discovery_score": 69,
+      "id": "wf_9e39430267f9b6ea",
+      "name": "Telegram chatbot with voice recognition and message batching using OpenAI",
+      "discovery_score": 68,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -506,6 +541,7 @@
       "discovery_score": 67,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -518,6 +554,7 @@
       "discovery_score": 65,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -530,6 +567,7 @@
       "discovery_score": 64,
       "primary_category": "ai-agents",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -542,6 +580,7 @@
       "discovery_score": 63,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -554,6 +593,7 @@
       "discovery_score": 64,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -566,6 +606,7 @@
       "discovery_score": 62,
       "primary_category": "content-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -578,6 +619,7 @@
       "discovery_score": 64,
       "primary_category": "crm",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -590,6 +632,7 @@
       "discovery_score": 63,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -602,6 +645,7 @@
       "discovery_score": 64,
       "primary_category": "sales-lead-generation",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -614,6 +658,7 @@
       "discovery_score": 63,
       "primary_category": "content-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -626,6 +671,7 @@
       "discovery_score": 61,
       "primary_category": "crm",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -638,6 +684,7 @@
       "discovery_score": 63,
       "primary_category": "social-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -650,6 +697,7 @@
       "discovery_score": 61,
       "primary_category": "crm",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -662,6 +710,7 @@
       "discovery_score": 60,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -674,6 +723,7 @@
       "discovery_score": 63,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -686,6 +736,7 @@
       "discovery_score": 62,
       "primary_category": "social-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -698,6 +749,7 @@
       "discovery_score": 61,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -710,6 +762,7 @@
       "discovery_score": 61,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -722,6 +775,7 @@
       "discovery_score": 62,
       "primary_category": "content-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -734,6 +788,7 @@
       "discovery_score": 73,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -746,6 +801,7 @@
       "discovery_score": 60,
       "primary_category": "scraping-extraction",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -758,6 +814,7 @@
       "discovery_score": 61,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -770,6 +827,7 @@
       "discovery_score": 57,
       "primary_category": "monitoring-alerts",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -782,6 +840,7 @@
       "discovery_score": 59,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -789,11 +848,12 @@
     {
       "position": 57,
       "theme": "data",
-      "id": "wf_6f719fcf19d6247c",
-      "name": "Automated expense tracking with AI receipt analysis & Google Sheets",
-      "discovery_score": 60,
+      "id": "wf_7568f522d004be5c",
+      "name": "(Duc) Deeper Research Market Template",
+      "discovery_score": 59,
       "primary_category": "content-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -806,6 +866,7 @@
       "discovery_score": 58,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -818,6 +879,7 @@
       "discovery_score": 60,
       "primary_category": "social-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -830,6 +892,7 @@
       "discovery_score": 60,
       "primary_category": "social-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -842,6 +905,7 @@
       "discovery_score": 57,
       "primary_category": "productivity",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -854,6 +918,7 @@
       "discovery_score": 73,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -866,6 +931,7 @@
       "discovery_score": 44,
       "primary_category": "documents-files",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -878,6 +944,7 @@
       "discovery_score": 55,
       "primary_category": "social-media",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -890,6 +957,7 @@
       "discovery_score": 41,
       "primary_category": "data-analytics",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -902,6 +970,7 @@
       "discovery_score": 47,
       "primary_category": "research",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -914,6 +983,7 @@
       "discovery_score": 56,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -926,6 +996,7 @@
       "discovery_score": 40,
       "primary_category": "devops",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -938,6 +1009,7 @@
       "discovery_score": 49,
       "primary_category": "productivity",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -950,6 +1022,7 @@
       "discovery_score": 41,
       "primary_category": "productivity",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -957,14 +1030,15 @@
     {
       "position": 71,
       "theme": "ai-agents",
-      "id": "wf_963b3f2949ff6fd5",
-      "name": "Telegram webhook message automation",
+      "id": "wf_0bc60784a4e9a2c5",
+      "name": "Autonomous AI crawler",
       "discovery_score": 46,
-      "primary_category": "communication",
-      "complexity": "expert",
-      "source_id": "ker102",
+      "primary_category": "scraping-extraction",
+      "complexity": "advanced",
+      "importability": "likely-importable",
+      "source_id": "enescingoz",
       "redistributable": true,
-      "near_duplicate_count": 3
+      "near_duplicate_count": 5
     },
     {
       "position": 72,
@@ -974,6 +1048,7 @@
       "discovery_score": 73,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -986,6 +1061,7 @@
       "discovery_score": 38,
       "primary_category": "data-analytics",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -998,6 +1074,7 @@
       "discovery_score": 36,
       "primary_category": "engineering",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1010,6 +1087,7 @@
       "discovery_score": 35,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1017,14 +1095,15 @@
     {
       "position": 76,
       "theme": "research",
-      "id": "wf_0bc60784a4e9a2c5",
-      "name": "Autonomous AI crawler",
+      "id": "wf_1eb353a6a468fe01",
+      "name": "Supabase data filter spreadsheet",
       "discovery_score": 46,
       "primary_category": "scraping-extraction",
       "complexity": "advanced",
-      "source_id": "enescingoz",
+      "importability": "likely-importable",
+      "source_id": "ker102",
       "redistributable": true,
-      "near_duplicate_count": 5
+      "near_duplicate_count": 6
     },
     {
       "position": 77,
@@ -1034,6 +1113,7 @@
       "discovery_score": 43,
       "primary_category": "productivity",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1046,6 +1126,7 @@
       "discovery_score": 40,
       "primary_category": "data-analytics",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1058,6 +1139,7 @@
       "discovery_score": 43,
       "primary_category": "productivity",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1070,6 +1152,7 @@
       "discovery_score": 39,
       "primary_category": "productivity",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1077,14 +1160,15 @@
     {
       "position": 81,
       "theme": "ai-agents",
-      "id": "wf_1eb353a6a468fe01",
-      "name": "Supabase data filter spreadsheet",
-      "discovery_score": 46,
-      "primary_category": "scraping-extraction",
+      "id": "wf_4863c2d7260ae750",
+      "name": "Data sync scheduled mysql etl",
+      "discovery_score": 41,
+      "primary_category": "data-analytics",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
-      "near_duplicate_count": 6
+      "near_duplicate_count": 3
     },
     {
       "position": 82,
@@ -1094,6 +1178,7 @@
       "discovery_score": 72,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -1106,6 +1191,7 @@
       "discovery_score": 35,
       "primary_category": "data-analytics",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -1118,6 +1204,7 @@
       "discovery_score": 32,
       "primary_category": "social-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1130,6 +1217,7 @@
       "discovery_score": 34,
       "primary_category": "sales-lead-generation",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -1142,6 +1230,7 @@
       "discovery_score": 38,
       "primary_category": "scraping-extraction",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1149,14 +1238,15 @@
     {
       "position": 87,
       "theme": "data",
-      "id": "wf_4863c2d7260ae750",
-      "name": "Data sync scheduled mysql etl",
-      "discovery_score": 41,
+      "id": "wf_1a8701546c2c0bf5",
+      "name": "Data etl split data from schedule",
+      "discovery_score": 36,
       "primary_category": "data-analytics",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
-      "near_duplicate_count": 3
+      "near_duplicate_count": 4
     },
     {
       "position": 88,
@@ -1166,6 +1256,7 @@
       "discovery_score": 36,
       "primary_category": "engineering",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -1178,6 +1269,7 @@
       "discovery_score": 37,
       "primary_category": "communication",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 2
@@ -1190,6 +1282,7 @@
       "discovery_score": 37,
       "primary_category": "communication",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 4
@@ -1202,6 +1295,7 @@
       "discovery_score": 37,
       "primary_category": "scraping-extraction",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1214,6 +1308,7 @@
       "discovery_score": 71,
       "primary_category": "rag-knowledge",
       "complexity": "expert",
+      "importability": "likely-importable",
       "source_id": "scrapernode",
       "redistributable": false,
       "near_duplicate_count": 0
@@ -1226,6 +1321,7 @@
       "discovery_score": 35,
       "primary_category": "engineering",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1238,6 +1334,7 @@
       "discovery_score": 31,
       "primary_category": "social-media",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1250,6 +1347,7 @@
       "discovery_score": 30,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1262,6 +1360,7 @@
       "discovery_score": 36,
       "primary_category": "scraping-extraction",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 2
@@ -1269,14 +1368,15 @@
     {
       "position": 97,
       "theme": "data",
-      "id": "wf_1a8701546c2c0bf5",
-      "name": "Data etl split data from schedule",
+      "id": "wf_81aeea3b98d910d4",
+      "name": "Webhook split batch data sync",
       "discovery_score": 36,
       "primary_category": "data-analytics",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
-      "near_duplicate_count": 4
+      "near_duplicate_count": 3
     },
     {
       "position": 98,
@@ -1286,6 +1386,7 @@
       "discovery_score": 35,
       "primary_category": "monitoring-alerts",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 0
@@ -1298,6 +1399,7 @@
       "discovery_score": 36,
       "primary_category": "scraping-extraction",
       "complexity": "advanced",
+      "importability": "likely-importable",
       "source_id": "ker102",
       "redistributable": true,
       "near_duplicate_count": 3
@@ -1310,6 +1412,7 @@
       "discovery_score": 31,
       "primary_category": "productivity",
       "complexity": "intermediate",
+      "importability": "likely-importable",
       "source_id": "enescingoz",
       "redistributable": true,
       "near_duplicate_count": 3

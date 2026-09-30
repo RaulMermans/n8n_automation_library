@@ -5,7 +5,7 @@
 import type { CatalogEntry } from '../core/catalog.js';
 import { CATEGORIES } from '../classifier/taxonomy.js';
 
-export const SEARCH_INDEX_VERSION = '1.0.0';
+export const SEARCH_INDEX_VERSION = '1.1.0';
 export const INDEX_DESCRIPTION_CHARS = 160;
 
 export interface SearchRecord {
@@ -33,6 +33,9 @@ export interface SearchRecord {
   curation_status: string | null;
   featured: boolean;
   search_text: string;
+  /** 1.1.0: structural health status and importability (static analysis; docs/WORKFLOW_HEALTH.md) */
+  health: string;
+  importability: string;
 }
 
 const LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
@@ -87,5 +90,7 @@ export function toSearchRecord(e: CatalogEntry): SearchRecord {
     // ASCII-folded name tokens + category labels + upstream folder label. Integrations, architecture, tags and
     // description are separate fields; clients search them directly (see docs/FRONTEND_DATA_CONTRACT.md).
     search_text: normalizeText(e.name, ...cats.map((c) => LABEL[c]), e.source.upstream_category?.replace(/_/g, ' ')),
+    health: e.workflow_health.status,
+    importability: e.importability_status,
   };
 }

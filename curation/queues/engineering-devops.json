@@ -3,10 +3,10 @@
   "title": "Engineering, DevOps & monitoring",
   "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
   "rule": "category engineering, devops or monitoring-alerts",
-  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 1400,
+  "eligible_total": 1275,
   "suppressed_near_duplicates": 763,
   "candidates": [
     {
@@ -32,6 +32,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -62,6 +63,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -91,6 +93,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -119,6 +122,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -147,6 +151,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -175,6 +180,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -204,6 +210,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -232,6 +239,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -259,6 +267,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -286,6 +295,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -313,6 +323,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -340,6 +351,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -367,6 +379,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -394,6 +407,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -421,6 +435,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -448,6 +463,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -474,6 +490,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -500,6 +517,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -526,6 +544,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -552,6 +571,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -578,6 +598,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -604,6 +625,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -630,6 +652,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -637,32 +660,6 @@
     },
     {
       "rank": 24,
-      "id": "wf_92b633ac52a43709",
-      "name": "VDS Workflow Public",
-      "discovery_score": 53,
-      "primary_category": "engineering",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 25,
       "id": "wf_22b79b8ac2c1e61f",
       "name": "Hacker News Launch Tracker & Asana Task Manager (Show HN Intelligence)",
       "discovery_score": 53,
@@ -682,13 +679,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "wf_659c9f8834feb445",
       "name": "Automated Stock Trade Signals Using Live Market Data and Telegram Alerts",
       "discovery_score": 53,
@@ -708,13 +706,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "wf_3e80eaea7cdaa3f0",
       "name": "Intelligent energy grid telemetry monitoring and compliance reporting",
       "discovery_score": 53,
@@ -734,13 +733,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "wf_0acfd06e20d8e9bf",
       "name": "Real-Time Oil Price Crisis Detection and Smart Alert System via Qwq-32b",
       "discovery_score": 52,
@@ -760,13 +760,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "wf_f88291b88066c379",
       "name": "Jira Knowledge Sync - Minimal (Summary → Comment & Assignee)",
       "discovery_score": 52,
@@ -785,13 +786,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "wf_013c3d84dc69b198",
       "name": "AI-Powered Chatbase Support Escalation & Zendesk Ticket Automation",
       "discovery_score": 52,
@@ -811,13 +813,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "wf_8910c7066419d68c",
       "name": "Analyze stock sentiment with AI and create Asana tasks with Slack alerts",
       "discovery_score": 52,
@@ -836,13 +839,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "wf_1481e84fb7bf3051",
       "name": "AI Agent For Github",
       "discovery_score": 52,
@@ -861,13 +865,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "wf_b241e6bc37f11654",
       "name": "AI-Powered n8n Workflow Documentation Generator",
       "discovery_score": 51,
@@ -886,13 +891,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "wf_9f1fa54085b7fe40",
       "name": "AI Zero-Day Threat Intelligence Monitor",
       "discovery_score": 51,
@@ -911,13 +917,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "wf_9fecfe601795c3c6",
       "name": "AI Construction Delay Predictor",
       "discovery_score": 51,
@@ -936,13 +943,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "wf_4382fb349643c61b",
       "name": "Build AI-Powered API Error Catalog from GitHub to Airtable, Notion & Slack",
       "discovery_score": 51,
@@ -961,13 +969,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "wf_d8457f6230c233d1",
       "name": "AI-powered cybersecurity incident detection & response system",
       "discovery_score": 51,
@@ -986,13 +995,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "wf_8771837e6fc2d279",
       "name": "Revenue Tax Compliance Monitoring and Automated Correction System",
       "discovery_score": 51,
@@ -1011,13 +1021,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "wf_49131091ada8a96d",
       "name": "Customer Onboarding Help Requests (Typeform to Gmail & Sheets)",
       "discovery_score": 50,
@@ -1036,13 +1047,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "wf_de49f94ab0872830",
       "name": "Analyze contract risk from PDFs with OpenAI, Supabase and Slack alerts",
       "discovery_score": 50,
@@ -1063,13 +1075,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "wf_5075f1c058808d4a",
       "name": "Real-Time AI Engine for Monitoring Japan Flight Prices and Booking Signals",
       "discovery_score": 50,
@@ -1088,13 +1101,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "wf_d25c7acb2c664ba5",
       "name": "Find hiring posts on Threads with Apify, AI filtering, and Telegram alerts",
       "discovery_score": 50,
@@ -1114,13 +1128,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "wf_a13d727bdeb47bf3",
       "name": "Automate support ticket classification & routing from HubSpot to Jira with GPT",
       "discovery_score": 50,
@@ -1139,13 +1154,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "wf_1d3a380822bc8fb2",
       "name": "AI-Powered Social Media Campaign Generator (End-to-End Workflow)",
       "discovery_score": 50,
@@ -1165,13 +1181,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "wf_908540e6fd851a3e",
       "name": "JiraAgent",
       "discovery_score": 50,
@@ -1191,13 +1208,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "wf_9c21fd50dd7120c5",
       "name": "Repurpose youtube video",
       "discovery_score": 49,
@@ -1217,13 +1235,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "wf_314a4015b954cf39",
       "name": "Automate Daily Morning Brief Generation from ClickUp to Slack and Gmail using GPT-4",
       "discovery_score": 49,
@@ -1242,13 +1261,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "wf_68e7fed6ee215671",
       "name": "Multi-CRM data sync to Google Sheets with AI deduplication",
       "discovery_score": 49,
@@ -1267,13 +1287,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "wf_9ad655633160387b",
       "name": "Turn blog content into podcast episodes with AI voice and Drive storage",
       "discovery_score": 49,
@@ -1292,13 +1313,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "wf_6458ff9e205bc7c5",
       "name": "Smart Trade Alert Dispatcher for Slack & Telegram",
       "discovery_score": 49,
@@ -1317,13 +1339,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "wf_cc52263cf4498d9f",
       "name": "Intelligent Follow-up Reminders with Multi-Channel Notifications",
       "discovery_score": 49,
@@ -1342,13 +1365,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 52,
+      "rank": 51,
       "id": "wf_a1fff28e3cb2419d",
       "name": "Analyze Market Demand using GPT-4o and XPOZ MCP with Notion & Email Reports",
       "discovery_score": 49,
@@ -1367,13 +1391,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 53,
+      "rank": 52,
       "id": "wf_e30a96079c3c342a",
       "name": "Generate GEO-optimized support replies from Gmail to Gmail and Slack",
       "discovery_score": 49,
@@ -1394,13 +1419,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 54,
+      "rank": 53,
       "id": "wf_b9f299c544387462",
       "name": "Intelligent Airline Operations Control and Disruption Management System",
       "discovery_score": 48,
@@ -1419,13 +1445,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 55,
+      "rank": 54,
       "id": "wf_7a4b3182c476617c",
       "name": "Cybersecurity Vulnerability Management System with GPT-4 AI",
       "discovery_score": 48,
@@ -1444,13 +1471,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 56,
+      "rank": 55,
       "id": "wf_168fc89af410df10",
       "name": "No Show / Missed Demo Follow Up",
       "discovery_score": 48,
@@ -1470,13 +1498,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 57,
+      "rank": 56,
       "id": "wf_7d9668b96863f87b",
       "name": "Smart Risk Assessment and Compliance Orchestration Automation System",
       "discovery_score": 48,
@@ -1495,13 +1524,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 58,
+      "rank": 57,
       "id": "wf_1e1b79a732fde200",
       "name": "AI-driven procurement fraud detection & supplier compliance system",
       "discovery_score": 48,
@@ -1520,13 +1550,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 59,
+      "rank": 58,
       "id": "wf_b29f51923974907f",
       "name": "JiraMCP",
       "discovery_score": 48,
@@ -1545,13 +1576,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 60,
+      "rank": 59,
       "id": "wf_364d9aaa282ea1fa",
       "name": "Automated Scholarship Eligibility Matcher",
       "discovery_score": 47,
@@ -1569,13 +1601,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 61,
+      "rank": 60,
       "id": "wf_8b2a4f415f5d8089",
       "name": "[astro/nextjs] Assign cattegories / tags for article / post",
       "discovery_score": 47,
@@ -1593,13 +1626,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 62,
+      "rank": 61,
       "id": "wf_d5d1d15e04ae600e",
       "name": "From Google Drive to Instagram, TikTok & YouTube with Airtable Tracking",
       "discovery_score": 47,
@@ -1619,13 +1653,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 63,
+      "rank": 62,
       "id": "wf_0f5533a53b0637bc",
       "name": "Translate English scripts to multi-language audio using AI and ElevenLabs",
       "discovery_score": 47,
@@ -1645,13 +1680,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 64,
+      "rank": 63,
       "id": "wf_16322de5ba81e88d",
       "name": "Automate Customer Support Issue Resolution using AI Text Classifier",
       "discovery_score": 46,
@@ -1666,13 +1702,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 65,
+      "rank": 64,
       "id": "wf_ea6656aba40566f5",
       "name": "Jira issue scheduled devops",
       "discovery_score": 46,
@@ -1687,13 +1724,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 4,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 66,
+      "rank": 65,
       "id": "wf_eba9c0ca22a1f866",
       "name": "Automate agile refinement prep with Gmail, OpenAI & Google Sheets",
       "discovery_score": 46,
@@ -1711,13 +1749,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 67,
+      "rank": 66,
       "id": "wf_775e2aea98c5e6d6",
       "name": "Autonomous Disaster Response and Property Damage Prediction System",
       "discovery_score": 46,
@@ -1735,13 +1774,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 68,
+      "rank": 67,
       "id": "wf_9821cd9c85fc35e8",
       "name": "Healthcare Operations Orchestration Agent for Patient Care Continuity",
       "discovery_score": 46,
@@ -1760,13 +1800,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 69,
+      "rank": 68,
       "id": "wf_d432b8c82058d7fd",
       "name": "Monitor brand mentions on X with Gemini AI visual analysis & Telegram alerts",
       "discovery_score": 46,
@@ -1785,13 +1826,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 70,
+      "rank": 69,
       "id": "wf_7742a45078ae0a64",
       "name": "Monitor Clutch categories for new agencies to Slack With BrowserAct and Gemini",
       "discovery_score": 46,
@@ -1809,13 +1851,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 71,
+      "rank": 70,
       "id": "wf_4095fa58349f6b70",
       "name": "k8s -asistant2",
       "discovery_score": 46,
@@ -1832,13 +1875,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 72,
+      "rank": 71,
       "id": "wf_bb2ad350296a1760",
       "name": "Build Time Hotspot Tracker - Gradle/CocoaPods Analyzer-f",
       "discovery_score": 46,
@@ -1856,13 +1900,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 73,
+      "rank": 72,
       "id": "wf_b196c23de0a2577a",
       "name": "Automated GST/VAT Tax Return Preparation and Submission System",
       "discovery_score": 46,
@@ -1881,6 +1926,35 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 73,
+      "id": "wf_92b633ac52a43709",
+      "name": "VDS Workflow Public",
+      "discovery_score": 45,
+      "primary_category": "engineering",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "structurally-degraded",
+        "catalog-only"
+      ],
+      "importability": "structurally-degraded",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1905,6 +1979,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1928,6 +2003,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1952,6 +2028,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1976,6 +2053,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2000,6 +2078,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2024,6 +2103,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2048,6 +2128,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2072,6 +2153,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2098,6 +2180,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2123,6 +2206,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2149,6 +2233,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2175,6 +2260,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2199,6 +2285,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2223,6 +2310,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2249,6 +2337,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -2256,31 +2345,6 @@
     },
     {
       "rank": 89,
-      "id": "wf_17ca403cea46d736",
-      "name": "Automated compliance monitoring with AI risk assessment",
-      "discovery_score": 45,
-      "primary_category": "ai-agents",
-      "complexity": "intermediate",
-      "signals": [
-        "agentic",
-        "human-in-the-loop",
-        "tool-calling",
-        "reusable-pattern",
-        "multi-stage",
-        "advanced-api-orchestration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 90,
       "id": "wf_ba5d083f31bf77e0",
       "name": "Workflow Patterns & Boilerplate for Scaling up",
       "discovery_score": 44,
@@ -2300,13 +2364,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 91,
+      "rank": 90,
       "id": "wf_dd78aee39692cdf5",
       "name": "Automated invoice payment tracking with OCR, Claude AI, Slack & Notion DB",
       "discovery_score": 44,
@@ -2325,13 +2390,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 92,
+      "rank": 91,
       "id": "wf_abcdc03b59803538",
       "name": "N8N automated Twitter reply bot workflow",
       "discovery_score": 44,
@@ -2350,13 +2416,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 93,
+      "rank": 92,
       "id": "wf_c4f950b6cab05516",
       "name": "Real-time Asteroid Alert System with AI Fact-Check and Multi-Channel Notifications",
       "discovery_score": 44,
@@ -2375,13 +2442,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 94,
+      "rank": 93,
       "id": "wf_433bf988ca1b32f5",
       "name": "AI-Powered Domain & IP Security Check Automation",
       "discovery_score": 44,
@@ -2399,13 +2467,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 95,
+      "rank": 94,
       "id": "wf_cb3dedb721dde601",
       "name": "Cybersecurity Incident Response Automation",
       "discovery_score": 44,
@@ -2423,13 +2492,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 96,
+      "rank": 95,
       "id": "wf_e12d682410a4d5ff",
       "name": "SEO Keyword & Content Gap Analysis Workflow (Loveable UI)",
       "discovery_score": 44,
@@ -2447,13 +2517,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 97,
+      "rank": 96,
       "id": "wf_ab21d9c0a6784e15",
       "name": "Clinical Trial Participant Consent Management with Digital Audit Trail and Claude AI",
       "discovery_score": 44,
@@ -2471,13 +2542,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 97,
       "id": "wf_9ec6ffd9911b37af",
       "name": "IT Voice Support Automation Bot – Telegram voice message to JIRA ticket with OpenAI Whisper",
       "discovery_score": 44,
@@ -2495,13 +2567,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 98,
       "id": "wf_cd5d15a47bcb89a3",
       "name": "Adverse Drug Event (ADR) Intake and PV Case Processing with Signal Detection and Claude AI",
       "discovery_score": 44,
@@ -2519,13 +2592,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 100,
+      "rank": 99,
       "id": "wf_163c35858405733a",
       "name": "AI-Driven Policy Monitoring and Compliance Orchestration System",
       "discovery_score": 44,
@@ -2544,13 +2618,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 101,
+      "rank": 100,
       "id": "wf_718c8391e2e68125",
       "name": "Collect viral Instagram AI art with GPT-4 analysis and Telegram delivery",
       "discovery_score": 43,
@@ -2569,13 +2644,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 102,
+      "rank": 101,
       "id": "wf_d6fe973e469c7d49",
       "name": "AI-Driven Handbook Generator with Multi-Agent Orchestration (Pyragogy AI Village)",
       "discovery_score": 43,
@@ -2594,13 +2670,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 103,
+      "rank": 102,
       "id": "wf_b09510ebc1374b58",
       "name": "Capture and score multi-channel leads with GPT-4, Gmail and Google Sheets",
       "discovery_score": 43,
@@ -2619,13 +2696,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 104,
+      "rank": 103,
       "id": "wf_1856c7139437d243",
       "name": "IoT Sensor Data Aggregation and Real-Time Anomaly Detection Pipeline",
       "discovery_score": 43,
@@ -2643,13 +2721,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 105,
+      "rank": 104,
       "id": "wf_f8177e8a380a9cf6",
       "name": "Automate GitHub pull request reviews and labeling using OpenAI",
       "discovery_score": 43,
@@ -2666,13 +2745,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 106,
+      "rank": 105,
       "id": "wf_d40dc2cf4e564df6",
       "name": "Track daily brand mentions from Hacker News to Slack with AI sentiment analysis",
       "discovery_score": 43,
@@ -2690,13 +2770,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 107,
+      "rank": 106,
       "id": "wf_a424bbe793327b03",
       "name": "Monitor Reddit for sales opportunities and create Asana tasks",
       "discovery_score": 43,
@@ -2715,13 +2796,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 108,
+      "rank": 107,
       "id": "wf_64438994ac67b7ac",
       "name": "AI-powered academic integrity monitoring and investigation system",
       "discovery_score": 43,
@@ -2740,13 +2822,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": "wf_fc055823f1315991",
       "name": "Multi-agent LinkedIn content creation with GPT-4o, Google Sheets, and human review",
       "discovery_score": 43,
@@ -2765,13 +2848,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 110,
+      "rank": 109,
       "id": "wf_67711f2a84a10c21",
       "name": "Source Discovery - Automatically Search More Up-to-Date Information Sources",
       "discovery_score": 42,
@@ -2790,13 +2874,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 111,
+      "rank": 110,
       "id": "wf_910110ea29f3c268",
       "name": "Multi-Channel Customer Sentiment Tracker with Real-Time Analytics and Alerting",
       "discovery_score": 42,
@@ -2815,13 +2900,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 112,
+      "rank": 111,
       "id": "wf_9c3b71f838ec856d",
       "name": "GitHub Release Watcher",
       "discovery_score": 42,
@@ -2840,13 +2926,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 113,
+      "rank": 112,
       "id": "wf_c2c522c11846a8ae",
       "name": "Automate CVE detection with AI-powered Nuclei template generation & Google Drive",
       "discovery_score": 42,
@@ -2864,13 +2951,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 114,
+      "rank": 113,
       "id": "wf_15a2929f3c912504",
       "name": "AI Qwen-Vl-Plus Powered Car Fleet Maintenance Alert System",
       "discovery_score": 42,
@@ -2888,13 +2976,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 115,
+      "rank": 114,
       "id": "wf_f5259e262daedf51",
       "name": "AI-powered price watchdog: competitor monitoring & alerting (Decodo & Gemini)",
       "discovery_score": 42,
@@ -2911,13 +3000,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 116,
+      "rank": 115,
       "id": "wf_56f3189e46d39b3f",
       "name": "Intelligent AI-Driven Data Integrity Monitoring System",
       "discovery_score": 42,
@@ -2935,13 +3025,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 117,
+      "rank": 116,
       "id": "wf_74389b7fa36eb371",
       "name": "AI resume screening with GPT-4o & error handling | Google Sheets & Drive flow",
       "discovery_score": 42,
@@ -2958,13 +3049,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 118,
+      "rank": 117,
       "id": "wf_78184169e7b90758",
       "name": "AI Documentation to Training Video Creator",
       "discovery_score": 42,
@@ -2981,13 +3073,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 119,
+      "rank": 118,
       "id": "wf_3535db59e00b5721",
       "name": "jekyll-autopost",
       "discovery_score": 42,
@@ -3004,13 +3097,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 119,
       "id": "wf_de1242bf1138a160",
       "name": "Invoice Processing System for submission",
       "discovery_score": 42,
@@ -3028,13 +3122,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": "wf_83a464f8c7176c6e",
       "name": "AI-powered legal case management and deadline monitoring automation",
       "discovery_score": 42,
@@ -3053,13 +3148,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 121,
       "id": "wf_7cf819f98877a829",
       "name": "Convert inbound lead data from Webhook to AI-qualified Asana tasks",
       "discovery_score": 42,
@@ -3079,13 +3175,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 122,
       "id": "wf_7d5677e035c6fc21",
       "name": "jobs resume & cover letter automation with resume html template",
       "discovery_score": 41,
@@ -3102,13 +3199,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 123,
       "id": "wf_19bb6f247a1cd486",
       "name": "Generate Release Notes Using ClickUp + GPT-4o + Notion + Slack",
       "discovery_score": 41,
@@ -3125,13 +3223,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": "wf_9ce5bb776d88d305",
       "name": "Automate vendor due diligence research with Gemini & Jina AI",
       "discovery_score": 41,
@@ -3148,13 +3247,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 126,
+      "rank": 125,
       "id": "wf_7a690eb9d2f2cfbf",
       "name": "Claude Sonnet 4.5 Knowledge Sync Assistant for Multi-Platform Documentation",
       "discovery_score": 41,
@@ -3171,13 +3271,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 127,
+      "rank": 126,
       "id": "wf_da3373bf4fa7fbcb",
       "name": "Onboard new hires with GPT-4, Notion, Jira, Google Drive, Gmail and Slack",
       "discovery_score": 41,
@@ -3194,13 +3295,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 127,
       "id": "wf_ee6a8517e47dfd6f",
       "name": "GPT 4.1-mini Automated Proposal to Payment Lifecycle Management",
       "discovery_score": 41,
@@ -3217,13 +3319,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 128,
       "id": "wf_fe56997abc33260d",
       "name": "Upwork et al Job Application Automation with Vollna RSS",
       "discovery_score": 41,
@@ -3240,13 +3343,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 130,
+      "rank": 129,
       "id": "wf_63bb1439e177b67e",
       "name": "COPY Malicious URL",
       "discovery_score": 41,
@@ -3264,13 +3368,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 131,
+      "rank": 130,
       "id": "wf_8d23a0e23a2012a6",
       "name": "ResumeBot",
       "discovery_score": 40,
@@ -3287,13 +3392,14 @@
       "cautions": [
         "sparse-metadata"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 132,
+      "rank": 131,
       "id": "wf_765e00ed47608d63",
       "name": "Automate blog & LinkedIn content creation with OpenAI & Replicate AI images",
       "discovery_score": 40,
@@ -3311,13 +3417,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 133,
+      "rank": 132,
       "id": "wf_4450e97b9399cdc1",
       "name": "Create OpenAI-Compatible API For N8n Agents/Workflows",
       "discovery_score": 40,
@@ -3334,13 +3441,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 134,
+      "rank": 133,
       "id": "wf_c1e18ea54768064b",
       "name": "Google drive data sync etl",
       "discovery_score": 40,
@@ -3355,13 +3463,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 135,
+      "rank": 134,
       "id": "wf_bd41b7fd25ae6308",
       "name": "Automate Guest Enquiry Classification & Replies with Base44 and GPT-4o",
       "discovery_score": 40,
@@ -3380,13 +3489,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 136,
+      "rank": 135,
       "id": "wf_c57614aef187ae3c",
       "name": "Tracking Legal Risks & Litigation Threats with Bright Data & n8n",
       "discovery_score": 39,
@@ -3403,13 +3513,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 137,
+      "rank": 136,
       "id": "wf_d9c6847713edcc99",
       "name": "Affirmation Sender + Weekly Gratitude Digest (Wellness) v2",
       "discovery_score": 39,
@@ -3427,13 +3538,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 138,
+      "rank": 137,
       "id": "wf_f3b392411ec69581",
       "name": "Suspicious_login_detection",
       "discovery_score": 39,
@@ -3452,13 +3564,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 139,
+      "rank": 138,
       "id": "wf_185de53dd9826b41",
       "name": "Track Weekly Portfolio Risk Using AI, Slack Alerts, and Google Sheets",
       "discovery_score": 39,
@@ -3475,13 +3588,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 140,
+      "rank": 139,
       "id": "wf_d6a6b6c2a82f1a99",
       "name": "Smart athlete performance tracker with session analysis and weekly alerts",
       "discovery_score": 39,
@@ -3498,13 +3612,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 141,
+      "rank": 140,
       "id": "wf_f6637284d788f542",
       "name": "Sync Google Calendar events to Google Sheets with Slack notifications",
       "discovery_score": 39,
@@ -3522,13 +3637,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 142,
+      "rank": 141,
       "id": "wf_13e78033fc035334",
       "name": "Github Releases",
       "discovery_score": 39,
@@ -3546,13 +3662,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 143,
+      "rank": 142,
       "id": "wf_2a10c6ca1f226971",
       "name": "AI-Powered Guest Pre-Arrival Experience Automation using OpenAI, Google Sheets & Slack",
       "discovery_score": 39,
@@ -3570,13 +3687,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 144,
+      "rank": 143,
       "id": "wf_e5ab079a52a7872a",
       "name": "Backlink Monitoring & SEO Intelligence with SE Ranking + OpenAI GPT-4.1-mini",
       "discovery_score": 39,
@@ -3594,13 +3712,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 145,
+      "rank": 144,
       "id": "wf_9551f1f77dde3e02",
       "name": "Scrape job listings and send alerts using Decodo, Google Gemini, Slack, and Gmail",
       "discovery_score": 39,
@@ -3618,13 +3737,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 146,
+      "rank": 145,
       "id": "wf_cf9d3a5ef95e3d17",
       "name": "AI-Powered Programme Monitoring and Governance Reporting Automation",
       "discovery_score": 39,
@@ -3643,13 +3763,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 147,
+      "rank": 146,
       "id": "wf_edc1b78b3a9392af",
       "name": "Automate Pokemon card stock monitoring with Apify, AI, and Slack alerts",
       "discovery_score": 39,
@@ -3667,13 +3788,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 148,
+      "rank": 147,
       "id": "wf_ce3163f8087c70b1",
       "name": "Chat-Based AWS Lambda Manager with Automated Audit Logging (GPT-4.1 mini + Google Sheet)",
       "discovery_score": 39,
@@ -3691,13 +3813,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 149,
+      "rank": 148,
       "id": "wf_95a5fcc63dabd16d",
       "name": "17 Track Stock Levels",
       "discovery_score": 39,
@@ -3715,13 +3838,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 150,
+      "rank": 149,
       "id": "wf_7ac13b5f95269d2d",
       "name": "GitHub Sync Dashboard - V2",
       "discovery_score": 38,
@@ -3739,6 +3863,32 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 150,
+      "id": "wf_cf6912736a7a7f2d",
+      "name": "Automate agile project setup with GPT-5 Mini, Jira & form interface",
+      "discovery_score": 38,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,

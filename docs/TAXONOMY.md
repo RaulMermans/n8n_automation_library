@@ -48,9 +48,11 @@ Each node `type` is split into package and base name (`@n8n/n8n-nodes-langchain`
 |---|---|
 | `nodes` | functional nodes — **sticky notes excluded** |
 | `sticky_notes` | sticky-note count (documentation) |
-| `connections` | edges across all connection types (`main`, `ai_tool`, `ai_languageModel`, `ai_memory`, …) |
+| `connections` | **resolved** connections across all types (`main`, `ai_tool`, `ai_languageModel`, `ai_memory`, …): distinct entries whose two ends each match exactly one node by name (classifier 1.2.0 / schema 2.0.0; docs/WORKFLOW_HEALTH.md) |
+| `raw_connections` | every entry declared in the JSON (the pre-1.2.0 meaning of `connections`) |
+| `unresolved_connections` | declared entries that do not resolve (missing, id-keyed, ambiguous or malformed) |
 | `triggers` | nodes whose base ends in `Trigger`, plus `webhook`, `cron`, `interval`, `start`, `emailReadImap` |
-| `branches` | Σ over nodes of (distinct `main` targets − 1) where a node fans out to ≥ 2 targets |
+| `branches` | Σ over nodes of (distinct resolved `main` targets − 1) where a node fans out to ≥ 2 targets; self-loops excluded (1.2.0: unresolved targets no longer count) |
 | `integrations` | distinct integration keys |
 | `ai_nodes` | LangChain nodes (non-trigger) + nodes whose integration is in `llm`/`media_ai` + `aiTransform` |
 | `code_nodes` | `code`, `function`, `functionItem`, LangChain `code`, `toolCode`, `executeCommand` |
@@ -93,7 +95,7 @@ Evaluated in this order for each trigger node:
 | `embeddings` | a LangChain `embeddings*` node |
 | `rag` | `vector-database` **and** (`llm` **or** `embeddings`) — covers retrieval-augmented answering and knowledge-base ingestion pipelines |
 | `memory` | a LangChain `memory*` node |
-| `tool-calling` | any `ai_tool` connection, or any tool node |
+| `tool-calling` | any resolved `ai_tool` connection, or any tool node |
 | `mcp` | any node type containing `mcp` |
 | `sub-workflows` | `subworkflow_nodes > 0` |
 | `human-in-the-loop` | any node with `operation: sendAndWait`; `wait` resuming on webhook/form; n8n `form` page node; `chatHitlTool`; gotoHuman |
@@ -165,6 +167,11 @@ architecture (≤30) = Σ points for flags present, capped at 30:
 | intermediate | 20–39 |
 | advanced | 40–59 |
 | expert | 60–100 |
+
+Since classifier 1.2.0 the `branches` input is graph-derived (resolved connections only); the formula itself is
+unchanged. The correction lowered 2,013 scores and moved 578 workflows down one class, 572 of them batch-rewritten
+Zie619/Ker102 files whose unresolved targets had counted as branches (`reports/migration-sprint5.json`).
+`tool-calling` likewise counts resolved `ai_tool` connections only.
 
 Node count alone contributes at most 15 of 100 points. A 5-node RAG chat agent (≈ 30) outranks a 30-node linear
 chain of Set nodes (≈ 15), which is the intended behaviour. The per-dimension values are published in

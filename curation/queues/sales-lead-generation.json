@@ -3,10 +3,10 @@
   "title": "Sales, lead generation & CRM",
   "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
   "rule": "category sales-lead-generation, crm or marketing",
-  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 1229,
+  "eligible_total": 1188,
   "suppressed_near_duplicates": 488,
   "candidates": [
     {
@@ -33,6 +33,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -61,6 +62,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -89,6 +91,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -117,6 +120,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -144,6 +148,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -171,6 +176,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -197,6 +203,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -224,6 +231,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -251,6 +259,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -278,6 +287,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -305,6 +315,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -331,6 +342,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -358,6 +370,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -384,6 +397,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -411,6 +425,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -434,6 +449,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
@@ -460,6 +476,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -486,6 +503,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -512,6 +530,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -538,6 +557,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -565,6 +585,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -591,6 +612,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -618,6 +640,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -644,6 +667,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -670,6 +694,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -696,6 +721,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -721,6 +747,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -747,6 +774,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -773,6 +801,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -799,6 +828,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -825,6 +855,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -851,6 +882,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -877,6 +909,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -902,6 +935,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -927,6 +961,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -953,6 +988,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -979,6 +1015,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1004,6 +1041,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1029,6 +1067,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1054,6 +1093,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1079,6 +1119,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1104,6 +1145,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1128,6 +1170,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1153,6 +1196,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1178,6 +1222,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1203,6 +1248,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1228,6 +1274,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1253,6 +1300,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1278,6 +1326,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1304,6 +1353,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1329,6 +1379,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1354,6 +1405,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1379,6 +1431,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1405,6 +1458,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1430,6 +1484,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1454,6 +1509,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1479,6 +1535,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1504,6 +1561,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1529,6 +1587,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1554,6 +1613,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1579,6 +1639,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1603,6 +1664,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1628,6 +1690,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1653,6 +1716,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1677,6 +1741,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1702,6 +1767,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1726,6 +1792,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1750,6 +1817,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1775,6 +1843,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -1782,30 +1851,6 @@
     },
     {
       "rank": 70,
-      "id": "wf_954b1ad024cb9d54",
-      "name": "Daily Multi-Website Analytics Reports with OpenAI Processing to Email and Slack",
-      "discovery_score": 46,
-      "primary_category": "data-analytics",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "integration-rich",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 71,
       "id": "wf_044cdb424b04dbb9",
       "name": "Automated Lead Capture, AI Qualification & Personalized Audio Follow-up with ElevenLabs",
       "discovery_score": 46,
@@ -1825,13 +1870,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 72,
+      "rank": 71,
       "id": "wf_7742a45078ae0a64",
       "name": "Monitor Clutch categories for new agencies to Slack With BrowserAct and Gemini",
       "discovery_score": 46,
@@ -1849,13 +1895,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 73,
+      "rank": 72,
       "id": "wf_4db45d7c2b41ecd5",
       "name": "Generate newsletter images with Nano Banana & Post Human-Approved Tweets to X",
       "discovery_score": 46,
@@ -1873,13 +1920,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 74,
+      "rank": 73,
       "id": "wf_91694607b0a94548",
       "name": "Interior Design Client Evaluation template",
       "discovery_score": 46,
@@ -1898,13 +1946,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 75,
+      "rank": 74,
       "id": "wf_ed4bb2f51750b44f",
       "name": "Precision prospecting: Automate LinkedIn lead gen with Bright Data",
       "discovery_score": 46,
@@ -1924,13 +1973,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 76,
+      "rank": 75,
       "id": "wf_46b7910037a1b6c9",
       "name": "TOFU Sales Intelligence",
       "discovery_score": 45,
@@ -1948,13 +1998,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 77,
+      "rank": 76,
       "id": "wf_9a2d6490ce004058",
       "name": "Extract sales leads from Google Jobs, LinkedIn & Indeed with GPT-4o and Apify",
       "discovery_score": 45,
@@ -1972,13 +2023,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 78,
+      "rank": 77,
       "id": "wf_6b4a1f207201dbab",
       "name": "Comprehensive SEO Audit with GPT-4 Specialists using Analytics, Search Console & PageSpeed",
       "discovery_score": 45,
@@ -1996,13 +2048,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 79,
+      "rank": 78,
       "id": "wf_b805ba06b068a234",
       "name": "AI SDR — Fully Automated Cold Outreach with Scoring and Follow-ups",
       "discovery_score": 45,
@@ -2020,13 +2073,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 80,
+      "rank": 79,
       "id": "wf_ecb5906a5c599fde",
       "name": "Qualify mortgage leads and collect documents with Gemini, Gmail, Drive, Telegram, and Supabase",
       "discovery_score": 45,
@@ -2045,13 +2099,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 81,
+      "rank": 80,
       "id": "wf_b267cad0292c8a4a",
       "name": "Personalized email outreach with LinkedIn & Crunchbase data and Gemini AI review",
       "discovery_score": 45,
@@ -2069,13 +2124,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 82,
+      "rank": 81,
       "id": "wf_e033c4ea5cd0dc33",
       "name": "GPT5-Pro-Powered Smart Customer Journey Routing and Real-Time Data Sync",
       "discovery_score": 45,
@@ -2093,13 +2149,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 83,
+      "rank": 82,
       "id": "wf_528a15203bd7df70",
       "name": "AI-powered client onboarding with Jotform, Asana, Slack, and HubSpot",
       "discovery_score": 45,
@@ -2117,13 +2174,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 84,
+      "rank": 83,
       "id": "wf_eb7c07efa9aa3d82",
       "name": "Build a Prospecting List with LeadIQ and Save It to Airtable CRM",
       "discovery_score": 45,
@@ -2142,13 +2200,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 85,
+      "rank": 84,
       "id": "wf_b7ff0a5802df1b93",
       "name": "Search business prospects with natural language using Claude AI and Explorium MCP",
       "discovery_score": 45,
@@ -2166,13 +2225,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 86,
+      "rank": 85,
       "id": "wf_82e9c26f01292b38",
       "name": "Smart AI-Driven Tenant Experience & Retention Manager",
       "discovery_score": 45,
@@ -2191,13 +2251,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 87,
+      "rank": 86,
       "id": "wf_7a7d53a2da146a99",
       "name": "Send AI revenue forecast alerts from HubSpot via Gmail, Slack and Sheets",
       "discovery_score": 45,
@@ -2215,13 +2276,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 88,
+      "rank": 87,
       "id": "wf_06a7b4f4cfbfe219",
       "name": "LeadChat Booker — conversational lead capture that schedules",
       "discovery_score": 45,
@@ -2240,13 +2302,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 89,
+      "rank": 88,
       "id": "wf_f7ff26cdd15d6988",
       "name": "Qualify and email literary agents with GPT‑4.1, Gmail and Google Sheets",
       "discovery_score": 44,
@@ -2264,13 +2327,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 90,
+      "rank": 89,
       "id": "wf_ba5d083f31bf77e0",
       "name": "Workflow Patterns & Boilerplate for Scaling up",
       "discovery_score": 44,
@@ -2290,13 +2354,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 91,
+      "rank": 90,
       "id": "wf_45d6641ade95b4b0",
       "name": "Event Registration with Auto-Enrichment Intelligence TEMPLATE",
       "discovery_score": 44,
@@ -2315,13 +2380,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 92,
+      "rank": 91,
       "id": "wf_d88433fa92bb709c",
       "name": "Sale-Leads-Jina-to-Gmail",
       "discovery_score": 44,
@@ -2339,13 +2405,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 93,
+      "rank": 92,
       "id": "wf_1a2172c12017fcd6",
       "name": "Generate AI blog posts with human review using SE Ranking and Claude",
       "discovery_score": 44,
@@ -2363,13 +2430,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 94,
+      "rank": 93,
       "id": "wf_b401e5ea23448ddf",
       "name": "Qualify AI chat to Google Sheets and Slack with self-optimization",
       "discovery_score": 44,
@@ -2387,13 +2455,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 95,
+      "rank": 94,
       "id": "wf_8a1e63b893f48cf0",
       "name": "Patient Pre-Check-in Health Card",
       "discovery_score": 44,
@@ -2412,13 +2481,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 96,
+      "rank": 95,
       "id": "wf_a20b5c8b0f078a1f",
       "name": "SEO Watchlist Monitor using decodo",
       "discovery_score": 44,
@@ -2436,13 +2506,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 97,
+      "rank": 96,
       "id": "wf_93570ecd9f2be105",
       "name": "PQL + Amplitude",
       "discovery_score": 44,
@@ -2460,13 +2531,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 97,
       "id": "wf_fe3b19038226f713",
       "name": "AI marketing agent for lead generation: Reddit + OpenRouter + Gmail",
       "discovery_score": 44,
@@ -2484,13 +2556,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 98,
       "id": "wf_b09510ebc1374b58",
       "name": "Capture and score multi-channel leads with GPT-4, Gmail and Google Sheets",
       "discovery_score": 43,
@@ -2509,13 +2582,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 100,
+      "rank": 99,
       "id": "wf_e706aa8259d16a92",
       "name": "Create AI-generated meta ad campaigns from product URLs with OpenAI & Firecrawl",
       "discovery_score": 43,
@@ -2533,13 +2607,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 101,
+      "rank": 100,
       "id": "wf_65373f1e935b0c46",
       "name": "Product Pictures Generations",
       "discovery_score": 43,
@@ -2557,13 +2632,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 102,
+      "rank": 101,
       "id": "wf_92a80fe49823fdae",
       "name": "HDW CRM Enrichment",
       "discovery_score": 43,
@@ -2580,13 +2656,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 103,
+      "rank": 102,
       "id": "wf_ed65067c0c3a8c42",
       "name": "Convert YouTube videos to SEO articles with Supadata, Claude Sonnet 4 and WordPress",
       "discovery_score": 43,
@@ -2604,13 +2681,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 104,
+      "rank": 103,
       "id": "wf_7c449e1af661a8f7",
       "name": "Find new creators and lookalikes using influencers.club and add them to Hubspot",
       "discovery_score": 43,
@@ -2628,13 +2706,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 105,
+      "rank": 104,
       "id": "wf_b5d206192a3c2a61",
       "name": "Discover daily business opportunities with Google Gemini, Sheets and Telegram",
       "discovery_score": 43,
@@ -2652,13 +2731,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 106,
+      "rank": 105,
       "id": "wf_e6e24dc288b8a177",
       "name": "Automated Twitter brand promotion with Anthropic Claude AI & Google Sheets reporting",
       "discovery_score": 43,
@@ -2676,13 +2756,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 107,
+      "rank": 106,
       "id": "wf_c48b4dfab96b39a9",
       "name": "Lead Qualification",
       "discovery_score": 43,
@@ -2700,13 +2781,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 108,
+      "rank": 107,
       "id": "wf_e2cb9aee42e8e3fa",
       "name": "AI Customer Call Analyzer — Voice to Insights to CRM with GPT-4",
       "discovery_score": 43,
@@ -2724,13 +2806,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": "wf_964cd315bb7a1639",
       "name": "Automate lead qualification with AI voice calls using GPT-3.5, Notion and Vapi",
       "discovery_score": 43,
@@ -2748,13 +2831,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 110,
+      "rank": 109,
       "id": "wf_768df5d45bc55563",
       "name": "Enrich HubSpot Companies: Firmographics, tech & AI-powered custom attributes",
       "discovery_score": 43,
@@ -2772,13 +2856,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 111,
+      "rank": 110,
       "id": "wf_48afc3d383722dd2",
       "name": "Multi-platform UAE real estate lead generation with GPT-4 analysis",
       "discovery_score": 43,
@@ -2796,13 +2881,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 112,
+      "rank": 111,
       "id": "wf_5ed86ec7d4314e78",
       "name": "Lead gen create webhook from code",
       "discovery_score": 43,
@@ -2816,13 +2902,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 113,
+      "rank": 112,
       "id": "wf_b126d61d996e7083",
       "name": "Re-engage dormant leads with AI emails and trigger detection",
       "discovery_score": 43,
@@ -2840,13 +2927,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 114,
+      "rank": 113,
       "id": "wf_d40dc2cf4e564df6",
       "name": "Track daily brand mentions from Hacker News to Slack with AI sentiment analysis",
       "discovery_score": 43,
@@ -2864,13 +2952,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 115,
+      "rank": 114,
       "id": "wf_be4f79a9bbbe0209",
       "name": "Telegram AI Bot: Extract TikTok and LinkedIn Data with Dumpling AI",
       "discovery_score": 43,
@@ -2889,13 +2978,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 116,
+      "rank": 115,
       "id": "wf_f3019fa38f06e688",
       "name": "Find creators among saas customers on Hubspot and tailor outreach with Gmail and SendGrid",
       "discovery_score": 43,
@@ -2914,13 +3004,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 117,
+      "rank": 116,
       "id": "wf_2752fd29a2a78c39",
       "name": "AI-Powered HubSpot Lead Re-Engagement Workflow",
       "discovery_score": 43,
@@ -2939,13 +3030,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 118,
+      "rank": 117,
       "id": "wf_36083cddaa18cfc3",
       "name": "AI-Driven Campaign Email Automation",
       "discovery_score": 42,
@@ -2962,13 +3054,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 119,
+      "rank": 118,
       "id": "wf_13d9f2a2a5eac960",
       "name": "Scrape LinkedIn B2B leads with Apify and GPT-4 and approve emails in Sheets",
       "discovery_score": 42,
@@ -2985,13 +3078,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 119,
       "id": "wf_902ce8a7aae1027b",
       "name": "Churn Guardian system alert",
       "discovery_score": 42,
@@ -3010,13 +3104,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": "wf_62d0e9ce6f8e34fe",
       "name": "Google Search Console and Analytics Analysis with AI Optimizations",
       "discovery_score": 42,
@@ -3034,13 +3129,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 121,
       "id": "wf_8f8e216626903bbb",
       "name": "LinkedIn lead personalization with Google Drive, Apify & AI",
       "discovery_score": 42,
@@ -3057,13 +3153,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 122,
       "id": "wf_4b80c98757501ebc",
       "name": "Monitor agency profitability with Facebook Ads, Shopify, Stripe, Clockify, Google Sheets, Slack and Gemini",
       "discovery_score": 42,
@@ -3080,13 +3177,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 123,
       "id": "wf_2b7965015e2d91ef",
       "name": "AI powered SEO Keyword Research Automation - The vibe Marketer",
       "discovery_score": 42,
@@ -3103,13 +3201,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": "wf_58ecc91d78f61a7c",
       "name": "Deal Conversion Probability Predictor with AI Behavioral Scoring",
       "discovery_score": 42,
@@ -3126,13 +3225,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 126,
+      "rank": 125,
       "id": "wf_7cbea2db60b66184",
       "name": "Monitor HubSpot deal risk with OpenAI scoring and Slack alerts",
       "discovery_score": 42,
@@ -3149,13 +3249,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 127,
+      "rank": 126,
       "id": "wf_c7b5432f5e140e03",
       "name": "Sales Rep Performance Tracker",
       "discovery_score": 42,
@@ -3172,13 +3273,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 127,
       "id": "wf_2628ea556cf6335d",
       "name": "Optimize SEO metadata for Webflow CMS using MCP and AI",
       "discovery_score": 42,
@@ -3196,13 +3298,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 128,
       "id": "wf_ad2098f27ec1abf9",
       "name": "Summarize calls & notify teams via HubSpot, Slack, Email, WhatsApp",
       "discovery_score": 42,
@@ -3221,13 +3324,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 130,
+      "rank": 129,
       "id": "wf_7cf819f98877a829",
       "name": "Convert inbound lead data from Webhook to AI-qualified Asana tasks",
       "discovery_score": 42,
@@ -3247,13 +3351,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 131,
+      "rank": 130,
       "id": "wf_d912caa746f7c1a3",
       "name": "Generate Hollywood-style video ads from images with GPT-5 Mini and Fal.ai Sora-2",
       "discovery_score": 42,
@@ -3272,13 +3377,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 132,
+      "rank": 131,
       "id": "wf_8f7c8240f2170461",
       "name": "Generate ADs Carrosuseles",
       "discovery_score": 41,
@@ -3296,13 +3402,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 133,
+      "rank": 132,
       "id": "wf_d021ed1262ad3226",
       "name": "generate ads from images",
       "discovery_score": 41,
@@ -3320,13 +3427,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 134,
+      "rank": 133,
       "id": "wf_b7096176994e272b",
       "name": "09 - Lead Profile Enhancer",
       "discovery_score": 41,
@@ -3343,13 +3451,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 135,
+      "rank": 134,
       "id": "wf_950cdb323757f7cc",
       "name": "Generate AI-powered SEO audit reports from company websites",
       "discovery_score": 41,
@@ -3367,13 +3476,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 136,
+      "rank": 135,
       "id": "wf_1c9752cb52afcd1c",
       "name": "AI-Powered Cold Call Machine",
       "discovery_score": 41,
@@ -3392,13 +3502,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 137,
+      "rank": 136,
       "id": "wf_3e0bc69666a88e59",
       "name": "Guerrilla Marketing Campaign Plan Generator (using Swarm Intelligence)",
       "discovery_score": 41,
@@ -3415,13 +3526,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 138,
+      "rank": 137,
       "id": "wf_24ea8daae77b0771",
       "name": "Copy ofAutomate Weekly Marketing Summary Deck with Claude AI, GoMarble MCP & Google Slides",
       "discovery_score": 41,
@@ -3438,13 +3550,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 139,
+      "rank": 138,
       "id": "wf_93ae5acba65dfd3c",
       "name": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports",
       "discovery_score": 41,
@@ -3458,13 +3571,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 140,
+      "rank": 139,
       "id": "wf_e43376ee50f9837c",
       "name": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports",
       "discovery_score": 41,
@@ -3481,13 +3595,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 141,
+      "rank": 140,
       "id": "wf_3791ae9512b71c43",
       "name": "AI_Ranking_Checker",
       "discovery_score": 41,
@@ -3505,13 +3620,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 142,
+      "rank": 141,
       "id": "wf_9b485d323a7581a5",
       "name": "AI-Powered Personalized Newsletter Generation and Approval System",
       "discovery_score": 41,
@@ -3529,13 +3645,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 143,
+      "rank": 142,
       "id": "wf_824e3cc220eafd0d",
       "name": "Automated website audit & personalized outreach with Lighthouse and GPT-4",
       "discovery_score": 40,
@@ -3554,13 +3671,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 144,
+      "rank": 143,
       "id": "wf_5a2a2f44d9aad2f3",
       "name": "B2B research company from Domain- Perplexity, Linkedin, Website, Hunter, Airtop",
       "discovery_score": 40,
@@ -3578,13 +3696,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 145,
+      "rank": 144,
       "id": "wf_fd1f808d9c409fc9",
       "name": "Automated LinkedIn lead generation & AI personalized outreach with Apollo & Instantly",
       "discovery_score": 40,
@@ -3603,13 +3722,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 146,
+      "rank": 145,
       "id": "wf_30c96991cd6920a2",
       "name": "AI-powered lead research & personalized email generation with Groq & Google Sheets",
       "discovery_score": 40,
@@ -3628,13 +3748,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 147,
+      "rank": 146,
       "id": "wf_04db810def44742e",
       "name": "Automate B2B lead research from Google Sheets to Airtable With BrowserAct",
       "discovery_score": 40,
@@ -3652,13 +3773,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 148,
+      "rank": 147,
       "id": "wf_91aa4877d51a53ca",
       "name": "Generate Personalized B2B Outreach Emails using AI Research",
       "discovery_score": 40,
@@ -3677,13 +3799,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 149,
+      "rank": 148,
       "id": "wf_b3296ec7b4cf7700",
       "name": "AI-Powered Blog Post Generator",
       "discovery_score": 40,
@@ -3702,13 +3825,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 150,
+      "rank": 149,
       "id": "wf_96abadad139c707e",
       "name": "Automate YouTube SEO and Cross-Platform Promotion",
       "discovery_score": 39,
@@ -3726,6 +3850,32 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 150,
+      "id": "wf_cc9802854aa8b0bb",
+      "name": "AI sales agent — fully automated email handling & lead scoring system",
+      "discovery_score": 39,
+      "primary_category": "sales-lead-generation",
+      "complexity": "advanced",
+      "signals": [
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "sales-pipeline",
+        "multi-channel",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,

@@ -2,6 +2,8 @@
 import dynamic from 'next/dynamic';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CatalogEntry } from '@/lib/types';
+import { CAUSE_LABEL } from '@/lib/labels';
+import type { WorkflowGraph } from '../../../../src/graph/parse';
 import { loadWorkflowJson } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
 import { buildGraph, functionalRawNodes, MAX_INTERACTIVE_NODES, CLASS_LABEL, type NodeClass } from '../../../../src/graph/index';
@@ -65,23 +67,16 @@ export function GraphPanel({ entry }: { entry: CatalogEntry }) {
   if (!g.data) return <div className="graph-canvas graph-canvas--loading" role="status">Loading workflow…</div>;
   const { graph, raw, summary, outline } = g.data;
   const tooBig = graph.nodes.length > MAX_INTERACTIVE_NODES && !forceDraw;
-  const unconnectedShare = graph.nodes.length ? summary.unconnected / graph.nodes.length : 0;
 
   return (
     <div className="graph-panel">
       <GraphSummaryBlock summary={summary} />
-      {(graph.issues.dangling > 0 || graph.issues.byId > 0) && (
-        <p className="notice" role="note">
-          <span><strong>Connections do not resolve.</strong> {graph.issues.dangling + graph.issues.byId} connection(s) in this file point to nodes that do not exist or are keyed by node id instead of name. n8n will likely import these steps unconnected; the graph shows only connections that resolve.</span>
-        </p>
-      )}
-      {unconnectedShare >= 0.5 && graph.nodes.length >= 3 && !(graph.issues.dangling > 0) && (
-        <p className="notice" role="note"><span><strong>Mostly unconnected.</strong> {summary.unconnected} of {graph.nodes.length} nodes are not wired together; this looks like a node reference sheet or partial export rather than a runnable flow.</span></p>
-      )}
+      <GraphDiagnostics graph={graph} entry={entry} unconnected={summary.unconnected} />
 
       <div className="graph-toolbar">
         <div className="legend" aria-label="Node types">
           {classes.map((c) => <span key={c} className={`gnode-tag gnode-tag--${c}`}>{CLASS_LABEL[c]}</span>)}
+          {summary.unconnected > 0 && graph.nodes.length > 1 && <span className="gnode-tag gnode-tag--orphan">Not wired</span>}
         </div>
         <div className="json-actions">
           <button type="button" className="btn btn--small" onClick={() => setView((v) => ({ mode: 'all', n: v.n + 1 }))} disabled={tooBig}>Fit to view</button>
@@ -131,9 +126,63 @@ export function HowItWorks({ entry, onOpenGraph }: { entry: CatalogEntry; onOpen
         <button type="button" className="btn btn--small" onClick={onOpenGraph}>Open graph →</button>
       </div>
       {g.data ? <GraphSummaryBlock summary={g.data.summary} /> : g.error ? <p className="caption">Structure unavailable: {g.error.message}</p> : <p className="caption" role="status">Reading workflow…</p>}
-      {g.data && (g.data.graph.issues.dangling > 0 || g.data.graph.issues.byId > 0) && (
-        <p className="caption" style={{ marginTop: 8 }}>Some connections in this file do not resolve to nodes; see the Graph view.</p>
+      {g.data && g.data.graph.issues.unresolved > 0 && (
+        <p className="caption" style={{ marginTop: 8 }}>{g.data.graph.issues.unresolved} connection{g.data.graph.issues.unresolved === 1 ? '' : 's'} in this file do not resolve to nodes and are not counted or drawn; see Workflow structure below and the Graph view.</p>
       )}
     </section>
+  );
+}
+
+const DIAGNOSTIC_LIMIT = 25;
+
+/**
+ * Structural diagnostics next to the graph. Unresolved connections are never drawn (no fabricated edges); they are
+ * counted and listed here. Duplicate names are surfaced as ambiguity, not resolved to either node.
+ */
+export function GraphDiagnostics({ graph, entry, unconnected }: { graph: WorkflowGraph; entry: CatalogEntry; unconnected: number }) {
+  const { issues } = graph;
+  const imp = entry.importability_status;
+  const n = graph.nodes.length;
+  const list = issues.unresolvedList;
+  return (
+    <>
+      {issues.unresolved > issues.ambiguous && (
+        <div className={`notice notice--${imp === 'structurally-broken' ? 'issue' : 'minor'}`} role="note">
+          <div>
+            <strong>{issues.unresolved - issues.ambiguous} of {issues.raw} connection{issues.raw === 1 ? '' : 's'} do not resolve</strong> to a node in this file and are not drawn.
+            {' '}n8n connects nodes by name; these entries point to names that do not exist, to node ids, or are malformed.
+            <details className="diagnostics">
+              <summary>Show unresolved connections{list.length > DIAGNOSTIC_LIMIT ? ` (first ${DIAGNOSTIC_LIMIT} of ${list.length})` : ''}</summary>
+              <ul className="list-plain mono">
+                {list.slice(0, DIAGNOSTIC_LIMIT).map((u, i) => (
+                  <li key={i}>{u.source} → {u.target ?? '(malformed)'} <span className="caption">· {CAUSE_LABEL[u.cause] ?? u.cause}</span></li>
+                ))}
+              </ul>
+            </details>
+          </div>
+        </div>
+      )}
+      {issues.duplicateNames.length > 0 && (
+        <div className="notice notice--minor" role="note"><div>
+          <span><strong>Ambiguous node names.</strong> {issues.duplicateNames.slice(0, 5).map((x) => `“${x}”`).join(', ')} {issues.duplicateNames.length === 1 ? 'is' : 'are'} used by more than one node.
+          {issues.ambiguous > 0 ? ` ${issues.ambiguous} connection${issues.ambiguous === 1 ? '' : 's'} to ${issues.duplicateNames.length === 1 ? 'this name' : 'these names'} cannot be attributed to a single node and ${issues.ambiguous === 1 ? 'is' : 'are'} not drawn.` : ' No connection is affected.'}</span>
+          {issues.ambiguous > 0 && issues.unresolved === issues.ambiguous && (
+            <details className="diagnostics">
+              <summary>Show ambiguous connections</summary>
+              <ul className="list-plain mono">{list.slice(0, DIAGNOSTIC_LIMIT).map((u, i) => <li key={i}>{u.source} → {u.target} <span className="caption">· {CAUSE_LABEL[u.cause] ?? u.cause}</span></li>)}</ul>
+            </details>
+          )}
+        </div></div>
+      )}
+      {n >= 2 && issues.raw === 0 && (
+        <p className="notice notice--issue" role="note"><span><strong>No connections.</strong> This file declares no connections at all, so every node is shown unwired.{imp === 'structurally-broken' ? ' Its metadata carries the signature of a batch export rewrite; see Overview → Workflow structure.' : ''}</span></p>
+      )}
+      {imp === 'reference-showcase' && issues.raw > 0 && (
+        <p className="notice" role="note"><span><strong>Reference workflow.</strong> {unconnected} of {n} nodes are not wired together; this is a node reference sheet or partial export rather than a runnable flow.</span></p>
+      )}
+      {unconnected > 0 && n > 1 && imp !== 'reference-showcase' && issues.raw > 0 && unconnected < n && (
+        <p className="caption">{unconnected} node{unconnected === 1 ? ' is' : 's are'} not wired to the rest of the workflow (dashed outline). The view opens on the first trigger&rsquo;s flow.</p>
+      )}
+    </>
   );
 }

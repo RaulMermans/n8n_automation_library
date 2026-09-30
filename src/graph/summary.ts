@@ -55,7 +55,8 @@ export function graphSummary(g: WorkflowGraph): GraphSummary {
   const byClass: Record<string, number> = {};
   for (const n of g.nodes) byClass[n.cls] = (byClass[n.cls] ?? 0) + 1;
   let branches = 0;
-  for (const list of out.values()) { const t = new Set(list.map((x) => x.target)).size; if (t > 1) branches += t - 1; }
+  // same rule as connectivityMetrics().branches (self-loops are not branches)
+  for (const [src, list] of out) { const t = new Set(list.map((x) => x.target).filter((x) => x !== src)).size; if (t > 1) branches += t - 1; }
   const connected = new Set(g.edges.flatMap((e) => [e.source, e.target]));
   const byId = new Map(g.nodes.map((n) => [n.id, n]));
 

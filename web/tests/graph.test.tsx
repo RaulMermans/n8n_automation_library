@@ -41,10 +41,28 @@ describe('GraphPanel', () => {
     expect(structure).toHaveTextContent('uses Qdrant vector store, OpenAI model'); // sub-nodes listed by node name
   });
 
-  it('warns when connections do not resolve', async () => {
+  it('never fabricates unresolved edges: counts them and lists each with its cause', async () => {
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response(fx('graph-broken.json')));
-    render(<GraphPanel entry={entry({ id: 'wf_0000000000000002', name: 'Broken' })} />);
-    expect(await screen.findByText(/Connections do not resolve/)).toBeInTheDocument();
+    render(<GraphPanel entry={entry({ id: 'wf_0000000000000002', name: 'Broken', importability_status: 'structurally-broken' })} />);
+    expect(await screen.findByTestId('canvas')).toHaveTextContent('3 nodes drawn');
+    expect(screen.getByText(/2 of 2 connections do not resolve/)).toBeInTheDocument();
+    const list = screen.getByText(/Show unresolved connections/).closest('details')!;
+    expect(list).toHaveTextContent('Fetch → error-handler-xyz · target node does not exist');
+    expect(list).toHaveTextContent('id-start → Fetch · refers to a node id, not a name');
+  });
+
+  it('surfaces duplicate node names as ambiguity instead of picking a node', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response(fx('health-duplicate-names.json')));
+    render(<GraphPanel entry={entry({ id: 'wf_0000000000000003', name: 'Dup', importability_status: 'structurally-broken' })} />);
+    expect((await screen.findByText(/Ambiguous node names/)).closest('.notice')).toHaveTextContent('“Function” is used by more than one node. 2 connections to this name cannot be attributed to a single node and are not drawn.');
+    expect(screen.queryByText(/do not resolve/)).toBeNull(); // the remaining unresolved entries are all ambiguity: one notice, not two
+    expect(screen.getByText(/Show ambiguous connections/).closest('details')).toHaveTextContent('Webhook → Function · name shared by several nodes');
+  });
+
+  it('empty connections: says so plainly', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response(fx('health-batch-empty.json')));
+    render(<GraphPanel entry={entry({ id: 'wf_0000000000000004', name: 'Stripped', importability_status: 'structurally-broken' })} />);
+    expect(await screen.findByText(/No connections\./)).toBeInTheDocument();
   });
 });
 
@@ -85,9 +103,15 @@ describe('StructureOutline', () => {
 describe('Featured vs High Signal', () => {
   const curated: CuratedWorkflow = {
     id: 'wf_00000000000000aa', name: 'Curated agent', description: 'd', primary_category: 'ai-agents', complexity: 'advanced', discovery_score: 40,
-    integrations: ['Slack'], architecture: ['ai-agent'], source_id: 'zie619', redistributable: true, synthetic: false,
+    integrations: ['Slack'], architecture: ['ai-agent'], source_id: 'zie619', redistributable: true, synthetic: false, importability: 'likely-importable',
     curation: { status: 'featured', featured: true, quality_score: 9, why_saved: 'Clean pattern' },
   };
+  it('a featured workflow with a structural issue shows both truths; the human label is never removed', () => {
+    render(<CuratedCard w={{ ...curated, importability: 'structurally-broken' }} />);
+    const card = screen.getByRole('article');
+    expect(card).toHaveTextContent('Featured by a curator');
+    expect(card).toHaveTextContent('Structural issues');
+  });
   it('curated cards carry the human label and no machine score headline', () => {
     render(<CuratedCard w={curated} />);
     const card = screen.getByRole('article');

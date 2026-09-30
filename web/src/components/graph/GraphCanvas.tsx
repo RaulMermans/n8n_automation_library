@@ -12,16 +12,16 @@ import '@xyflow/react/dist/style.css';
 import { CLASS_LABEL, NODE_H, NODE_W, type WorkflowGraph } from '../../../../src/graph/parse';
 import { focusComponent } from '../../../../src/graph/summary';
 
-type NodeData = { name: string; role: string; cls: keyof typeof CLASS_LABEL; subNode: boolean; disabled: boolean; hasAiIn: boolean };
+type NodeData = { name: string; role: string; cls: keyof typeof CLASS_LABEL; subNode: boolean; disabled: boolean; hasAiIn: boolean; orphan: boolean; dup: boolean };
 
 const WfNode = memo(function WfNode({ data, selected }: NodeProps<Node<NodeData>>) {
   return (
-    <div className={`gnode gnode--${data.cls}${data.subNode ? ' gnode--sub' : ''}${selected ? ' gnode--selected' : ''}${data.disabled ? ' gnode--disabled' : ''}`}
-      style={{ width: NODE_W, height: NODE_H }} title={`${data.name} · ${data.role}`}>
+    <div className={`gnode gnode--${data.cls}${data.subNode ? ' gnode--sub' : ''}${selected ? ' gnode--selected' : ''}${data.disabled ? ' gnode--disabled' : ''}${data.orphan ? ' gnode--orphan' : ''}${data.dup ? ' gnode--dup' : ''}`}
+      style={{ width: NODE_W, height: NODE_H }} title={`${data.name} · ${data.role}${data.orphan ? ' · not wired to any node' : ''}${data.dup ? ' · name shared with another node' : ''}`}>
       {!data.subNode && <Handle type="target" position={Position.Left} id="in" isConnectable={false} />}
       <span className="gnode__class">{CLASS_LABEL[data.cls]}</span>
       <span className="gnode__name">{data.name}</span>
-      <span className="gnode__role">{data.role}{data.disabled ? ' · disabled' : ''}</span>
+      <span className="gnode__role">{data.role}{data.disabled ? ' · disabled' : ''}{data.orphan ? ' · not wired' : ''}{data.dup ? ' · duplicate name' : ''}</span>
       {!data.subNode && <Handle type="source" position={Position.Right} id="out" isConnectable={false} />}
       {data.subNode && <Handle type="source" position={Position.Top} id="ai-out" isConnectable={false} />}
       {data.hasAiIn && <Handle type="target" position={Position.Bottom} id="ai-in" isConnectable={false} />}
@@ -42,12 +42,13 @@ export interface GraphCanvasProps {
 function Canvas({ graph, selectedId, onSelect, view, onRendered }: GraphCanvasProps) {
   const flow = useReactFlow();
   const aiTargets = useMemo(() => new Set(graph.edges.filter((e) => e.kind === 'ai').map((e) => e.target)), [graph]);
+  const wired = useMemo(() => new Set(graph.edges.flatMap((e) => [e.source, e.target])), [graph]);
 
   const nodes: Node<NodeData>[] = useMemo(() => graph.nodes.map((n) => ({
     id: n.id, type: 'wf', position: { x: n.x, y: n.y }, selected: n.id === selectedId,
-    data: { name: n.name, role: n.role, cls: n.cls, subNode: n.subNode, disabled: n.disabled, hasAiIn: aiTargets.has(n.id) },
-    ariaLabel: `${n.name}, ${n.role}`,
-  })), [graph, selectedId, aiTargets]);
+    data: { name: n.name, role: n.role, cls: n.cls, subNode: n.subNode, disabled: n.disabled, hasAiIn: aiTargets.has(n.id), orphan: graph.nodes.length > 1 && !wired.has(n.id), dup: n.duplicateName },
+    ariaLabel: `${n.name}, ${n.role}${graph.nodes.length > 1 && !wired.has(n.id) ? ', not wired' : ''}`,
+  })), [graph, selectedId, aiTargets, wired]);
 
   const edges: Edge[] = useMemo(() => graph.edges.map((e) => {
     const srcSub = graph.nodes.find((n) => n.id === e.source)?.subNode;
@@ -56,7 +57,7 @@ function Canvas({ graph, selectedId, onSelect, view, onRendered }: GraphCanvasPr
       id: e.id, source: e.source, target: e.target,
       sourceHandle: ai && srcSub ? 'ai-out' : 'out', targetHandle: ai && srcSub ? 'ai-in' : 'in',
       type: ai ? 'straight' : 'smoothstep',
-      className: `gedge gedge--${e.kind}${e.byId ? ' gedge--byid' : ''}`,
+      className: `gedge gedge--${e.kind}`,
       markerEnd: ai ? undefined : { type: MarkerType.ArrowClosed, width: 16, height: 16 },
       selectable: false, focusable: false,
     };

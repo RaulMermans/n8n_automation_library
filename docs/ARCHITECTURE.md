@@ -11,6 +11,8 @@ CANONICAL WORKFLOW     one entry per distinct content_hash               workflo
       ▼
 CLASSIFICATION         what it is + how complex it is (machine)          catalog/workflows/<xx>.json
       │
+STRUCTURE              does the JSON hold together? (static analysis)    catalog/workflows/<xx>.json → workflow_health
+      │                connections resolved by node name only             reports/connection-integrity.json …
 DISCOVERY              how promising to inspect first (machine)          catalog/workflows/<xx>.json, curation/queues/
       │
 CURATION               is it worth recommending? (humans only)           curation/curation.json
@@ -34,7 +36,8 @@ catalog/
 curation/
   curation.json            human-only fields, keyed by workflow id (written only by `npm run curate`)
   queues/*.json            machine-generated review candidates (never curation decisions)
-reports/                   other-analysis · curation-calibration · graph-quality
+reports/                   connection-integrity · source-integrity · workflow-health-index · other-analysis ·
+                           curation-calibration · graph-quality · migration-sprint5 (one-off, `npm run compare`)
 catalog/curated.json       human-curated workflows for the site (derived from curation/curation.json)
 curation/review-pack.json  100-workflow calibration sample for human review
 schemas/                   workflow-metadata + search-index JSON Schemas
@@ -42,7 +45,8 @@ src/core/                  hashing, validation, registry, manifests, naming, sha
 src/classifier/            vocabulary → features → taxonomy (pure functions)
 src/discovery/             discovery score, near-duplicates, queues, search-index projection, Other analysis,
                            review pack, calibration report, curated list
-src/graph/                 workflow JSON → graph model, layout, summaries, sanitisation (shared with web/ and the CLI)
+src/graph/                 connectivity (THE connection resolution) → health/importability; graph model, layout,
+                           summaries, sanitisation (shared with the classifier, web/ and the CLI)
 scripts/ingest|classify|validate|curate/   CLI entry points
 tests/                     fixtures + vitest suites
 ```
@@ -98,3 +102,7 @@ byte-identical `catalog/` and `workflows/library/`.
 * Category rules are heuristic. ~13 % of non-synthetic workflows remain `other`, mostly single-node demos and generically
   named exports with at most one integration (see `reports/other-analysis.json`).
 * The discovery score and queues are documented in `docs/DISCOVERY.md`.
+* Workflow health is static structural analysis (`docs/WORKFLOW_HEALTH.md`). It cannot tell whether a workflow runs:
+  credentials, parameters, node versions and expressions are not evaluated. Files are never repaired.
+* Resolution is single-sourced: `src/graph/connectivity.ts` feeds classifier metrics, health, graphs and summaries, and
+  `npm run validate` re-derives health from every library file.

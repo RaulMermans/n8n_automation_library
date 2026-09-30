@@ -62,7 +62,9 @@
         "near_duplicate_representative",
         "curation_status",
         "featured",
-        "search_text"
+        "search_text",
+        "health",
+        "importability"
       ],
       "properties": {
         "id": {
@@ -169,6 +171,24 @@
         "search_text": {
           "type": "string",
           "description": "normalized lowercase tokens: ASCII-folded name, category labels, upstream folder label"
+        },
+        "health": {
+          "enum": [
+            "healthy",
+            "degraded",
+            "disconnected",
+            "broken",
+            "unknown"
+          ]
+        },
+        "importability": {
+          "enum": [
+            "likely-importable",
+            "structurally-degraded",
+            "structurally-broken",
+            "reference-showcase",
+            "unknown"
+          ]
         }
       }
     }

@@ -17,9 +17,12 @@ characteristics that tend to correlate with reusable, sophisticated automation. 
 ## Formula
 
 ```text
-discovery_score = clamp(0, 100,  COMPLEXITY_BAND[complexity]
-                                + Σ SIGNAL_WEIGHTS[signal]   for each signal present
-                                − Σ CAUTION_PENALTIES[c]     for each caution present )
+discovery_score = clamp(0, 100,  min( COMPLEXITY_BAND[complexity]
+                                     + Σ SIGNAL_WEIGHTS[signal]   for each signal present
+                                     − Σ CAUTION_PENALTIES[c]     for each caution present,
+                                     STRUCTURAL_SCORE_CAP[c]      for each structural caution present ))
+
+STRUCTURAL_SCORE_CAP = structurally-broken 15 · disconnected 25      (1.3.0)
 
 COMPLEXITY_BAND = beginner 0 · intermediate 6 · advanced 12 · expert 10
 ```
@@ -59,8 +62,10 @@ Every point of the score is explained by the published labels; `npm run validate
 
 | Caution | Penalty | Rule |
 |---|---|---|
-| `mostly-unconnected` | 30 | ≥ 10 nodes and connections < 25 % of nodes, **or** ≥ 3 nodes and no connections at all (1.1.0): node showcases / stripped exports whose "architecture" is not real |
-| `broken-connections` | 15 | a connection references a node that does not exist, or resolves only by node id (n8n resolves by name) — 1.2.0; see docs/GRAPH.md |
+| `structurally-broken` | 35 · cap 15 | importability `structurally-broken`: ≥ 50 % of connection entries do not resolve, or a batch-rewritten file with no connections (1.3.0; docs/WORKFLOW_HEALTH.md) |
+| `disconnected` | 30 · cap 25 | importability `reference-showcase`: fewer than half of the nodes are wired: a node sheet whose "architecture" is not real (1.3.0) |
+| `structurally-degraded` | 8 | importability `structurally-degraded`: some unresolved or ambiguous connections, or orphans above threshold (1.3.0) |
+| `ambiguous-node-names` | 4 | a connection points to a name used by several nodes (1.3.0) |
 | `synthetic` | 25 | upstream documents the file as machine-generated |
 | `very-small` | 20 | ≤ 2 functional nodes |
 | `near-duplicate` | 10 | in a near-duplicate group but not its representative |
@@ -92,7 +97,9 @@ browsable, and the representative's record lists them in `variant_ids`.
 Candidates **for human review only**. Nothing in a queue is featured, recommended or rated.
 
 Eligibility: near-duplicate representative or singleton · not already curated (`status`, `featured` or `quality_score`
-set) · discovery score > 0. Order: discovery score ↓, complexity score ↓, id ↑.
+set) · discovery score > 0 · importability not `structurally-broken` or `reference-showcase` (Sprint 5: machine-ranked
+lists, including the homepage sections built from them, only surface structurally usable workflows). Order: discovery
+score ↓, complexity score ↓, id ↑.
 
 | Queue | Size | Filter |
 |---|---|---|
@@ -146,8 +153,12 @@ and the calibration report.
 
 A deterministic, diverse sample of 100 for calibration, not simply the global top 100:
 
-* **Eligible:** queue-eligible, non-synthetic, connections ≥ max(2, nodes/2), and none of the cautions synthetic,
-  mostly-unconnected, broken-connections, very-small, generic-name or unusually-large.
+* **Eligible (1.1.0):** queue-eligible, non-synthetic, importability `likely-importable` or `structurally-degraded`,
+  resolved connections ≥ max(2, nodes/2), and none of the cautions synthetic, structurally-broken, disconnected,
+  very-small, generic-name or unusually-large.
+* **Preference:** within each theme every likely-importable candidate, under every constraint relaxation, is tried
+  before any structurally-degraded one. The Sprint 5 pack is 100 % likely-importable, and 97 of 100 are the same as in
+  Sprint 4 (`reports/migration-sprint5.json`).
 * **Themes:** 10 themes × 10 slots (AI agents, RAG, MCP, content, sales, research, data, engineering, productivity,
   operations), filled round-robin so consecutive reviews alternate themes.
 * **Per theme:** best remaining by discovery, with ≤ 6 catalog-only while downloadable candidates remain, ≤ 15 per primary

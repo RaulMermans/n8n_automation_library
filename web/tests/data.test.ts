@@ -5,7 +5,7 @@ import { loadEntry, loadEntries, loadIndex, loadWorkflowJson, resetIndexCache, r
 import { downloadFilename, duplicateSourceUrl, jsonAvailability, copyText, downloadText } from '@/lib/json-actions';
 import { entry, fakeFetch, RECORDS } from './fixtures';
 
-const VOCAB: Vocab = { categories: ['ai-agents', 'research'], complexity: ['beginner', 'advanced'], architecture: ['rag', 'ai-agent'], integrations: ['Slack', 'Google Sheets'], sources: ['zie619'] };
+const VOCAB: Vocab = { categories: ['ai-agents', 'research'], complexity: ['beginner', 'advanced'], architecture: ['rag', 'ai-agent'], integrations: ['Slack', 'Google Sheets'], sources: ['zie619'], structure: ['likely-importable', 'structurally-degraded', 'structurally-broken', 'reference-showcase'] };
 
 describe('URL state', () => {
   it('parses a shareable library URL', () => {

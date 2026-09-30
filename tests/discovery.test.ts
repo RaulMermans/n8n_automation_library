@@ -44,15 +44,16 @@ describe('discovery scoring', () => {
     expect(linear.discovery.cautions).toContain('unusually-large');
     expect(compact.discovery.score).toBeGreaterThan(linear.discovery.score);
   });
-  it('node showcases (mostly unconnected) are cautioned', () => {
+  it('node showcases (mostly unconnected) are cautioned as disconnected reference showcases', () => {
     const s = makeEntry('node-showcase.json');
-    expect(s.discovery.cautions).toContain('mostly-unconnected');
+    expect(s.importability_status).toBe('reference-showcase');
+    expect(s.discovery.cautions).toContain('disconnected');
     expect(s.discovery.score).toBeLessThan(makeEntry('ai-agent.json').discovery.score);
   });
-  it('workflows with ≥ 3 nodes and no connections are cautioned (stripped exports)', () => {
+  it('workflows with ≥ 2 nodes and no connections are cautioned', () => {
     const wf = { name: 'Stripped', nodes: ['manualTrigger', 'set', 'noOp'].map((t, i) => ({ name: `n${i}`, type: `n8n-nodes-base.${t}`, parameters: {} })), connections: {} };
-    expect(makeEntry(wf).discovery.cautions).toContain('mostly-unconnected');
-    expect(makeEntry('basic.json').discovery.cautions).not.toContain('mostly-unconnected');
+    expect(makeEntry(wf).discovery.cautions).toContain('disconnected');
+    expect(makeEntry('basic.json').discovery.cautions).not.toContain('disconnected');
   });
   it('synthetic penalty', () => {
     const real = makeEntry('ai-agent.json');
@@ -153,7 +154,7 @@ describe('search index projection', () => {
   it('keeps browse fields, drops heavy provenance', () => {
     const [e] = finalize([makeEntry('large.json')]);
     const r = toSearchRecord(e) as unknown as Record<string, unknown>;
-    expect(Object.keys(r)).toEqual(['id', 'name', 'description', 'primary_category', 'secondary_categories', 'complexity', 'complexity_score', 'discovery_score', 'integrations', 'architecture', 'triggers', 'tags', 'discovery_signals', 'discovery_cautions', 'source_id', 'license_status', 'synthetic', 'redistributable', 'near_duplicate_group_id', 'near_duplicate_count', 'near_duplicate_representative', 'curation_status', 'featured', 'search_text']);
+    expect(Object.keys(r)).toEqual(['id', 'name', 'description', 'primary_category', 'secondary_categories', 'complexity', 'complexity_score', 'discovery_score', 'integrations', 'architecture', 'triggers', 'tags', 'discovery_signals', 'discovery_cautions', 'source_id', 'license_status', 'synthetic', 'redistributable', 'near_duplicate_group_id', 'near_duplicate_count', 'near_duplicate_representative', 'curation_status', 'featured', 'search_text', 'health', 'importability']);
     for (const k of ['provenance', 'metrics', 'category_scores', 'content_hash', 'library_path']) expect(r).not.toHaveProperty(k);
     expect(r.near_duplicate_count).toBe(0);
     expect(r.near_duplicate_representative).toBe(true);

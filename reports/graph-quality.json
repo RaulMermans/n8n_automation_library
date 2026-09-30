@@ -1,5 +1,5 @@
 {
-  "graph_version": "1.0.0",
+  "graph_version": "2.0.0",
   "scope": "redistributable workflows (graphs are only rendered for these)",
   "workflows": 14482,
   "layout": {
@@ -14,15 +14,14 @@
     "above_interactive_limit": 0,
     "interactive_limit": 250
   },
-  "broken_connections": {
-    "workflows": 2731,
-    "with_dangling_targets": 2731,
-    "with_id_keyed_only": 0,
+  "unresolved_connections": {
+    "workflows": 2735,
     "by_source": {
       "ker102:workflows/initial_megapack/": 1363,
       "zie619:": 1363,
-      "ker102:workflows/ai-automation-lab/": 5
-    }
+      "ker102:workflows/ai-automation-lab/": 9
+    },
+    "note": "unresolved connections are never drawn; see reports/connection-integrity.json"
   },
   "duplicate_node_names": 6,
   "fully_unconnected": {

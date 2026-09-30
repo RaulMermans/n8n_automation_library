@@ -1,5 +1,5 @@
 {
-  "classifier_version": "1.1.0",
+  "classifier_version": "1.2.0",
   "total_other": 2042,
   "share_of_catalog": 8.16,
   "by_synthetic": {
@@ -105,9 +105,9 @@
     "other": 7
   },
   "by_complexity": {
-    "beginner": 1687,
-    "intermediate": 330,
-    "advanced": 25
+    "beginner": 1773,
+    "intermediate": 250,
+    "advanced": 19
   },
   "by_name_origin": {
     "workflow": 1311,
@@ -116,12 +116,14 @@
   },
   "by_caution": {
     "near-duplicate": 994,
+    "structurally-broken": 928,
     "catalog-only": 810,
-    "broken-connections": 570,
     "generic-name": 559,
-    "mostly-unconnected": 339,
     "sparse-metadata": 242,
-    "very-small": 180
+    "very-small": 180,
+    "structurally-degraded": 14,
+    "ambiguous-node-names": 5,
+    "disconnected": 1
   },
   "by_tag": {
     "manual-trigger": 1152,

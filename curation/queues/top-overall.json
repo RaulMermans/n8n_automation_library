@@ -3,10 +3,10 @@
   "title": "Top overall",
   "purpose": "Candidates for HUMAN review only. Not featured, not recommended, not rated.",
   "rule": "all eligible workflows",
-  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0",
+  "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 250,
-  "eligible_total": 9157,
+  "eligible_total": 8581,
   "suppressed_near_duplicates": 5056,
   "candidates": [
     {
@@ -35,6 +35,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -66,6 +67,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -97,6 +99,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -127,6 +130,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -158,6 +162,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -188,6 +193,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -218,6 +224,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -248,6 +255,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -278,6 +286,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -308,6 +317,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -338,6 +348,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -368,6 +379,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -398,6 +410,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -428,6 +441,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -457,6 +471,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -485,6 +500,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -513,6 +529,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -543,6 +560,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -571,6 +589,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -600,6 +619,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -629,6 +649,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -658,6 +679,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -687,6 +709,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -714,6 +737,7 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "ker102",
       "synthetic": false,
@@ -743,6 +767,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -772,6 +797,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -801,6 +827,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -830,6 +857,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -859,6 +887,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -887,6 +916,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -916,6 +946,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -944,6 +975,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -973,6 +1005,7 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
@@ -980,62 +1013,6 @@
     },
     {
       "rank": 34,
-      "id": "wf_1714c9b566a500ba",
-      "name": "DELIVERY HAMBURGUERIA MVP",
-      "discovery_score": 69,
-      "primary_category": "ai-agents",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 35,
-      "id": "wf_f891d5305cc027d4",
-      "name": "petshop 4",
-      "discovery_score": 69,
-      "primary_category": "rag-knowledge",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 36,
       "id": "wf_75b8283e5e0743cf",
       "name": "AI-powered MIS agent",
       "discovery_score": 69,
@@ -1057,13 +1034,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "wf_4a09856d22abc09a",
       "name": "AIAutomationPro Ultimate RAG Chatbot v1 n8n Market Template",
       "discovery_score": 69,
@@ -1085,13 +1063,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "wf_055c342945ce5ff4",
       "name": "Tech Radar",
       "discovery_score": 69,
@@ -1113,13 +1092,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "wf_466f102cc03d2761",
       "name": "Build a WhatsApp assistant with memory, Google Suite & multi-AI research and imaging",
       "discovery_score": 69,
@@ -1142,13 +1122,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "wf_0aab7dc3e96f1ff4",
       "name": "Create an automated customer support assistant with GPT-4o and GoHighLevel SMS",
       "discovery_score": 69,
@@ -1171,41 +1152,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 41,
-      "id": "wf_1a9b74852f65b9fb",
-      "name": "AI Personal Assistant with GPT-4o, Memory & Scheduling for WhatsApp",
-      "discovery_score": 69,
-      "primary_category": "ai-agents",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 42,
+      "rank": 39,
       "id": "wf_981870083e5f7a1b",
       "name": "n8n Local AI Agentic RAG Template",
       "discovery_score": 69,
@@ -1227,13 +1181,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "wf_56921460b6a2f399",
       "name": "Create a Documentation Expert Bot with RAG, Gemini, and Supabase",
       "discovery_score": 69,
@@ -1256,13 +1211,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "wf_b1fd857afb58c9cc",
       "name": "Automate stock trades with AI-driven technical analysis & Alpaca Trading",
       "discovery_score": 68,
@@ -1284,13 +1240,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "wf_b5ea6c32492d432d",
       "name": "AI-powered WhatsApp chatbot for text, voice, images, and PDF with RAG",
       "discovery_score": 68,
@@ -1313,13 +1270,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "wf_472f1d07fcb57d9d",
       "name": "export_dian-memo_03",
       "discovery_score": 68,
@@ -1342,13 +1300,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 47,
+      "rank": 44,
       "id": "wf_9e39430267f9b6ea",
       "name": "Telegram chatbot with voice recognition and message batching using OpenAI",
       "discovery_score": 68,
@@ -1371,13 +1330,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "wf_9972caad597adfe8",
       "name": "AI Document Assistant via Telegram + Supabase",
       "discovery_score": 68,
@@ -1399,13 +1359,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "wf_555de6a7a278c4cf",
       "name": "AI study assistant with RAG - Google Gemini with Drive & Supabase vector search",
       "discovery_score": 68,
@@ -1427,13 +1388,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "wf_fed556e79b33a0cd",
       "name": "Chat-internal-documents",
       "discovery_score": 68,
@@ -1455,13 +1417,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 51,
+      "rank": 48,
       "id": "wf_ca0717a415893232",
       "name": "Dynamic website assistant with DeepSeek AI, Pinecone Vectorstore & site-based routing",
       "discovery_score": 68,
@@ -1483,13 +1446,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "wf_c4f1924051acfe4d",
       "name": "My Agentic Arena Community Contest",
       "discovery_score": 67,
@@ -1511,13 +1475,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "wf_9934d891845d3dad",
       "name": "Dental Booking Appointment",
       "discovery_score": 67,
@@ -1539,13 +1504,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "wf_d4c9019b80f31d12",
       "name": "Image Grok Agent with Telegram",
       "discovery_score": 67,
@@ -1568,13 +1534,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "wf_645eb30dd5501d14",
       "name": "Job Application PredictLeads & ScrapeGraph AI",
       "discovery_score": 67,
@@ -1595,13 +1562,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "wf_f8ef40f8728884a3",
       "name": "Build document RAG system with Kimi-K2, Gemini embeddings and Qdrant",
       "discovery_score": 67,
@@ -1623,13 +1591,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "wf_0cc3917637d32d86",
       "name": "Inbox manager (GPT, Google Calendar & Supabase)",
       "discovery_score": 67,
@@ -1651,13 +1620,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 58,
+      "rank": 55,
       "id": "wf_7a30103aea1915b0",
       "name": "Automate Shopify Store Management with AI Bot Using MCP Server",
       "discovery_score": 67,
@@ -1679,13 +1649,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 59,
+      "rank": 56,
       "id": "wf_f55df2e3c8ffb477",
       "name": "[AOE] Inbox & Calendar Management Agent",
       "discovery_score": 67,
@@ -1707,13 +1678,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 60,
+      "rank": 57,
       "id": "wf_90dbdbad7d7f2675",
       "name": "Smarter RAG Agents with Enriched Retrieval, Filters & Memory - by ascuncia",
       "discovery_score": 67,
@@ -1735,13 +1707,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 61,
+      "rank": 58,
       "id": "wf_0bd093ea112dd984",
       "name": "Ai agent to chat with files in Supabase Storage and Google Drive",
       "discovery_score": 66,
@@ -1764,13 +1737,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 62,
+      "rank": 59,
       "id": "wf_25bb9c73a46a001f",
       "name": "Ai email triage & alert system with GPT-4 and Telegram notifications",
       "discovery_score": 66,
@@ -1793,13 +1767,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 63,
+      "rank": 60,
       "id": "wf_06d8dd982f9e8cab",
       "name": "Unified business orchestrator with Google Gemini, Notion, and Telegram for CEOs",
       "discovery_score": 66,
@@ -1822,13 +1797,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 64,
+      "rank": 61,
       "id": "wf_0e50b88b535b2706",
       "name": "agente",
       "discovery_score": 66,
@@ -1850,13 +1826,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 65,
+      "rank": 62,
       "id": "wf_23e078193d13f7db",
       "name": "Website chatbot with Google Drive knowledge base using GPT-4 and Mistral AI",
       "discovery_score": 66,
@@ -1878,13 +1855,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 66,
+      "rank": 63,
       "id": "wf_aed6686441ee5e86",
       "name": "Conversational sales agent for WooCommerce with GPT-4, Stripe and CRM integration",
       "discovery_score": 66,
@@ -1905,13 +1883,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 67,
+      "rank": 64,
       "id": "wf_12952c223203fafd",
       "name": "Telegram AI chatbot with document-based answers using OpenAI and PGVector RAG",
       "discovery_score": 66,
@@ -1933,13 +1912,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 68,
+      "rank": 65,
       "id": "wf_e2de3a13f02cf851",
       "name": "Transform your portfolio into an AI assistant with RAG and CV delivery",
       "discovery_score": 66,
@@ -1961,13 +1941,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 69,
+      "rank": 66,
       "id": "wf_ce494a505171d750",
       "name": "Build a Multi-Agent system with n8n, Qdrant, Gmail & OpenAI",
       "discovery_score": 66,
@@ -1988,13 +1969,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 70,
+      "rank": 67,
       "id": "wf_e8d319186bfc27ab",
       "name": "HR & IT Helpdesk Chatbot with Audio Transcription",
       "discovery_score": 66,
@@ -2013,13 +1995,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 71,
+      "rank": 68,
       "id": "wf_7a38defdd01a3068",
       "name": "AI-Powered Ticket Triage with Multi-Model Classification & Knowledge Base",
       "discovery_score": 66,
@@ -2040,13 +2023,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 72,
+      "rank": 69,
       "id": "wf_53e78b9e5d97b696",
       "name": "AI Agent that uses MCP Server to execute actions requested via Evolution API",
       "discovery_score": 66,
@@ -2068,13 +2052,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 73,
+      "rank": 70,
       "id": "wf_adfa5221fb21900b",
       "name": "Optimize SEO Draft Content Using AI with Google Sheets, SERP Data & Slack Approval",
       "discovery_score": 66,
@@ -2095,13 +2080,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 74,
+      "rank": 71,
       "id": "wf_a6e45076955cc3be",
       "name": "Automate salon appointment management with WhatsApp, GPT & Google Calendar",
       "discovery_score": 65,
@@ -2123,13 +2109,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 75,
+      "rank": 72,
       "id": "wf_151380e40d1f0e33",
       "name": "Reranks #1",
       "discovery_score": 65,
@@ -2151,13 +2138,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 76,
+      "rank": 73,
       "id": "wf_9023f6b1c38be42a",
       "name": "AI Powered RAG Chatbot for Your Docs + Google Drive + Gemini + Qdrant",
       "discovery_score": 65,
@@ -2178,13 +2166,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 77,
+      "rank": 74,
       "id": "wf_f783585c8d482c4a",
       "name": "Pdf RAG agent with Telegram chat & auto-ingestion from Google Drive",
       "discovery_score": 65,
@@ -2205,13 +2194,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 78,
+      "rank": 75,
       "id": "wf_5256ff8b3d08853d",
       "name": "AI-powered multi-platform assistant with Google Suite, LinkedIn & Twitter",
       "discovery_score": 65,
@@ -2233,13 +2223,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 79,
+      "rank": 76,
       "id": "wf_a642243d59a71534",
       "name": "J.A.R.V.I.S.",
       "discovery_score": 65,
@@ -2261,13 +2252,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 80,
+      "rank": 77,
       "id": "wf_8426a85928785f7c",
       "name": "Research organizations using AI with public data sources and report generation",
       "discovery_score": 65,
@@ -2288,13 +2280,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 81,
+      "rank": 78,
       "id": "wf_86b2e736f46556c4",
       "name": "Slack webhook create data sync",
       "discovery_score": 65,
@@ -2313,13 +2306,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 82,
+      "rank": 79,
       "id": "wf_c8e0d2af3645265f",
       "name": "Advanced AI Demo (Presented at AI Developers #14 meetup)",
       "discovery_score": 65,
@@ -2338,13 +2332,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 83,
+      "rank": 80,
       "id": "wf_cfd86d0465b02be9",
       "name": "Advanced AI demo (presented at AI Developers #14 meetup)",
       "discovery_score": 65,
@@ -2366,13 +2361,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 84,
+      "rank": 81,
       "id": "wf_33bea02dc787b7bb",
       "name": "Autonomous AI-Driven Document Trust, Fraud Detection and Compliance Engine",
       "discovery_score": 65,
@@ -2394,13 +2390,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 85,
+      "rank": 82,
       "id": "wf_2b359f301bdb47f9",
       "name": "Voice AI Chatbot with Document Retrieval & Guardrails for Wordpress",
       "discovery_score": 65,
@@ -2422,13 +2419,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 86,
+      "rank": 83,
       "id": "wf_54a313714947fd0f",
       "name": "Build a chatbot with Reinforced Learning Human Feedback (RLHF) and RAG",
       "discovery_score": 65,
@@ -2449,13 +2447,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 87,
+      "rank": 84,
       "id": "wf_188e338470399b27",
       "name": "Business WhatsApp AI RAG Chatbot",
       "discovery_score": 65,
@@ -2476,13 +2475,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 88,
+      "rank": 85,
       "id": "wf_4eb6394f0cb91139",
       "name": "AI-powered stock analysis with AI scoring and Gmail report delivery",
       "discovery_score": 65,
@@ -2503,13 +2503,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 89,
+      "rank": 86,
       "id": "wf_3c63421afd2527b9",
       "name": "Vision RAG and image embeddings using Cohere Command-A and Embed v4",
       "discovery_score": 65,
@@ -2531,13 +2532,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 90,
+      "rank": 87,
       "id": "wf_0ccd2c2682df90ef",
       "name": "Build an advanced multi-query RAG system with Supabase and GPT-5",
       "discovery_score": 65,
@@ -2559,45 +2561,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 91,
-      "id": "wf_8c9870f0ff951303",
-      "name": "Bitly webhook link shortener",
-      "discovery_score": 64,
-      "primary_category": "rag-knowledge",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "mcp-enabled",
-        "human-in-the-loop",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "content-pipeline",
-        "research-pipeline",
-        "multi-channel",
-        "multimodal",
-        "documented"
-      ],
-      "cautions": [
-        "mostly-unconnected"
-      ],
-      "near_duplicate_count": 4,
-      "source_id": "ker102",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 92,
+      "rank": 88,
       "id": "wf_3738caa5e85cbae2",
       "name": "Automate Shopify SEO content creation with GPT-4o & Claude multi-agent system",
       "discovery_score": 64,
@@ -2618,13 +2589,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 93,
+      "rank": 89,
       "id": "wf_5400b9e64855e314",
       "name": "Telegram AI Support Chatbot with Multi-Modal Inputs",
       "discovery_score": 64,
@@ -2646,13 +2618,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 94,
+      "rank": 90,
       "id": "wf_9690ed2f797485b2",
       "name": "Generate product-aware B2B leads and outreach emails with Gemini, Pinecone and Gmail",
       "discovery_score": 64,
@@ -2674,13 +2647,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 95,
+      "rank": 91,
       "id": "wf_a4e6b7eb01e23918",
       "name": "Generate AI stock reports w/ fundamental, technical, & news analysis (Free APIs)",
       "discovery_score": 64,
@@ -2703,13 +2677,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 96,
+      "rank": 92,
       "id": "wf_aa22df1d157bfc50",
       "name": "1. Playlist Details Setup Bot copy",
       "discovery_score": 64,
@@ -2731,13 +2706,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 97,
+      "rank": 93,
       "id": "wf_b086341e2ae6b42e",
       "name": "AI Lead Enrichment & Outreach Automation for B2B Real Estate (Apify + Relevance + OpenAI + Google Sheets)",
       "discovery_score": 64,
@@ -2759,13 +2735,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 94,
       "id": "wf_b4c7dab525e5d20f",
       "name": "AI-powered WhatsApp support bot with ticket creation for Google Sheets",
       "discovery_score": 64,
@@ -2786,13 +2763,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 95,
       "id": "wf_334197af7f152c2a",
       "name": "Automate lead intelligence & outreach with GPT-4o, LinkedIn, HubSpot & Outlook",
       "discovery_score": 64,
@@ -2814,13 +2792,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 100,
+      "rank": 96,
       "id": "wf_240415a024016778",
       "name": "Scale deal flow with a Pitch Deck AI vision, chatbot and QDrant vector store",
       "discovery_score": 64,
@@ -2842,13 +2821,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 101,
+      "rank": 97,
       "id": "wf_ed78893ce1bd1b01",
       "name": "File extraction on webhook trigger",
       "discovery_score": 64,
@@ -2867,13 +2847,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 102,
+      "rank": 98,
       "id": "wf_b76c378b57051c60",
       "name": "Scheduling wait send webhook",
       "discovery_score": 64,
@@ -2892,13 +2873,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 103,
+      "rank": 99,
       "id": "wf_c944caaf6ae14aef",
       "name": "Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI",
       "discovery_score": 64,
@@ -2917,13 +2899,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 104,
+      "rank": 100,
       "id": "wf_09faebf591ce623a",
       "name": "Ai-powered email triage & auto-response system with OpenAI agents & Gmail",
       "discovery_score": 64,
@@ -2945,13 +2928,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 105,
+      "rank": 101,
       "id": "wf_100e30cfb052cd7b",
       "name": "Google Drive File Ingestion to Supabase for Knowledge Base",
       "discovery_score": 64,
@@ -2972,13 +2956,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 106,
+      "rank": 102,
       "id": "wf_eac9ac179a579e36",
       "name": "Handle WhatsApp sales queries with GPT-4, Supabase, and a product catalog",
       "discovery_score": 64,
@@ -3000,13 +2985,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 107,
+      "rank": 103,
       "id": "wf_212b18bffe947e1f",
       "name": "Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI",
       "discovery_score": 64,
@@ -3025,13 +3011,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 108,
+      "rank": 104,
       "id": "wf_9bdaeef524878ca1",
       "name": "Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI",
       "discovery_score": 64,
@@ -3053,13 +3040,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 109,
+      "rank": 105,
       "id": "wf_01f2bf3f8a8e729e",
       "name": "AI WhatsApp support with human handoff using Gemini, Twilio, and Supabase RAG",
       "discovery_score": 64,
@@ -3080,13 +3068,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 110,
+      "rank": 106,
       "id": "wf_b7baa74d214cdfd8",
       "name": "Chat with documents via RAG: Google Drive to GPT-5 with Supabase vector database",
       "discovery_score": 64,
@@ -3108,13 +3097,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 111,
+      "rank": 107,
       "id": "wf_47f3d71ae82eac80",
       "name": "Webhook schedule data update",
       "discovery_score": 64,
@@ -3133,13 +3123,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 112,
+      "rank": 108,
       "id": "wf_9b6d8851f6a25312",
       "name": "MyAIAgentTeam:Email,Meeting,WebSearch,Notion,Tweet,RAG_PUBLIC",
       "discovery_score": 64,
@@ -3160,13 +3151,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 113,
+      "rank": 109,
       "id": "wf_ed2419e0a5eef693",
       "name": "Generate LinkedIn posts using Telegram, Supabase vector DB and OpenAI RAG",
       "discovery_score": 64,
@@ -3188,13 +3180,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 114,
+      "rank": 110,
       "id": "wf_21196891490c20dd",
       "name": "Build a website AI chatbot with lead capture using Gemini and Supabase RAG",
       "discovery_score": 64,
@@ -3215,13 +3208,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 115,
+      "rank": 111,
       "id": "wf_8d9608984f0c2551",
       "name": "Handle customer support queries with cache-first RAG using Redis, LangCache and OpenAI",
       "discovery_score": 64,
@@ -3243,13 +3237,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 116,
+      "rank": 112,
       "id": "wf_1ffbfc6897c3c896",
       "name": "AI multi-agent executive team for entrepreneurs with Gemini, Perplexity and WhatsApp",
       "discovery_score": 64,
@@ -3270,13 +3265,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 117,
+      "rank": 113,
       "id": "wf_3206dae16dc130d3",
       "name": "Generate pain-driven content ideas from market signals using AI",
       "discovery_score": 64,
@@ -3298,13 +3294,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 118,
+      "rank": 114,
       "id": "wf_a32e766849dccc1d",
       "name": "pipedrive mcp",
       "discovery_score": 64,
@@ -3325,13 +3322,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 119,
+      "rank": 115,
       "id": "wf_7d15c647591d03e4",
       "name": "Contextual Hybrid RAG AI copy",
       "discovery_score": 63,
@@ -3353,13 +3351,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 116,
       "id": "wf_ec3b23f65777cab5",
       "name": "WordPress Blog Automation Pro (Deeper Research) v2.1 Marketplace",
       "discovery_score": 63,
@@ -3381,13 +3380,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 117,
       "id": "wf_025926642e23852f",
       "name": "F1 Race Winner Prediction Using Real-Time and Historical Data",
       "discovery_score": 63,
@@ -3408,13 +3408,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 118,
       "id": "wf_6e1323862d325b47",
       "name": "Automated Research Report Generation with OpenAI, Wikipedia, Google Search, and Gmail/Telegram",
       "discovery_score": 63,
@@ -3436,13 +3437,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 119,
       "id": "wf_33044bb4e389562f",
       "name": "AI Email Auto-Responder System",
       "discovery_score": 63,
@@ -3463,13 +3465,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 120,
       "id": "wf_c8acbb3aa7a5836e",
       "name": "Google Drive to Pinecone vector storage workflow",
       "discovery_score": 63,
@@ -3491,13 +3494,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 121,
       "id": "wf_e2ba8dfc411361aa",
       "name": "ai assistant updated",
       "discovery_score": 63,
@@ -3518,13 +3522,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 126,
+      "rank": 122,
       "id": "wf_44d20e5e96254801",
       "name": "Create AI-powered social media content for LinkedIn & Facebook with image generation & human approval",
       "discovery_score": 63,
@@ -3546,13 +3551,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 127,
+      "rank": 123,
       "id": "wf_17e6952fa40824e9",
       "name": "Load Jira open issues with comments into Pinecone",
       "discovery_score": 63,
@@ -3573,13 +3579,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 124,
       "id": "wf_e1380b5df5e486c1",
       "name": "AI-Powered Lead Aggregation, Enrichment, and Intelligent Agent Routing System",
       "discovery_score": 63,
@@ -3601,13 +3608,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 125,
       "id": "wf_0e9c7f1402265eb4",
       "name": "AI Automated X (Twitter) post publisher- Build your personal brand",
       "discovery_score": 63,
@@ -3628,13 +3636,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 130,
+      "rank": 126,
       "id": "wf_9b282a6a515c1100",
       "name": "BambooHR AI-Powered Company Policies and Benefits Chatbot",
       "discovery_score": 63,
@@ -3653,13 +3662,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 131,
+      "rank": 127,
       "id": "wf_a541e36d96ed4023",
       "name": "BambooHR AI-Powered Company Policies and Benefits Chatbot",
       "discovery_score": 63,
@@ -3681,13 +3691,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 132,
+      "rank": 128,
       "id": "wf_367ce434199b8722",
       "name": "Effortless Email Management with AI",
       "discovery_score": 63,
@@ -3705,13 +3716,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 133,
+      "rank": 129,
       "id": "wf_49614438e31c2333",
       "name": "Extract insights & analyse YouTube comments via AI Agent chat",
       "discovery_score": 63,
@@ -3731,13 +3743,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 134,
+      "rank": 130,
       "id": "wf_6a79d3fb18f020c8",
       "name": "Effortless Email Management with AI",
       "discovery_score": 63,
@@ -3758,13 +3771,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 135,
+      "rank": 131,
       "id": "wf_d26c0ea8a88a797c",
       "name": "e-mail Chatbot with both semantic and structured RAG, using Telegram and Pgvector",
       "discovery_score": 63,
@@ -3785,13 +3799,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 136,
+      "rank": 132,
       "id": "wf_e528cc68dbd6aea2",
       "name": "AI-Powered WooCommerce Store Management using OpenAI & MCP",
       "discovery_score": 63,
@@ -3812,13 +3827,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 137,
+      "rank": 133,
       "id": "wf_eacc6475a053ca56",
       "name": "Extract insights & analyse YouTube comments via AI agent chat",
       "discovery_score": 63,
@@ -3841,13 +3857,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 138,
+      "rank": 134,
       "id": "wf_0cbfd441d6add0b6",
       "name": "Create & Publish Instagram Carousel Posts with GPT-4.1-mini, Imgur & Graph API",
       "discovery_score": 63,
@@ -3869,13 +3886,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 139,
+      "rank": 135,
       "id": "wf_e43ded2d5c7b9e32",
       "name": "Multi-Platform E-Commerce Assistant with GPT-4o, Gemini & RAG (Shopify, WooCommerce)",
       "discovery_score": 63,
@@ -3895,13 +3913,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 140,
+      "rank": 136,
       "id": "wf_da049c23888f1cdf",
       "name": "Build AI Voice Assistent with VAPI",
       "discovery_score": 63,
@@ -3921,13 +3940,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 141,
+      "rank": 137,
       "id": "wf_306913c88555960b",
       "name": "Personalized Cold Email System with Google Gemini AI and Telegram Approval",
       "discovery_score": 63,
@@ -3948,13 +3968,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 142,
+      "rank": 138,
       "id": "wf_45dcc25a0b4c6665",
       "name": "Build a Documentation Expert Chatbot with Gemini RAG Pipeline",
       "discovery_score": 63,
@@ -3975,13 +3996,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 143,
+      "rank": 139,
       "id": "wf_00425890bf2294bc",
       "name": "Orchestrate End-to-End Content Generation from AI Agents and Google Sheets",
       "discovery_score": 63,
@@ -4002,13 +4024,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 144,
+      "rank": 140,
       "id": "wf_3a801bc21ef70376",
       "name": "AI-Powered Email Automation",
       "discovery_score": 63,
@@ -4028,13 +4051,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 145,
+      "rank": 141,
       "id": "wf_d8817e49a09012b2",
       "name": "RAG chatbot using Google Drive",
       "discovery_score": 63,
@@ -4055,13 +4079,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 146,
+      "rank": 142,
       "id": "wf_864d918eeda2aa79",
       "name": "Nail Salon: Main Agent V2 Telegram",
       "discovery_score": 62,
@@ -4082,13 +4107,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 147,
+      "rank": 143,
       "id": "wf_b46f4601ec7a3214",
       "name": "Automatic job listings extraction and publishing template",
       "discovery_score": 62,
@@ -4111,13 +4137,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 148,
+      "rank": 144,
       "id": "wf_d01ed12c8f361a93",
       "name": "Due Diligence Automation v2.0.1",
       "discovery_score": 62,
@@ -4138,40 +4165,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 149,
-      "id": "wf_007fdeafb6a24544",
-      "name": "WP-AI_Chatbot-Template",
-      "discovery_score": 62,
-      "primary_category": "rag-knowledge",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "content-pipeline",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 150,
+      "rank": 145,
       "id": "wf_73f47009d325eccf",
       "name": "Document RAG & chat agent: Google Drive to Qdrant with Mistral OCR",
       "discovery_score": 62,
@@ -4192,13 +4193,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 151,
+      "rank": 146,
       "id": "wf_16fc6d29a504f2a6",
       "name": "RAG & GenAI App With WordPress Content",
       "discovery_score": 62,
@@ -4216,13 +4218,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 152,
+      "rank": 147,
       "id": "wf_73edc9d3dce3fc7a",
       "name": "RAG & GenAI App With WordPress Content",
       "discovery_score": 62,
@@ -4243,13 +4246,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 153,
+      "rank": 148,
       "id": "wf_415c0740b54fe672",
       "name": "Automate Telegram support handover from AI to humans with GPT4 and email alerts",
       "discovery_score": 62,
@@ -4271,13 +4275,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 154,
+      "rank": 149,
       "id": "wf_46af9e5178c37e6d",
       "name": "Retrieve Google Drive documents using Pinecone and OpenAI.",
       "discovery_score": 62,
@@ -4298,13 +4303,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 155,
+      "rank": 150,
       "id": "wf_0707670f725e5e85",
       "name": "OpenAI models template: GPT-4 and DALL-E services overview",
       "discovery_score": 62,
@@ -4326,13 +4332,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 156,
+      "rank": 151,
       "id": "wf_44eddd49123321cd",
       "name": "AI Content Generator: Transcript to Video & Image",
       "discovery_score": 62,
@@ -4353,13 +4360,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 157,
+      "rank": 152,
       "id": "wf_98ea3cf08eee441b",
       "name": "IngestionDocs",
       "discovery_score": 62,
@@ -4379,13 +4387,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 158,
+      "rank": 153,
       "id": "wf_d4c2459db73f6e51",
       "name": "Telegram Personal Expense Tracker Agent",
       "discovery_score": 62,
@@ -4406,13 +4415,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 159,
+      "rank": 154,
       "id": "wf_a1331d18d22b8c37",
       "name": "Build your own PostgreSQL MCP server (visuals capable)",
       "discovery_score": 62,
@@ -4433,13 +4443,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 160,
+      "rank": 155,
       "id": "wf_32ba3c3d650393ee",
       "name": "Build your own PostgreSQL MCP server(No visuals)",
       "discovery_score": 62,
@@ -4460,13 +4471,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 161,
+      "rank": 156,
       "id": "wf_296ab1a06e2a2bd1",
       "name": "Comet Poster",
       "discovery_score": 62,
@@ -4487,13 +4499,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 162,
+      "rank": 157,
       "id": "wf_8165f93890e8a3bd",
       "name": "Business WhatsApp AI RAG Chatbot",
       "discovery_score": 62,
@@ -4510,13 +4523,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 163,
+      "rank": 158,
       "id": "wf_052d6bfa5f13c5bf",
       "name": "AI-Powered Script-to-Video Automation Workflow with Loveable UI And HeyGen",
       "discovery_score": 62,
@@ -4538,13 +4552,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 164,
+      "rank": 159,
       "id": "wf_c5d43ee426b6c09c",
       "name": "Classify and Respond to Facebook Messenger Inquiries with GPT-4, Slack, and Google Sheets",
       "discovery_score": 62,
@@ -4565,13 +4580,74 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 165,
+      "rank": 160,
+      "id": "wf_1714c9b566a500ba",
+      "name": "DELIVERY HAMBURGUERIA MVP",
+      "discovery_score": 61,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "structurally-degraded",
+        "catalog-only"
+      ],
+      "importability": "structurally-degraded",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 161,
+      "id": "wf_f891d5305cc027d4",
+      "name": "petshop 4",
+      "discovery_score": 61,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "structurally-degraded",
+        "catalog-only"
+      ],
+      "importability": "structurally-degraded",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 162,
       "id": "wf_018d19bbb69a50ea",
       "name": "Automated Blog writer with social media promotion agent",
       "discovery_score": 61,
@@ -4593,13 +4669,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 166,
+      "rank": 163,
       "id": "wf_1b9a88d8c0b5caad",
       "name": "Enhance Customer Support with RAG-Powered AI",
       "discovery_score": 61,
@@ -4620,13 +4697,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 167,
+      "rank": 164,
       "id": "wf_71ef0acc7623cd2c",
       "name": "Create a self-updating RAG chatbot with Google Drive, Gemini, and Supabase",
       "discovery_score": 61,
@@ -4647,13 +4725,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 168,
+      "rank": 165,
       "id": "wf_4af258fac5c462f3",
       "name": "Multi-department support bot with slash commands, Pinecone & Telegram",
       "discovery_score": 61,
@@ -4674,13 +4753,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 169,
+      "rank": 166,
       "id": "wf_c93d9a810e4241c0",
       "name": "Automated email responses with GPT-4O & Supabase conversation memory",
       "discovery_score": 61,
@@ -4701,13 +4781,44 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 170,
+      "rank": 167,
+      "id": "wf_1a9b74852f65b9fb",
+      "name": "AI Personal Assistant with GPT-4o, Memory & Scheduling for WhatsApp",
+      "discovery_score": 61,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "structurally-degraded",
+        "catalog-only"
+      ],
+      "importability": "structurally-degraded",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 168,
       "id": "wf_98b5c584730b3d9f",
       "name": "WordPress content assistant: Article recommendations & Q&A with Mistral AI",
       "discovery_score": 61,
@@ -4728,13 +4839,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 171,
+      "rank": 169,
       "id": "wf_db2f6217723f3672",
       "name": "RAG Agent",
       "discovery_score": 61,
@@ -4755,13 +4867,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 172,
+      "rank": 170,
       "id": "wf_c49a61319855e49a",
       "name": "AI-Powered RAG Document Processing & Chatbot with Google Drive, Supabase, OpenAI",
       "discovery_score": 61,
@@ -4782,13 +4895,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 173,
+      "rank": 171,
       "id": "wf_af77d7db58e8988a",
       "name": "Recursive Hybrid RAG 1",
       "discovery_score": 61,
@@ -4809,13 +4923,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 174,
+      "rank": 172,
       "id": "wf_e35e6ae0daf1ba3a",
       "name": "AI Sales Chatbot: RAG, Lead Capture, Scoring, CRM and DB Sync, and Slack Alerts",
       "discovery_score": 61,
@@ -4835,13 +4950,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 175,
+      "rank": 173,
       "id": "wf_77437da47597d20e",
       "name": "AI-Powered Academic Research Intelligence and Publication Management System",
       "discovery_score": 61,
@@ -4862,13 +4978,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 176,
+      "rank": 174,
       "id": "wf_ed8df179331cdbcc",
       "name": "Inbox Manager",
       "discovery_score": 61,
@@ -4888,13 +5005,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 177,
+      "rank": 175,
       "id": "wf_fb6ee35f9fd14275",
       "name": "Facebook Messenger AI Chatbot with Pinecone RAG",
       "discovery_score": 61,
@@ -4915,13 +5033,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 178,
+      "rank": 176,
       "id": "wf_e7f81d3b6703d9db",
       "name": "Predict customer churn with AI analysis of HubSpot and Google Sheets data",
       "discovery_score": 61,
@@ -4941,13 +5060,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 179,
+      "rank": 177,
       "id": "wf_fa4d3ae7cc5a4818",
       "name": "AI Ransomware Early Warning System",
       "discovery_score": 61,
@@ -4968,13 +5088,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 180,
+      "rank": 178,
       "id": "wf_a31d672cfd10cd46",
       "name": "Analyze, classify, and summarize Gmail with OpenAI RAG and Google Sheets",
       "discovery_score": 61,
@@ -4995,13 +5116,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 181,
+      "rank": 179,
       "id": "wf_f94459c05084f8a4",
       "name": "Transform Your Website Into a Smart AI Chatbot Knowledge",
       "discovery_score": 61,
@@ -5022,13 +5144,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 182,
+      "rank": 180,
       "id": "wf_f30ae950b222838d",
       "name": "Personal assistant for calendar & tasks with GPT-4o-mini and Telegram",
       "discovery_score": 61,
@@ -5048,13 +5171,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 183,
+      "rank": 181,
       "id": "wf_d1b16d938a329dce",
       "name": "Complete Airtable database management with AI agents and Redis storage",
       "discovery_score": 61,
@@ -5075,13 +5199,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 184,
+      "rank": 182,
       "id": "wf_54b8cda4ca3da203",
       "name": "Analyze high-priority tenders from Airtable to Slack for Go/No-Go approval",
       "discovery_score": 61,
@@ -5102,13 +5227,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 185,
+      "rank": 183,
       "id": "wf_63c963989ec0a444",
       "name": "Email News MCP Template",
       "discovery_score": 61,
@@ -5128,13 +5254,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 186,
+      "rank": 184,
       "id": "wf_4abcada4ed52a9dd",
       "name": "AI-powered HighLevel CRM automation with GPT and MCP for contact and task management",
       "discovery_score": 61,
@@ -5155,13 +5282,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 187,
+      "rank": 185,
       "id": "wf_89626b626107c5db",
       "name": "Generate Twitter content in personal style with OpenAI & Supabase RAG",
       "discovery_score": 61,
@@ -5182,41 +5310,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 188,
-      "id": "wf_6f719fcf19d6247c",
-      "name": "Automated expense tracking with AI receipt analysis & Google Sheets",
-      "discovery_score": 60,
-      "primary_category": "content-media",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "tool-calling",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "content-pipeline",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 189,
+      "rank": 186,
       "id": "wf_e685c634cbff9ce7",
       "name": "Restaurant GPT-4 receptionist for bookings & delivery using Vapi, Telegram, Airtable",
       "discovery_score": 60,
@@ -5237,13 +5338,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 190,
+      "rank": 187,
       "id": "wf_1a99f4691a0913ad",
       "name": "Social media cross posting",
       "discovery_score": 60,
@@ -5264,13 +5366,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 191,
+      "rank": 188,
       "id": "wf_b9bfb8d10478aa74",
       "name": "Automate business partner outreach with Google Maps, GPT-4 & WhatsApp",
       "discovery_score": 60,
@@ -5291,13 +5394,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 192,
+      "rank": 189,
       "id": "wf_6ad0a8368be0633f",
       "name": "Automated email classification & response system with Groq AI and Pinecone",
       "discovery_score": 60,
@@ -5318,13 +5422,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 193,
+      "rank": 190,
       "id": "wf_c2181abda918ebbd",
       "name": "Predictive AI Ops Incident Prevention and Autonomous Remediation System",
       "discovery_score": 60,
@@ -5345,13 +5450,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 194,
+      "rank": 191,
       "id": "wf_912d0de80ea9e06d",
       "name": "Convert RSS feeds into LinkedIn & X posts with GPT-4o & AI images & approval",
       "discovery_score": 60,
@@ -5373,13 +5479,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 195,
+      "rank": 192,
       "id": "wf_80da0283846323f6",
       "name": "WhatsApp AI assistant with Claude & GPT4O: multi-format processing & productivity suite",
       "discovery_score": 60,
@@ -5401,41 +5508,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 196,
-      "id": "wf_5aa8438aa2561306",
-      "name": "Automated AI Powered Social Media Content Factory for X + Facebook + Instagram + LinkedIn",
-      "discovery_score": 60,
-      "primary_category": "content-media",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "human-in-the-loop",
-        "tool-calling",
-        "multi-stage",
-        "integration-rich",
-        "advanced-api-orchestration",
-        "content-pipeline",
-        "multi-channel",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 197,
+      "rank": 193,
       "id": "wf_1644aa045d31cca7",
       "name": "ELEVEN LABS WITH MULTI AGENTS",
       "discovery_score": 60,
@@ -5456,13 +5536,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 198,
+      "rank": 194,
       "id": "wf_ca75f39419bda93a",
       "name": "Redis trigger workflow split",
       "discovery_score": 60,
@@ -5480,13 +5561,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 4,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 199,
+      "rank": 195,
       "id": "wf_0ef9d37df2eef7f7",
       "name": "Build a Telegram AI assistant with MemMachine, OpenAI, and voice support",
       "discovery_score": 60,
@@ -5507,13 +5589,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 200,
+      "rank": 196,
       "id": "wf_d4575bcaa17c96e1",
       "name": "Generate SEO content with Claude AI, competitor analysis & Supabase RAG",
       "discovery_score": 60,
@@ -5534,13 +5617,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 201,
+      "rank": 197,
       "id": "wf_7609eb0633cefad9",
       "name": "Manage Streak CRM via WhatsApp using GPT‑4.1 and Gemini",
       "discovery_score": 60,
@@ -5561,13 +5645,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 202,
+      "rank": 198,
       "id": "wf_d3eb1a03c20315be",
       "name": "Build comprehensive entity profiles with GPT-4, Wikipedia & vector DB for content",
       "discovery_score": 60,
@@ -5587,13 +5672,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 203,
+      "rank": 199,
       "id": "wf_4172e18ac753e928",
       "name": "Store Files in Qdrant CLOUD Fairwork",
       "discovery_score": 60,
@@ -5613,13 +5699,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 204,
+      "rank": 200,
       "id": "wf_7b60dd7c5ab21ae7",
       "name": "Advanced multi-source AI research with Bright Data, OpenAI, Redis",
       "discovery_score": 60,
@@ -5640,13 +5727,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 205,
+      "rank": 201,
       "id": "wf_ac32d3ba06acd01b",
       "name": "Build a product catalog chatbot with Mistral AI, Google Drive & Supabase RAG",
       "discovery_score": 60,
@@ -5667,13 +5755,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 206,
+      "rank": 202,
       "id": "wf_af2728a79e912e67",
       "name": "Personal Portfolio Resume CV Chatbot",
       "discovery_score": 60,
@@ -5693,13 +5782,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 207,
+      "rank": 203,
       "id": "wf_af8b29c8ea74ea0b",
       "name": "Copycat SEO article (public version)",
       "discovery_score": 60,
@@ -5720,13 +5810,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 208,
+      "rank": 204,
       "id": "wf_6337a6aab06d2b8a",
       "name": "Scrape Google Maps by area & generate outreach messages for lead generation",
       "discovery_score": 60,
@@ -5747,13 +5838,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 209,
+      "rank": 205,
       "id": "wf_d974168b1b1aa5b3",
       "name": "Multi-modal expense tracking with GPT-4, Gemini OCR, and voice via Telegram",
       "discovery_score": 60,
@@ -5773,13 +5865,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 210,
+      "rank": 206,
       "id": "wf_7b29808cb8434c08",
       "name": "Simple Scheduling and Internal Document Query Bot with Telegram",
       "discovery_score": 60,
@@ -5799,13 +5892,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 211,
+      "rank": 207,
       "id": "wf_b991174921bb27e9",
       "name": "Document-based chatbot with memory using OpenAI, Pinecone and Google Drive",
       "discovery_score": 60,
@@ -5825,13 +5919,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 212,
+      "rank": 208,
       "id": "wf_1b3665e9698bc9c8",
       "name": "Text-to-video generator & social media publisher with Fal.ai and Telegram approval",
       "discovery_score": 60,
@@ -5852,13 +5947,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 213,
+      "rank": 209,
       "id": "wf_73d906aa76e40e51",
       "name": "BuildandQueryRAGOnTheFly",
       "discovery_score": 60,
@@ -5878,13 +5974,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 214,
+      "rank": 210,
       "id": "wf_03a099d5c87388da",
       "name": "Automate SIEM alert enrichment with MITRE ATT&CK, Qdrant & Zendesk in n8n",
       "discovery_score": 60,
@@ -5904,13 +6001,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 215,
+      "rank": 211,
       "id": "wf_1a9808dec334521c",
       "name": "Automate SIEM Alert Enrichment with MITRE ATT&CK, Qdrant & Zendesk in n8n",
       "discovery_score": 60,
@@ -5927,13 +6025,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 216,
+      "rank": 212,
       "id": "wf_7e82b7f3a1dfad13",
       "name": "Natural language database queries with dual-agent AI & PostgreSQL integration",
       "discovery_score": 60,
@@ -5954,13 +6053,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 217,
+      "rank": 213,
       "id": "wf_d2638ab4d6cd7a88",
       "name": "Zendesk update split data sync",
       "discovery_score": 60,
@@ -5977,13 +6077,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 218,
+      "rank": 214,
       "id": "wf_d888413ada41523a",
       "name": "Project starter bot",
       "discovery_score": 60,
@@ -6003,13 +6104,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 219,
+      "rank": 215,
       "id": "wf_3b8c533308f331eb",
       "name": "Chat with news articles using AI analysis in Telegram with vector search",
       "discovery_score": 60,
@@ -6030,13 +6132,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 220,
+      "rank": 216,
       "id": "wf_1f247b2199049ab5",
       "name": "AI Email processing autoresponder with approval (Yes/No)",
       "discovery_score": 60,
@@ -6056,13 +6159,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 221,
+      "rank": 217,
       "id": "wf_6fde9268c613463f",
       "name": "AI Email processing autoresponder with approval (Yes/No)",
       "discovery_score": 60,
@@ -6079,13 +6183,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 222,
+      "rank": 218,
       "id": "wf_bcf9bb8aeb207a67",
       "name": "Identify Buying-Intent Leads on Twitter & Instagram using GPT-4o-mini with Slack Alerts and Notion CRM",
       "discovery_score": 60,
@@ -6106,13 +6211,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 223,
+      "rank": 219,
       "id": "wf_fefaca9fe7dbbe9d",
       "name": "Telegram AI Assistant with Gmail, Google Calendar, Google Sheets",
       "discovery_score": 60,
@@ -6132,13 +6238,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 224,
+      "rank": 220,
       "id": "wf_103e8d9c9c128175",
       "name": "Prod: Cover Letter Generator",
       "discovery_score": 60,
@@ -6158,13 +6265,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 225,
+      "rank": 221,
       "id": "wf_1246605a0cbb823d",
       "name": "Streamline Content Publishing from Google Sheets to Email & Slack with AI Formatting",
       "discovery_score": 60,
@@ -6185,13 +6293,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 226,
+      "rank": 222,
       "id": "wf_7568f522d004be5c",
       "name": "(Duc) Deeper Research Market Template",
       "discovery_score": 59,
@@ -6212,13 +6321,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 227,
+      "rank": 223,
       "id": "wf_732dfd1b39fceb4b",
       "name": "Autonomous blog publishing from YouTube videos with ChatGPT, Sheets, Apify, Pexels & WordPress",
       "discovery_score": 59,
@@ -6239,13 +6349,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 228,
+      "rank": 224,
       "id": "wf_58f7095fdb9c275a",
       "name": "Generate LinkedIn agency content with GPT‑4o, Claude 4.5 and Gemini",
       "discovery_score": 59,
@@ -6266,13 +6377,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 229,
+      "rank": 225,
       "id": "wf_5cda3285a04f6ffa",
       "name": "Jarvis: AI personal assistant with multi-agent network via WhatsApp",
       "discovery_score": 59,
@@ -6293,13 +6405,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 230,
+      "rank": 226,
       "id": "wf_0947bbff280b13c0",
       "name": "Export webhook spreadsheet data",
       "discovery_score": 59,
@@ -6317,13 +6430,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 4,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 231,
+      "rank": 227,
       "id": "wf_5e819ad75d385bcc",
       "name": "Multi-functional Discord bot: Llama AI, image generation & knowledge base",
       "discovery_score": 59,
@@ -6344,13 +6458,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 232,
+      "rank": 228,
       "id": "wf_8ac6d6c62b20dceb",
       "name": "Company knowledge base agent (RAG)",
       "discovery_score": 59,
@@ -6371,13 +6486,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 233,
+      "rank": 229,
       "id": "wf_f163cae7ef9c8e75",
       "name": "WhatsApp support bot with Google Drive RAG, GPT-4.1-mini and Cohere reranking",
       "discovery_score": 59,
@@ -6398,13 +6514,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 234,
+      "rank": 230,
       "id": "wf_e1da68c369423702",
       "name": "Lead-Generator-GMaps",
       "discovery_score": 59,
@@ -6425,13 +6542,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 235,
+      "rank": 231,
       "id": "wf_26ceb28cea89b038",
       "name": "Grok Imagine Video Agent",
       "discovery_score": 59,
@@ -6452,13 +6570,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 236,
+      "rank": 232,
       "id": "wf_74e56d7652b8cf53",
       "name": "AI Phone Agent with RetellAI",
       "discovery_score": 59,
@@ -6478,13 +6597,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 237,
+      "rank": 233,
       "id": "wf_e7b4af43e35585c4",
       "name": "AI Phone Agent with RetellAI",
       "discovery_score": 59,
@@ -6501,13 +6621,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 238,
+      "rank": 234,
       "id": "wf_8a032c9399c04288",
       "name": "Advanced Chatbot+Rag Agent",
       "discovery_score": 59,
@@ -6527,13 +6648,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 239,
+      "rank": 235,
       "id": "wf_d80d53061c4350e1",
       "name": "Build a Chatbot, Voice Agent and Phone Agent with Voiceflow, Google Calendar and RAG",
       "discovery_score": 59,
@@ -6553,13 +6675,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 240,
+      "rank": 236,
       "id": "wf_719d619dd599fac6",
       "name": "Build an MCP server with Google Calendar and custom functions",
       "discovery_score": 59,
@@ -6579,13 +6702,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 241,
+      "rank": 237,
       "id": "wf_b6489cdd0dde0b0f",
       "name": "ai-trend-email-alerter-weaviate",
       "discovery_score": 59,
@@ -6605,13 +6729,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 242,
+      "rank": 238,
       "id": "wf_7a611a4d1081deb0",
       "name": "Generate LinkedIn posts from books using OpenAI, LangChain & Pinecone vector search",
       "discovery_score": 59,
@@ -6631,13 +6756,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 243,
+      "rank": 239,
       "id": "wf_1f49c2b48eac5d2f",
       "name": "Adaptive & Conditional AI Chat Agent - www.quantralabs.com",
       "discovery_score": 59,
@@ -6657,13 +6783,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 244,
+      "rank": 240,
       "id": "wf_9bd0f0b0204f0a17",
       "name": "ULTIMATE Personal Todoist Agent",
       "discovery_score": 59,
@@ -6684,13 +6811,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 245,
+      "rank": 241,
       "id": "wf_eca6ca8ac1158684",
       "name": "RAG 2.0 - Answer Architecture",
       "discovery_score": 59,
@@ -6710,13 +6838,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 246,
+      "rank": 242,
       "id": "wf_87d77b819f0234e6",
       "name": "Multi-Modal AI Agent Assistant (GPT-4o & MongoDB) with Gmail Tool Use",
       "discovery_score": 59,
@@ -6738,13 +6867,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 247,
+      "rank": 243,
       "id": "wf_3801dc12247f99e5",
       "name": "Supabase db sync batch workflow",
       "discovery_score": 59,
@@ -6762,13 +6892,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 2,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 248,
+      "rank": 244,
       "id": "wf_beb0127dda4d7475",
       "name": "AI Agent To Chat With Files In Supabase Storage",
       "discovery_score": 59,
@@ -6786,13 +6917,14 @@
         "documented"
       ],
       "cautions": [],
+      "importability": "likely-importable",
       "near_duplicate_count": 3,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 249,
+      "rank": 245,
       "id": "wf_bb94d108180348d2",
       "name": "SmartMail Agent – Your AI Email Assistant, Powered by WhatsApp",
       "discovery_score": 59,
@@ -6813,13 +6945,14 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 250,
+      "rank": 246,
       "id": "wf_0c77a6f607a0ec70",
       "name": "Ultimate Blog Content Author RAG AI Agent + Perplexity Research",
       "discovery_score": 59,
@@ -6839,6 +6972,116 @@
       "cautions": [
         "catalog-only"
       ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 247,
+      "id": "wf_1a3aec10404356e8",
+      "name": "Prospect Discovery",
+      "discovery_score": 59,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 248,
+      "id": "wf_661c09d51a140c6a",
+      "name": "Local Event Finder",
+      "discovery_score": 59,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "mcp-enabled",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 249,
+      "id": "wf_d18a0177ac277a21",
+      "name": "Filter cybersecurity news for your tech stack (OpenAI + Pinecone RAG)",
+      "discovery_score": 58,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "research-pipeline",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 250,
+      "id": "wf_440e49a43b1d6a6c",
+      "name": "AI Shopify product descriptions: GPT-4o Vision + Claude + Analytics",
+      "discovery_score": 58,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "research-pipeline",
+        "multimodal",
+        "documented",
+        "described"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
       "near_duplicate_count": 0,
       "source_id": "scrapernode",
       "synthetic": false,

@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { fixture } from './helpers.js';
 import {
-  buildGraph, parseGraph, classifyNode, connectionIntegrity, originalPositionsUsable, functionalRawNodes,
+  buildGraph, parseGraph, classifyNode, originalPositionsUsable, functionalRawNodes,
   sanitizeNode, looksSecret, scrubUrls, REDACTED, graphSummary, summaryLine, structureOutline, focusComponent,
 } from '../src/graph/index.js';
 import { analyzeNodeType } from '../src/classifier/vocabulary.js';
@@ -25,23 +25,27 @@ describe('graph parsing', () => {
   it('treats untrusted input safely', () => {
     const r = parseGraph({ nodes: [null, { type: 5 }, { name: 'ok', type: 'n8n-nodes-base.set' }], connections: { ok: 'nonsense', x: { main: 'no' } } });
     expect(r.nodes).toHaveLength(1);
-    expect(r.issues.malformed).toBe(3);
+    expect(r.issues.malformed).toBe(4); // 2 nodes + 2 connection groups
     expect(parseGraph('not an object').nodes).toEqual([]);
   });
-  it('flags broken connections (id-keyed sources, dangling targets) and drops unresolved edges', () => {
+  it('never draws unresolved connections (id-keyed source, missing target); reports them with a cause', () => {
     const r = parseGraph(fixture('graph-broken.json'));
-    expect(r.issues.dangling).toBe(1);
-    expect(r.issues.byId).toBe(1);
-    expect(r.edges).toHaveLength(1);
-    expect(r.edges[0].byId).toBe(true);
-    expect(connectionIntegrity(fixture('rag.json'))).toMatchObject({ dangling: 0, byId: 0 });
+    expect(r.edges).toHaveLength(0);
+    expect(r.issues).toMatchObject({ raw: 2, unresolved: 2, byCause: { 'id-reference': 1, 'missing-target': 1 } });
+    expect(r.issues.unresolvedList.map((u) => u.target)).toEqual(['error-handler-xyz', 'Fetch']);
+    expect(parseGraph(fixture('rag.json')).issues.unresolved).toBe(0);
   });
-  it('collapses repeated identical connections and counts duplicate names', () => {
+  it('duplicate names make connections ambiguous; repeated identical connections collapse', () => {
     const wf = { nodes: [{ name: 'A', type: 'n8n-nodes-base.manualTrigger' }, { name: 'B', type: 'n8n-nodes-base.set' }, { name: 'B', type: 'n8n-nodes-base.set' }],
       connections: { A: { main: [[{ node: 'B' }, { node: 'B' }]] } } };
     const r = parseGraph(wf);
-    expect(r.edges).toHaveLength(1);
-    expect(r.issues.duplicateNames).toBe(1);
+    expect(r.edges).toHaveLength(0); // the target name is shared by two nodes: ambiguous, not guessed
+    expect(r.issues.ambiguous).toBe(2);
+    expect(r.issues.duplicateNames).toEqual(['B']);
+    expect(r.nodes.filter((n) => n.duplicateName)).toHaveLength(2);
+    const ok = parseGraph({ ...wf, nodes: wf.nodes.slice(0, 2) });
+    expect(ok.edges).toHaveLength(1); // repeated identical connections collapse into one edge
+    expect(ok.issues.unresolved).toBe(0);
   });
 });
 
@@ -168,7 +172,7 @@ describe('graph summary', () => {
     const lin = graphSummary(g('large-linear.json'));
     expect(lin.path!.steps).toEqual(['Manual trigger', 'Edit Fields ×69'].map((x, i) => (i ? lin.path!.steps[1] : x)));
     expect(lin.path!.steps[1]).toMatch(/×69$/);
-    expect(graphSummary(g('graph-broken.json')).path).not.toBeNull(); // Start → Fetch still resolves (by id)
+    expect(graphSummary(g('graph-broken.json')).path).toBeNull(); // nothing resolves by name: no fabricated flow
     expect(graphSummary(buildGraph({ nodes: [{ name: 'a', type: 'n8n-nodes-base.set' }], connections: {} })).path).toBeNull();
   });
 });

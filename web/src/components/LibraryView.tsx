@@ -6,13 +6,13 @@ import { loadIndex, loadManifest } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
 import { DEFAULT_FILTERS, activeFilterCount, facetCounts, prepare, runQuery, type Filters, type SortKey } from '@/lib/search';
 import { parseFilters, serializeFilters, type Vocab } from '@/lib/url-state';
-import { ARCH_LABEL, COMPLEXITY_LABEL, SOURCE_LABEL } from '@/lib/labels';
+import { ARCH_LABEL, COMPLEXITY_LABEL, SOURCE_LABEL, IMPORTABILITY_LABEL, STRUCTURE_FILTER_VALUES } from '@/lib/labels';
 import { FilterPanel } from './FilterPanel';
 import { WorkflowCard } from './WorkflowCard';
 import { EmptyState, ErrorState, LoadingGrid } from './States';
 
 const PAGE = 48;
-type ListKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source';
+type ListKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source' | 'structure';
 
 export function LibraryView() {
   const data = useAsync(async () => {
@@ -40,6 +40,7 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
     architecture: manifest.vocabularies.architecture,
     integrations: [...new Set(records.flatMap((r) => r.integrations))],
     sources: manifest.sources.map((s) => s.source_id),
+    structure: STRUCTURE_FILTER_VALUES,
   }), [manifest, records]);
   const categoryLabels = useMemo(() => Object.fromEntries(manifest.vocabularies.categories.map((c) => [c.id, c.label])), [manifest]);
 
@@ -97,6 +98,8 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
     ...filters.architecture.map((v) => ({ label: ARCH_LABEL[v] ?? v, clear: () => toggle('architecture', v) })),
     ...filters.integration.map((v) => ({ label: v, clear: () => toggle('integration', v) })),
     ...filters.source.map((v) => ({ label: SOURCE_LABEL[v] ?? v, clear: () => toggle('source', v) })),
+    ...filters.structure.map((v) => ({ label: IMPORTABILITY_LABEL[v]?.label ?? v, clear: () => toggle('structure', v) })),
+    ...(filters.hideIssues ? [{ label: 'No structural issues', clear: () => update({ hideIssues: false }) }] : []),
     ...(filters.downloadable ? [{ label: 'Downloadable only', clear: () => update({ downloadable: false }) }] : []),
     ...(filters.curated ? [{ label: 'Curated only', clear: () => update({ curated: false }) }] : []),
     ...(filters.synthetic === 'only' ? [{ label: 'Synthetic only', clear: () => update({ synthetic: 'hide' }) }] : []),

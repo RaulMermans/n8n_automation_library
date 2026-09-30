@@ -19,9 +19,11 @@ workflow JSON ──parseGraph──► nodes (sticky notes excluded) + resolved
 * **Nodes** get stable ids `n0…` in JSON order, a semantic class, a short role label ("Schedule", "Google Sheets",
   "AI Agent", "OpenAI model"), an AI role for LangChain nodes, and a `subNode` flag for AI supply nodes (model, memory,
   tool, vector store…) that only feed another node.
-* **Edges** are read from `connections[source][type][output][]`. Sources and targets resolve by **node name** (n8n's
-  format). An edge that resolves only via a node *id* is kept and flagged (`byId`). An edge whose endpoint matches no node is
-  dropped and counted as `dangling`. Repeated identical connections collapse into one.
+* **Edges** come from `resolveConnections()` (`src/graph/connectivity.ts`, the single authority, documented in
+  docs/WORKFLOW_HEALTH.md). Both ends must resolve to exactly one node **by name** (n8n's rule). Entries that point to a
+  missing name, to a node *id*, or to a name shared by several nodes are **never drawn** (GRAPH_VERSION 2.0.0; before, id
+  matches were drawn and duplicates went to the first node). They are counted in `issues.byCause` and listed in
+  `issues.unresolvedList`, which the Graph view shows as diagnostics. Repeated identical connections collapse into one.
 * Untrusted input is tolerated: malformed nodes and connections are counted, never thrown.
 
 ## Node taxonomy (11 classes)
@@ -114,8 +116,19 @@ would be inconsistent exactly where people look first. Structural summaries stay
   694 have empty `connections`. 1,363 (and their copies) have connections rewritten by the upstream aggregator: keyed by node
   id and pointing to nodes named `error-handler-<id>` that do not exist. Some also had AI nodes retyped to `noOp`. These
   files are very likely to import into n8n as disconnected nodes.
-  * Discovery 1.2.0 adds the `broken-connections` caution (−15), which covers 2,791 workflows. The graph shows only what
-    resolves, with a notice.
-  * The Sprint 1 `metrics.connections` / `branches` for these files counted the bogus edges and are inflated. They were
-    not re-derived this sprint to avoid classification churn (recommended for Sprint 5).
-* 6 downloadable workflows have duplicate node names. Connections resolve to the first node with that name.
+  * Superseded in Sprint 5 by workflow health (docs/WORKFLOW_HEALTH.md): all 4,114 files are `structurally-broken`
+    (discovery caution −35, score ceiling 15). Their metrics were re-derived from resolved connections.
+* 6 downloadable workflows have duplicate node names. Since Sprint 5, connections to a shared name are ambiguous and are
+  not drawn; the Graph view names them (docs/WORKFLOW_HEALTH.md § Duplicate node names).
+
+### Sprint 5: diagnostics in the Graph view
+
+* **Unresolved connections:** a notice gives "N of M connections do not resolve", with an expandable list of the first
+  25 (`source → target · cause`). Nothing is fabricated.
+* **Duplicate names:** the names are listed, with how many connections are ambiguous. The nodes get a "duplicate name"
+  label.
+* **Orphans:** nodes wired to nothing have a dashed outline and "not wired" in their label, plus a legend entry. The
+  view opens on the first trigger's flow, so the primary flow is what you see first. A reference showcase or a file
+  without connections gets its own notice.
+* Summaries (`graphSummary`) use the same resolved edges. `npm run validate` checks, for every library file, that
+  summary connections, branches and unconnected counts equal the catalog metadata.

@@ -12,6 +12,7 @@
     "ingest": "tsx scripts/ingest/ingest.ts",
     "build": "tsx scripts/classify/build-catalog.ts",
     "validate": "tsx scripts/validate/validate-catalog.ts",
+    "compare": "tsx scripts/validate/compare-catalog.ts",
     "pipeline": "npm run ingest -- --all && npm run build && npm run validate",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",

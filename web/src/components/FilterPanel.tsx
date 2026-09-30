@@ -1,9 +1,9 @@
 'use client';
 import { useId, useMemo, useState } from 'react';
 import type { FacetCounts, Filters, SyntheticMode } from '@/lib/search';
-import { ARCH_LABEL, COMPLEXITY_LABEL, SOURCE_LABEL, humanize } from '@/lib/labels';
+import { ARCH_LABEL, COMPLEXITY_LABEL, IMPORTABILITY_LABEL, SOURCE_LABEL, STRUCTURE_FILTER_VALUES, humanize } from '@/lib/labels';
 
-type ListKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source';
+type ListKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source' | 'structure';
 
 interface Props {
   filters: Filters;
@@ -90,7 +90,10 @@ export function FilterPanel({ filters, counts, categoryLabels, vocab, onToggle, 
         <label className="toggle"><input type="checkbox" checked={filters.downloadable} onChange={(e) => onChange({ downloadable: e.target.checked })} /> Downloadable JSON only</label>
         <label className="toggle"><input type="checkbox" checked={filters.curated} onChange={(e) => onChange({ curated: e.target.checked })} /> Human-curated only</label>
         <label className="toggle"><input type="checkbox" checked={filters.variants} onChange={(e) => onChange({ variants: e.target.checked })} /> Show all near-duplicate variants</label>
+        <label className="toggle"><input type="checkbox" checked={filters.hideIssues} onChange={(e) => onChange({ hideIssues: e.target.checked })} /> Hide workflows with structural issues</label>
       </fieldset>
+      <FacetGroup title="Structure" hint="Static analysis of the JSON, not an execution test" values={STRUCTURE_FILTER_VALUES} selected={filters.structure} counts={counts.structure}
+        label={(v) => IMPORTABILITY_LABEL[v]?.label ?? humanize(v)} onToggle={(v) => onToggle('structure', v)} />
       <fieldset className="facet">
         <legend className="eyebrow">Synthetic workflows</legend>
         <div className="segmented">

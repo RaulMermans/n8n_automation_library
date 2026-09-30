@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/RaulMermans/n8n_automation_library/schemas/workflow-metadata.schema.json",
   "title": "Canonical workflow metadata (one value of catalog/workflows/<xx>.json \u2192 workflows)",
-  "description": "Schema version 1.1.0. classification = what it is; classification.complexity_* = how complex; discovery = how promising to inspect (machine, NOT quality); curation = human judgement only.",
+  "description": "Schema version 2.0.0. classification = what it is; classification.complexity_* = how complex; discovery = how promising to inspect (machine, NOT quality); curation = human judgement only. workflow_health / importability_status = static structural validity only (docs/WORKFLOW_HEALTH.md).",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -19,7 +19,9 @@
     "metrics",
     "provenance",
     "near_duplicate",
-    "curation"
+    "curation",
+    "workflow_health",
+    "importability_status"
   ],
   "definitions": {
     "category": {
@@ -134,8 +136,10 @@
     "caution": {
       "enum": [
         "synthetic",
-        "mostly-unconnected",
-        "broken-connections",
+        "structurally-broken",
+        "disconnected",
+        "structurally-degraded",
+        "ambiguous-node-names",
         "very-small",
         "near-duplicate",
         "generic-name",
@@ -450,7 +454,9 @@
         "tool_nodes",
         "community_nodes",
         "loop_nodes",
-        "distinct_node_types"
+        "distinct_node_types",
+        "raw_connections",
+        "unresolved_connections"
       ],
       "properties": {
         "nodes": {
@@ -462,13 +468,15 @@
           "$ref": "#/definitions/count"
         },
         "connections": {
-          "$ref": "#/definitions/count"
+          "$ref": "#/definitions/count",
+          "description": "2.0.0: RESOLVED connections (distinct; both ends resolve to a unique node name). Was: every raw entry."
         },
         "triggers": {
           "$ref": "#/definitions/count"
         },
         "branches": {
-          "$ref": "#/definitions/count"
+          "$ref": "#/definitions/count",
+          "description": "2.0.0: from resolved main connections only."
         },
         "integrations": {
           "$ref": "#/definitions/count"
@@ -502,6 +510,14 @@
         },
         "distinct_node_types": {
           "$ref": "#/definitions/count"
+        },
+        "raw_connections": {
+          "$ref": "#/definitions/count",
+          "description": "Every entry declared in the JSON connections object (the pre-2.0.0 meaning of connections)."
+        },
+        "unresolved_connections": {
+          "$ref": "#/definitions/count",
+          "description": "Declared entries that do not resolve to a unique node name."
         }
       }
     },
@@ -637,6 +653,199 @@
           ]
         }
       }
+    },
+    "workflow_health": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "score",
+        "basis",
+        "issues",
+        "metrics",
+        "version"
+      ],
+      "description": "Structural validity of the workflow JSON (static analysis; never an execution test, never a quality judgement).",
+      "properties": {
+        "status": {
+          "enum": [
+            "healthy",
+            "degraded",
+            "disconnected",
+            "broken",
+            "unknown"
+          ]
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "basis": {
+          "enum": [
+            "library-file",
+            "upstream-snapshot"
+          ],
+          "description": "library-file = analysed from our redistributed copy; upstream-snapshot = analysed from the upstream file at the pinned commit (not stored here)."
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "severity",
+              "count"
+            ],
+            "properties": {
+              "code": {
+                "enum": [
+                  "unresolved-connections",
+                  "ambiguous-node-names",
+                  "duplicate-node-names",
+                  "empty-connections",
+                  "mostly-disconnected",
+                  "orphan-nodes",
+                  "node-type-mismatch",
+                  "malformed-structure",
+                  "batch-rewritten-export",
+                  "no-trigger"
+                ]
+              },
+              "severity": {
+                "enum": [
+                  "critical",
+                  "warning",
+                  "info"
+                ]
+              },
+              "count": {
+                "$ref": "#/definitions/count"
+              },
+              "names": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nodes",
+            "raw_connections",
+            "resolved_connections",
+            "unresolved_connections",
+            "repeated_connections",
+            "branches",
+            "connected_nodes",
+            "disconnected_nodes",
+            "connected_components",
+            "largest_component",
+            "trigger_connected_nodes",
+            "triggers",
+            "duplicate_node_names",
+            "ambiguous_connections",
+            "malformed",
+            "node_type_mismatches",
+            "unresolved_by_cause"
+          ],
+          "properties": {
+            "nodes": {
+              "$ref": "#/definitions/count"
+            },
+            "raw_connections": {
+              "$ref": "#/definitions/count"
+            },
+            "resolved_connections": {
+              "$ref": "#/definitions/count"
+            },
+            "unresolved_connections": {
+              "$ref": "#/definitions/count"
+            },
+            "repeated_connections": {
+              "$ref": "#/definitions/count"
+            },
+            "branches": {
+              "$ref": "#/definitions/count"
+            },
+            "connected_nodes": {
+              "$ref": "#/definitions/count"
+            },
+            "disconnected_nodes": {
+              "$ref": "#/definitions/count"
+            },
+            "connected_components": {
+              "$ref": "#/definitions/count"
+            },
+            "largest_component": {
+              "$ref": "#/definitions/count"
+            },
+            "trigger_connected_nodes": {
+              "$ref": "#/definitions/count"
+            },
+            "triggers": {
+              "$ref": "#/definitions/count"
+            },
+            "duplicate_node_names": {
+              "$ref": "#/definitions/count"
+            },
+            "ambiguous_connections": {
+              "$ref": "#/definitions/count"
+            },
+            "malformed": {
+              "$ref": "#/definitions/count"
+            },
+            "node_type_mismatches": {
+              "$ref": "#/definitions/count"
+            },
+            "unresolved_by_cause": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "missing-target": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "missing-source": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "id-reference": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "ambiguous-name": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "malformed": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "importability_status": {
+      "enum": [
+        "likely-importable",
+        "structurally-degraded",
+        "structurally-broken",
+        "reference-showcase",
+        "unknown"
+      ],
+      "description": "Static structural expectation for importing into n8n. Not an execution guarantee."
     }
   }
 }

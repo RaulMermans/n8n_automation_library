@@ -455,3 +455,29 @@ button.outline__node { appearance: none; background: none; border: 0; padding: 0
   .graph-layout--expanded .inspector { max-height: 38vh; height: auto; }
   .inspector { max-height: none; }
 }
+
+/* ============ structural health (Sprint 5) ============ */
+.notice--minor { background: var(--warn-soft); border-color: color-mix(in srgb, var(--warn) 30%, transparent); }
+.notice--issue { background: var(--warn-soft); border-color: var(--warn); border-left-width: 4px; }
+.notice--reference { background: var(--sunken); border-style: dashed; }
+.notice + .json-actions, .notice + .notice, .notice + .caption { margin-top: 10px; }
+.graph-panel > .notice, .graph-panel > .caption { margin-top: 10px; }
+.badge--structure { font-weight: 500; }
+.badge--structure-issue { background: var(--warn-soft); color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent); }
+.badge--structure-minor { background: transparent; color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent); }
+.badge--structure-reference { background: var(--sunken); color: var(--ink-2); border: 1px dashed var(--line-2); }
+.chip--minor { color: var(--ink-2); border-color: color-mix(in srgb, var(--warn) 30%, transparent); }
+.structure__status { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 4px; }
+.structure__status strong { font-size: 16px; }
+.structure__status--ok strong { color: var(--ok); }
+.structure__status--issue strong, .structure__status--minor strong { color: var(--warn); }
+.structure__facts { margin-top: 10px; }
+.structure__issues { margin-top: 10px; display: grid; gap: 6px; }
+.structure__basis { margin-top: 10px; }
+.structure { margin-top: 16px; }
+.diagnostics { margin-top: 8px; }
+.diagnostics summary { cursor: pointer; color: var(--ink-2); }
+.diagnostics ul { margin-top: 6px; font-size: 12px; display: grid; gap: 3px; max-height: 240px; overflow: auto; overflow-wrap: anywhere; }
+.gnode--orphan { border-style: dashed; border-left-style: dashed; opacity: 0.8; }
+.gnode--dup .gnode__name { color: var(--warn); }
+.gnode-tag--orphan::before { background: transparent; border: 1px dashed var(--ink-3); }

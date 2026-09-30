@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { ARCH_LABEL, CAUTION_LABEL, COMPLEXITY_LABEL, COMPLEXITY_STEP, SIGNAL_LABEL, categoryHue, categoryIsNeutral, humanize } from '@/lib/labels';
+import { ARCH_LABEL, CAUTION_LABEL, COMPLEXITY_LABEL, COMPLEXITY_STEP, SIGNAL_LABEL, categoryHue, categoryIsNeutral, humanize, IMPORTABILITY_LABEL } from '@/lib/labels';
 
 export const hueStyle = (category: string) => ({ '--hue': categoryHue(category) }) as CSSProperties;
 
@@ -48,6 +48,14 @@ export function AvailabilityBadge({ redistributable }: { redistributable: boolea
   return redistributable
     ? <span className="badge badge--download" title="Workflow JSON can be viewed, copied and downloaded here">JSON</span>
     : <span className="badge badge--upstream" title="Available from its original source (licence does not clearly allow redistribution)">Source link</span>;
+}
+
+/** Small structural indicator; renders nothing for likely-importable (healthy cards stay uncluttered). */
+export function StructureBadge({ importability }: { importability: string | undefined }) {
+  if (!importability || importability === 'likely-importable' || importability === 'unknown') return null;
+  const l = IMPORTABILITY_LABEL[importability];
+  const kind = importability === 'reference-showcase' ? 'reference' : importability === 'structurally-broken' ? 'issue' : 'minor';
+  return <span className={`badge badge--structure badge--structure-${kind}`} title={`${l.hint} Static analysis of the JSON, not an execution test.`}>{l.short}</span>;
 }
 
 export function SyntheticBadge() {

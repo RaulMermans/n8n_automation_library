@@ -4,8 +4,9 @@
  */
 import { analyzeNodeType, displayNameFromBase, groupsOf, DISPLAY, type NodeTypeInfo } from '../classifier/vocabulary';
 import { triggerType } from '../classifier/features';
+import { resolveConnections, connectivityMetrics, type UnresolvedCause, type UnresolvedConnection } from './connectivity';
 
-export const GRAPH_VERSION = '1.0.0';
+export const GRAPH_VERSION = '2.0.0';
 
 /** Small semantic node taxonomy (visual classes). */
 export type NodeClass = 'trigger' | 'ai' | 'data' | 'communication' | 'content' | 'logic' | 'transform' | 'code' | 'api' | 'subworkflow' | 'output';
@@ -28,6 +29,7 @@ export interface GraphNode {
   trigger: string | null; // trigger class (features.triggerType)
   disabled: boolean;
   subNode: boolean; // AI supply node (model/memory/tool/…) that only feeds another node
+  duplicateName: boolean; // its name is shared with another node (connections to that name are ambiguous)
   x: number;
   y: number;
 }
@@ -39,17 +41,17 @@ export interface GraphEdge {
   kind: 'main' | 'ai';
   connectionType: string; // main, ai_languageModel, ai_tool, …
   sourceOutput: number;
-  /** true when the connection only resolves via node id (non-standard; n8n resolves by node name) */
-  byId: boolean;
 }
 
+/** Connection entries that do not resolve are never drawn; they are reported here (see ./connectivity.ts). */
 export interface GraphIssues {
-  /** connections whose source or target matches no node */
-  dangling: number;
-  /** connections resolvable only through node ids */
-  byId: number;
-  duplicateNames: number;
+  raw: number;
+  unresolved: number;
+  byCause: Partial<Record<UnresolvedCause, number>>;
+  duplicateNames: string[];
+  ambiguous: number;
   malformed: number;
+  unresolvedList: UnresolvedConnection[];
 }
 
 export interface WorkflowGraph {
@@ -133,81 +135,37 @@ export function roleLabel(info: NodeTypeInfo, cls: NodeClass, ai: AiRole | null)
 
 type RawNode = { name?: unknown; type?: unknown; id?: unknown; position?: unknown; disabled?: unknown; parameters?: unknown };
 
-/** Parses untrusted workflow JSON into nodes and resolved edges (no layout). */
+/** Parses untrusted workflow JSON into nodes and RESOLVED edges only (no layout). Resolution: ./connectivity.ts. */
 export function parseGraph(wf: unknown): Omit<WorkflowGraph, 'layout' | 'width' | 'height'> & { positions: ([number, number] | null)[] } {
-  const w = (wf && typeof wf === 'object' ? wf : {}) as { nodes?: unknown; connections?: unknown };
-  const rawNodes: RawNode[] = Array.isArray(w.nodes) ? (w.nodes as RawNode[]) : [];
-  const issues: GraphIssues = { dangling: 0, byId: 0, duplicateNames: 0, malformed: 0 };
-  const nodes: GraphNode[] = [];
+  const c = resolveConnections(wf);
+  const raw = functionalRawNodes(wf) as RawNode[];
   const positions: ([number, number] | null)[] = [];
-  const byName = new Map<string, string>();
-  const byNodeId = new Map<string, string>();
-  let stickyNotes = 0;
-
-  rawNodes.forEach((n, i) => {
-    if (!n || typeof n !== 'object' || typeof n.type !== 'string') { issues.malformed++; return; }
-    const info = analyzeNodeType(n.type);
-    if (info.isSticky) { stickyNotes++; return; }
-    const id = `n${nodes.length}`;
-    const name = typeof n.name === 'string' && n.name.trim() ? n.name : `Node ${i + 1}`;
-    if (byName.has(name)) issues.duplicateNames++;
-    else byName.set(name, id);
-    if (typeof n.id === 'string' && !byNodeId.has(n.id)) byNodeId.set(n.id, id);
+  const dup = new Set(c.duplicateNames);
+  const nodes: GraphNode[] = c.nodes.map((f) => {
+    const info = analyzeNodeType(f.type);
     const cls = classifyNode(info);
     const ai = cls === 'ai' || cls === 'code' ? aiRoleOf(info) : null;
-    const p = n.position;
+    const p = raw[f.index]?.position;
     positions.push(Array.isArray(p) && p.length >= 2 && Number.isFinite(p[0]) && Number.isFinite(p[1]) ? [Number(p[0]), Number(p[1])] : null);
-    nodes.push({
-      id, name, type: n.type, cls, role: roleLabel(info, cls, ai), aiRole: ai,
+    return {
+      id: `n${f.index}`, name: f.name, type: f.type, cls, role: roleLabel(info, cls, ai), aiRole: ai,
       integration: info.integration ? (DISPLAY[info.integration] ?? displayNameFromBase(info.integration, info.displayBase)) : null,
-      trigger: info.isTrigger ? triggerType(info) : null, disabled: n.disabled === true, subNode: false, x: 0, y: 0,
-    });
+      trigger: info.isTrigger ? triggerType(info) : null, disabled: f.disabled, subNode: false, duplicateName: dup.has(f.name), x: 0, y: 0,
+    };
   });
-
-  const resolve = (ref: unknown): { id: string; byId: boolean } | null => {
-    if (typeof ref !== 'string') return null;
-    const a = byName.get(ref);
-    if (a) return { id: a, byId: false };
-    const b = byNodeId.get(ref);
-    return b ? { id: b, byId: true } : null;
-  };
-
-  const edges: GraphEdge[] = [];
-  const seen = new Set<string>();
-  const conns = w.connections && typeof w.connections === 'object' ? (w.connections as Record<string, unknown>) : {};
-  for (const srcKey of Object.keys(conns).sort()) {
-    const outputs = conns[srcKey];
-    if (!outputs || typeof outputs !== 'object') { issues.malformed++; continue; }
-    for (const ctype of Object.keys(outputs as object).sort()) {
-      const slots = (outputs as Record<string, unknown>)[ctype];
-      if (!Array.isArray(slots)) continue;
-      slots.forEach((slot, outIdx) => {
-        if (!Array.isArray(slot)) return;
-        for (const e of slot) {
-          const src = resolve(srcKey);
-          const tgt = resolve(e && typeof e === 'object' ? (e as { node?: unknown }).node : undefined);
-          if (!src || !tgt) { issues.dangling++; continue; }
-          const byId = src.byId || tgt.byId;
-          const key = `${src.id}|${tgt.id}|${ctype}|${outIdx}`;
-          if (seen.has(key)) continue; // repeated identical connections collapse to one edge
-          seen.add(key);
-          if (byId) issues.byId++;
-          edges.push({ id: `e${edges.length}`, source: src.id, target: tgt.id, kind: ctype === 'main' ? 'main' : 'ai', connectionType: ctype, sourceOutput: outIdx, byId });
-        }
-      });
-    }
-  }
+  const edges: GraphEdge[] = c.resolved.map((e, i) => ({
+    id: `e${i}`, source: `n${e.source}`, target: `n${e.target}`, kind: e.type === 'main' ? 'main' : 'ai', connectionType: e.type, sourceOutput: e.output,
+  }));
   // AI supply nodes: only feed others via ai_* connections, never take part in the main flow
   const mainTouched = new Set(edges.filter((e) => e.kind === 'main').flatMap((e) => [e.source, e.target]));
   const aiSources = new Set(edges.filter((e) => e.kind === 'ai').map((e) => e.source));
   for (const n of nodes) n.subNode = aiSources.has(n.id) && !mainTouched.has(n.id);
-  return { version: GRAPH_VERSION, nodes, edges, stickyNotes, issues, positions };
-}
-
-/** Connection integrity only (used by the build for the `broken-connections` caution). */
-export function connectionIntegrity(wf: unknown): GraphIssues & { edges: number } {
-  const g = parseGraph(wf);
-  return { ...g.issues, edges: g.edges.length };
+  const m = connectivityMetrics(c);
+  const issues: GraphIssues = {
+    raw: c.raw, unresolved: c.unresolved.length, byCause: m.unresolved_by_cause, duplicateNames: c.duplicateNames,
+    ambiguous: m.ambiguous_connections, malformed: m.malformed, unresolvedList: c.unresolved,
+  };
+  return { version: GRAPH_VERSION, nodes, edges, stickyNotes: c.stickyNotes, issues, positions };
 }
 
 /** Raw node objects aligned with graph node ids (n0, n1, …) — for sanitised inspection only. */

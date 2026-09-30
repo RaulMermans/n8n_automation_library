@@ -1,0 +1,513 @@
+{
+  "health_version": "1.0.0",
+  "method": "Static analysis of each canonical workflow JSON. Connections resolve by node name only (n8n semantics). Nothing is executed, repaired or reconnected. See docs/WORKFLOW_HEALTH.md.",
+  "downloadable": {
+    "scope": "downloadable workflows (JSON stored in workflows/library/, analysed from that file)",
+    "workflows": 14482,
+    "by_health": {
+      "healthy": 10342,
+      "degraded": 21,
+      "disconnected": 1389,
+      "broken": 2730,
+      "unknown": 0
+    },
+    "by_importability": {
+      "likely-importable": 10342,
+      "structurally-degraded": 21,
+      "reference-showcase": 1,
+      "structurally-broken": 4118,
+      "unknown": 0
+    },
+    "connections": {
+      "raw": 103120,
+      "resolved": 48053,
+      "unresolved": 55066,
+      "repeated_identical": 1,
+      "note": "raw = resolved + unresolved + repeated_identical"
+    },
+    "workflows_with_unresolved_connections": 2735,
+    "workflows_with_empty_connections": 1388,
+    "workflows_with_duplicate_node_names": 6,
+    "workflows_with_ambiguous_connections": 4,
+    "workflows_with_orphan_nodes": 2800,
+    "workflows_with_node_type_mismatch": 1536,
+    "unresolved_connections_by_cause": {
+      "missing-target": 2,
+      "missing-source": 5,
+      "id-reference": 55050,
+      "ambiguous-name": 7,
+      "malformed": 2
+    },
+    "workflows_by_unresolved_cause": {
+      "missing-target": 2,
+      "missing-source": 3,
+      "id-reference": 2726,
+      "ambiguous-name": 4,
+      "malformed": 2
+    },
+    "by_issue": {
+      "batch-rewritten-export": 4114,
+      "unresolved-connections": 2731,
+      "node-type-mismatch": 1536,
+      "empty-connections": 1388,
+      "orphan-nodes": 69,
+      "no-trigger": 40,
+      "ambiguous-node-names": 4,
+      "duplicate-node-names": 2,
+      "malformed-structure": 2,
+      "mostly-disconnected": 1
+    },
+    "by_source": {
+      "enescingoz": {
+        "total": 359,
+        "likely-importable": 352,
+        "structurally-degraded": 7,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "ker102:workflows/ai-automation-lab": {
+        "total": 1250,
+        "likely-importable": 1231,
+        "structurally-degraded": 14,
+        "reference-showcase": 1,
+        "structurally-broken": 4,
+        "unknown": 0
+      },
+      "ker102:workflows/box-mcp-demos": {
+        "total": 5,
+        "likely-importable": 5,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "ker102:workflows/initial_megapack": {
+        "total": 2057,
+        "likely-importable": 0,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 2057,
+        "unknown": 0
+      },
+      "ker102:workflows/pinecone-rag-kits": {
+        "total": 3,
+        "likely-importable": 3,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "ker102:workflows/self-hosted-ai-starter": {
+        "total": 1,
+        "likely-importable": 1,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "ker102:workflows/synapse-pro-ops": {
+        "total": 2,
+        "likely-importable": 2,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "ker102:workflows/synthetic": {
+        "total": 8744,
+        "likely-importable": 8744,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "zie619": {
+        "total": 2061,
+        "likely-importable": 4,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 2057,
+        "unknown": 0
+      }
+    },
+    "by_primary_category": {
+      "ai-agents": {
+        "total": 4249,
+        "likely-importable": 4177,
+        "structurally-degraded": 3,
+        "reference-showcase": 0,
+        "structurally-broken": 69,
+        "unknown": 0
+      },
+      "communication": {
+        "total": 1026,
+        "likely-importable": 481,
+        "structurally-degraded": 1,
+        "reference-showcase": 0,
+        "structurally-broken": 544,
+        "unknown": 0
+      },
+      "content-media": {
+        "total": 294,
+        "likely-importable": 94,
+        "structurally-degraded": 4,
+        "reference-showcase": 0,
+        "structurally-broken": 196,
+        "unknown": 0
+      },
+      "crm": {
+        "total": 615,
+        "likely-importable": 485,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 130,
+        "unknown": 0
+      },
+      "customer-support": {
+        "total": 82,
+        "likely-importable": 28,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 54,
+        "unknown": 0
+      },
+      "data-analytics": {
+        "total": 2417,
+        "likely-importable": 2133,
+        "structurally-degraded": 2,
+        "reference-showcase": 0,
+        "structurally-broken": 282,
+        "unknown": 0
+      },
+      "devops": {
+        "total": 288,
+        "likely-importable": 108,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 180,
+        "unknown": 0
+      },
+      "documents-files": {
+        "total": 419,
+        "likely-importable": 107,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 312,
+        "unknown": 0
+      },
+      "ecommerce": {
+        "total": 880,
+        "likely-importable": 818,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 62,
+        "unknown": 0
+      },
+      "engineering": {
+        "total": 713,
+        "likely-importable": 467,
+        "structurally-degraded": 2,
+        "reference-showcase": 0,
+        "structurally-broken": 244,
+        "unknown": 0
+      },
+      "finance": {
+        "total": 278,
+        "likely-importable": 246,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 32,
+        "unknown": 0
+      },
+      "marketing": {
+        "total": 134,
+        "likely-importable": 46,
+        "structurally-degraded": 2,
+        "reference-showcase": 0,
+        "structurally-broken": 86,
+        "unknown": 0
+      },
+      "monitoring-alerts": {
+        "total": 201,
+        "likely-importable": 53,
+        "structurally-degraded": 2,
+        "reference-showcase": 0,
+        "structurally-broken": 146,
+        "unknown": 0
+      },
+      "operations": {
+        "total": 70,
+        "likely-importable": 16,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 54,
+        "unknown": 0
+      },
+      "other": {
+        "total": 1232,
+        "likely-importable": 304,
+        "structurally-degraded": 4,
+        "reference-showcase": 0,
+        "structurally-broken": 924,
+        "unknown": 0
+      },
+      "productivity": {
+        "total": 793,
+        "likely-importable": 499,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 294,
+        "unknown": 0
+      },
+      "rag-knowledge": {
+        "total": 102,
+        "likely-importable": 67,
+        "structurally-degraded": 0,
+        "reference-showcase": 1,
+        "structurally-broken": 34,
+        "unknown": 0
+      },
+      "research": {
+        "total": 80,
+        "likely-importable": 20,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 60,
+        "unknown": 0
+      },
+      "sales-lead-generation": {
+        "total": 193,
+        "likely-importable": 94,
+        "structurally-degraded": 1,
+        "reference-showcase": 0,
+        "structurally-broken": 98,
+        "unknown": 0
+      },
+      "scraping-extraction": {
+        "total": 237,
+        "likely-importable": 56,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 181,
+        "unknown": 0
+      },
+      "social-media": {
+        "total": 179,
+        "likely-importable": 43,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 136,
+        "unknown": 0
+      }
+    },
+    "by_complexity": {
+      "advanced": {
+        "total": 207,
+        "likely-importable": 142,
+        "structurally-degraded": 3,
+        "reference-showcase": 0,
+        "structurally-broken": 62,
+        "unknown": 0
+      },
+      "beginner": {
+        "total": 5176,
+        "likely-importable": 2104,
+        "structurally-degraded": 8,
+        "reference-showcase": 0,
+        "structurally-broken": 3064,
+        "unknown": 0
+      },
+      "expert": {
+        "total": 37,
+        "likely-importable": 30,
+        "structurally-degraded": 2,
+        "reference-showcase": 1,
+        "structurally-broken": 4,
+        "unknown": 0
+      },
+      "intermediate": {
+        "total": 9062,
+        "likely-importable": 8066,
+        "structurally-degraded": 8,
+        "reference-showcase": 0,
+        "structurally-broken": 988,
+        "unknown": 0
+      }
+    },
+    "by_synthetic": {
+      "real": {
+        "total": 5738,
+        "likely-importable": 1598,
+        "structurally-degraded": 21,
+        "reference-showcase": 1,
+        "structurally-broken": 4118,
+        "unknown": 0
+      },
+      "synthetic": {
+        "total": 8744,
+        "likely-importable": 8744,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      }
+    },
+    "by_discovery_band": {
+      "00-9": {
+        "total": 13753,
+        "likely-importable": 9632,
+        "structurally-degraded": 10,
+        "reference-showcase": 0,
+        "structurally-broken": 4111,
+        "unknown": 0
+      },
+      "10-19": {
+        "total": 268,
+        "likely-importable": 257,
+        "structurally-degraded": 4,
+        "reference-showcase": 0,
+        "structurally-broken": 7,
+        "unknown": 0
+      },
+      "20-29": {
+        "total": 211,
+        "likely-importable": 206,
+        "structurally-degraded": 4,
+        "reference-showcase": 1,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "30-39": {
+        "total": 124,
+        "likely-importable": 121,
+        "structurally-degraded": 3,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "40-49": {
+        "total": 62,
+        "likely-importable": 62,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "50-59": {
+        "total": 46,
+        "likely-importable": 46,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "60-69": {
+        "total": 17,
+        "likely-importable": 17,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "70-79": {
+        "total": 1,
+        "likely-importable": 1,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "catalog_only": {
+    "scope": "catalog-only workflows (analysed from the upstream file at the pinned commit; JSON not stored here)",
+    "workflows": 10536,
+    "by_health": {
+      "healthy": 10361,
+      "degraded": 142,
+      "disconnected": 12,
+      "broken": 21,
+      "unknown": 0
+    },
+    "by_importability": {
+      "likely-importable": 10361,
+      "structurally-degraded": 142,
+      "reference-showcase": 12,
+      "structurally-broken": 21,
+      "unknown": 0
+    },
+    "connections": {
+      "raw": 147614,
+      "resolved": 147277,
+      "unresolved": 320,
+      "repeated_identical": 17,
+      "note": "raw = resolved + unresolved + repeated_identical"
+    },
+    "workflows_with_unresolved_connections": 75,
+    "workflows_with_empty_connections": 5,
+    "workflows_with_duplicate_node_names": 16,
+    "workflows_with_ambiguous_connections": 16,
+    "workflows_with_orphan_nodes": 526,
+    "workflows_with_node_type_mismatch": 0,
+    "unresolved_connections_by_cause": {
+      "missing-target": 53,
+      "missing-source": 85,
+      "id-reference": 57,
+      "ambiguous-name": 65,
+      "malformed": 60
+    },
+    "workflows_by_unresolved_cause": {
+      "missing-target": 32,
+      "missing-source": 44,
+      "id-reference": 3,
+      "ambiguous-name": 16,
+      "malformed": 2
+    },
+    "by_issue": {
+      "orphan-nodes": 498,
+      "no-trigger": 152,
+      "unresolved-connections": 60,
+      "ambiguous-node-names": 16,
+      "malformed-structure": 8,
+      "mostly-disconnected": 7,
+      "empty-connections": 5,
+      "duplicate-node-names": 1
+    },
+    "by_source": {
+      "ker102:workflows/external": {
+        "total": 1878,
+        "likely-importable": 1848,
+        "structurally-degraded": 22,
+        "reference-showcase": 2,
+        "structurally-broken": 6,
+        "unknown": 0
+      },
+      "scrapernode": {
+        "total": 8658,
+        "likely-importable": 8513,
+        "structurally-degraded": 120,
+        "reference-showcase": 10,
+        "structurally-broken": 15,
+        "unknown": 0
+      }
+    }
+  },
+  "all": {
+    "workflows": 25018,
+    "by_health": {
+      "healthy": 20703,
+      "degraded": 163,
+      "disconnected": 1401,
+      "broken": 2751,
+      "unknown": 0
+    },
+    "by_importability": {
+      "likely-importable": 20703,
+      "structurally-degraded": 163,
+      "reference-showcase": 13,
+      "structurally-broken": 4139,
+      "unknown": 0
+    }
+  }
+}

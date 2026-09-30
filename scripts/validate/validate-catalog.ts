@@ -25,7 +25,8 @@ for (const r of index.workflows) {
   indexIds.add(r.id);
   const e = byId.get(r.id);
   if (!e) { errors.push(`search index: ${r.id} does not resolve to a shard entry`); continue; }
-  if (r.discovery_score !== e.discovery.score || r.redistributable !== e.source.redistributable || r.curation_status !== e.curation.status || r.featured !== e.curation.featured) {
+  if (r.discovery_score !== e.discovery.score || r.redistributable !== e.source.redistributable || r.curation_status !== e.curation.status || r.featured !== e.curation.featured
+    || r.health !== e.workflow_health.status || r.importability !== e.importability_status) {
     errors.push(`search index: ${r.id} disagrees with its full record`);
   }
 }
@@ -41,6 +42,14 @@ for (const q of QUEUES) {
     if (!e) errors.push(`queue ${q.id}: unknown ${c.id}`);
     else if (!isQueueEligible(e) || !q.filter(e)) errors.push(`queue ${q.id}: ${c.id} is not eligible`);
   }
+}
+
+// review pack: never structurally broken / reference showcases
+const packFile = join(ROOT, 'curation/review-pack.json');
+if (existsSync(packFile)) for (const c of JSON.parse(readFileSync(packFile, 'utf8')).candidates) {
+  const e = byId.get(c.id);
+  if (!e) errors.push(`review pack: unknown ${c.id}`);
+  else if (e.importability_status === 'structurally-broken' || e.importability_status === 'reference-showcase' || e.source.synthetic) errors.push(`review pack: ${c.id} is ${e.importability_status}${e.source.synthetic ? ' / synthetic' : ''}`);
 }
 
 // no orphan library files

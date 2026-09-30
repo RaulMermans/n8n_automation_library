@@ -2,10 +2,12 @@
  * Calibration review pack: ~100 high-signal, diverse candidates for HUMAN review (never auto-curated).
  *
  * Deterministic selection:
- *  1. eligible = queue-eligible (near-duplicate representative, uncurated, score > 0), non-synthetic, meaningfully
- *     connected (connections ≥ max(2, nodes/2)), and none of the cautions below
+ *  1. eligible = queue-eligible (near-duplicate representative, uncurated, score > 0, not structurally broken, not a
+ *     reference showcase), non-synthetic, importability likely-importable or structurally-degraded, meaningfully
+ *     connected (RESOLVED connections ≥ max(2, nodes/2)), and none of the cautions below
  *  2. ten themes × 10 slots, filled round-robin (theme order fixed) so reviewing in order alternates themes
- *  3. each theme takes its best remaining candidate (discovery ↓, complexity ↓, id ↑) subject to:
+ *  3. each theme takes its best remaining candidate (likely-importable before structurally-degraded, then
+ *     discovery ↓, complexity ↓, id ↑) subject to:
  *     - not already in the pack, no repeated (normalised) name
  *     - ≤ 6 catalog-only per theme while downloadable candidates remain (so most graphs can be inspected)
  *     - ≤ 15 per primary category across the pack while alternatives remain
@@ -14,12 +16,13 @@
 import type { CatalogEntry } from '../core/catalog.js';
 import { isQueueEligible, rankCompare } from './queues.js';
 
-export const REVIEW_PACK_VERSION = '1.0.0';
+export const REVIEW_PACK_VERSION = '1.1.0';
 export const PACK_SIZE = 100;
 const PER_THEME = 10;
 const MAX_CATALOG_ONLY_PER_THEME = 6;
 const MAX_PER_CATEGORY = 15;
-const EXCLUDED_CAUTIONS = ['synthetic', 'mostly-unconnected', 'broken-connections', 'very-small', 'generic-name', 'unusually-large'];
+const EXCLUDED_CAUTIONS = ['synthetic', 'structurally-broken', 'disconnected', 'very-small', 'generic-name', 'unusually-large'];
+const PACK_IMPORTABILITY = ['likely-importable', 'structurally-degraded'];
 
 const cats = (e: CatalogEntry) => [e.classification.primary_category, ...e.classification.secondary_categories];
 const has = (e: CatalogEntry, ...c: string[]) => cats(e).some((x) => c.includes(x));
@@ -40,19 +43,21 @@ export const THEMES: { id: string; rule: string; test: (e: CatalogEntry) => bool
 
 export function packEligible(e: CatalogEntry): boolean {
   const m = e.metrics;
-  return isQueueEligible(e) && !e.source.synthetic && m.connections >= Math.max(2, m.nodes / 2)
+  return isQueueEligible(e) && !e.source.synthetic && PACK_IMPORTABILITY.includes(e.importability_status) && m.connections >= Math.max(2, m.nodes / 2)
     && !e.discovery.cautions.some((c) => EXCLUDED_CAUTIONS.includes(c));
 }
 
 const normName = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 export interface PackEntry {
-  position: number; theme: string; id: string; name: string; discovery_score: number; primary_category: string; complexity: string;
+  position: number; theme: string; id: string; name: string; discovery_score: number; primary_category: string; complexity: string; importability: string;
   source_id: string; redistributable: boolean; near_duplicate_count: number;
 }
 
 export function buildReviewPack(entries: CatalogEntry[], size = PACK_SIZE) {
-  const pool = entries.filter(packEligible).sort(rankCompare);
+  // strong preference: every likely-importable candidate ranks before any structurally-degraded one
+  const importRank = (e: CatalogEntry) => (e.importability_status === 'likely-importable' ? 0 : 1);
+  const pool = entries.filter(packEligible).sort((a, b) => importRank(a) - importRank(b) || rankCompare(a, b));
   const byTheme = THEMES.map((t) => ({ theme: t, list: pool.filter(t.test), taken: 0, catalogOnly: 0 }));
   const picked: { e: CatalogEntry; theme: string }[] = [];
   const ids = new Set<string>();
@@ -78,9 +83,13 @@ export function buildReviewPack(entries: CatalogEntry[], size = PACK_SIZE) {
     progress = false;
     for (const t of byTheme) {
       if (picked.length >= size || t.taken >= PER_THEME) continue;
-      const choice = t.list.find((e) => ok(e, { catOnly: true, cat: true }, t))
-        ?? t.list.find((e) => ok(e, { catOnly: false, cat: true }, t))
-        ?? t.list.find((e) => ok(e, { catOnly: false, cat: false }, t));
+      // likely-importable candidates exhaust every relaxation before a structurally-degraded one is considered
+      let choice: CatalogEntry | undefined;
+      for (const tier of [0, 1]) {
+        const l = t.list.filter((e) => importRank(e) === tier);
+        choice = l.find((e) => ok(e, { catOnly: true, cat: true }, t)) ?? l.find((e) => ok(e, { catOnly: false, cat: true }, t)) ?? l.find((e) => ok(e, { catOnly: false, cat: false }, t));
+        if (choice) break;
+      }
       if (choice) { take(choice, t.theme.id, t); progress = true; }
     }
   }
@@ -92,17 +101,17 @@ export function buildReviewPack(entries: CatalogEntry[], size = PACK_SIZE) {
   const tally = (xs: string[]) => Object.fromEntries(Object.entries(xs.reduce<Record<string, number>>((m, x) => ((m[x] = (m[x] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
   const list: PackEntry[] = picked.map(({ e, theme }, i) => ({
     position: i + 1, theme, id: e.id, name: e.name, discovery_score: e.discovery.score, primary_category: e.classification.primary_category,
-    complexity: e.classification.complexity, source_id: e.source.source_id, redistributable: e.source.redistributable, near_duplicate_count: e.near_duplicate?.count ?? 0,
+    complexity: e.classification.complexity, importability: e.importability_status, source_id: e.source.source_id, redistributable: e.source.redistributable, near_duplicate_count: e.near_duplicate?.count ?? 0,
   }));
   return {
-    pack: 'calibration-1',
+    pack: 'calibration-2',
     version: REVIEW_PACK_VERSION,
     purpose: 'Diverse high-signal sample for HUMAN calibration review. Nothing here is curated, featured or rated.',
     rules: {
-      eligibility: `queue-eligible, non-synthetic, connections ≥ max(2, nodes/2), no cautions: ${EXCLUDED_CAUTIONS.join(', ')}`,
+      eligibility: `queue-eligible, non-synthetic, importability ${PACK_IMPORTABILITY.join(' or ')}, resolved connections ≥ max(2, nodes/2), no cautions: ${EXCLUDED_CAUTIONS.join(', ')}`,
       themes: THEMES.map((t) => ({ id: t.id, slots: PER_THEME, rule: t.rule })),
       constraints: [`≤ ${MAX_CATALOG_ONLY_PER_THEME} catalog-only per theme while downloadable candidates remain`, `≤ ${MAX_PER_CATEGORY} per primary category while alternatives remain`, 'no repeated normalised names', 'unfilled slots come from the overall ranking'],
-      ordering: 'round-robin across themes; within a theme: discovery score desc, complexity score desc, id asc',
+      ordering: 'round-robin across themes; within a theme: likely-importable first, then discovery score desc, complexity score desc, id asc',
     },
     eligible_pool: pool.length,
     size: list.length,
@@ -111,6 +120,7 @@ export function buildReviewPack(entries: CatalogEntry[], size = PACK_SIZE) {
       by_primary_category: tally(list.map((x) => x.primary_category)),
       by_source: tally(list.map((x) => x.source_id)),
       by_complexity: tally(list.map((x) => x.complexity)),
+      by_importability: tally(list.map((x) => x.importability)),
       downloadable: list.filter((x) => x.redistributable).length,
       catalog_only: list.filter((x) => !x.redistributable).length,
       discovery_score: list.length ? { min: Math.min(...list.map((x) => x.discovery_score)), max: Math.max(...list.map((x) => x.discovery_score)) } : null,

@@ -3,7 +3,8 @@
  * as featured/recommended or assigns a quality score. Humans decide via curation/curation.json.
  *
  * Eligibility (all queues): near-duplicate representatives or singletons only; not already curated
- * (curation.status set or featured = true); discovery score > 0.
+ * (curation.status set or featured = true); discovery score > 0; not structurally broken and not a
+ * disconnected reference/showcase (Sprint 5: machine-ranked lists only surface structurally usable workflows).
  * Order: discovery score ↓, complexity score ↓, id ↑.
  */
 import type { CatalogEntry } from '../core/catalog.js';
@@ -39,7 +40,8 @@ export function isCurated(e: CatalogEntry): boolean {
 }
 
 export function isQueueEligible(e: CatalogEntry): boolean {
-  return (!e.near_duplicate || e.near_duplicate.is_representative) && !isCurated(e) && e.discovery.score > 0;
+  return (!e.near_duplicate || e.near_duplicate.is_representative) && !isCurated(e) && e.discovery.score > 0
+    && e.importability_status !== 'structurally-broken' && e.importability_status !== 'reference-showcase';
 }
 
 export const rankCompare = (a: CatalogEntry, b: CatalogEntry) =>
@@ -59,7 +61,7 @@ export interface QueueFile {
   suppressed_near_duplicates: number;
   candidates: {
     rank: number; id: string; name: string; discovery_score: number; primary_category: string; complexity: string;
-    signals: string[]; cautions: string[]; near_duplicate_count: number; source_id: string; synthetic: boolean; redistributable: boolean;
+    signals: string[]; cautions: string[]; importability: string; near_duplicate_count: number; source_id: string; synthetic: boolean; redistributable: boolean;
   }[];
 }
 
@@ -71,7 +73,7 @@ export function buildQueue(def: QueueDef, entries: CatalogEntry[]): QueueFile {
     title: def.title,
     purpose: 'Candidates for HUMAN review only. Not featured, not recommended, not rated.',
     rule: def.rule,
-    eligibility: 'near-duplicate representatives or singletons; not already curated; discovery score > 0',
+    eligibility: 'near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase',
     ordering: 'discovery score desc, complexity score desc, id asc',
     limit: def.limit,
     eligible_total: eligible.length,
@@ -85,6 +87,7 @@ export function buildQueue(def: QueueDef, entries: CatalogEntry[]): QueueFile {
       complexity: e.classification.complexity,
       signals: e.discovery.signals,
       cautions: e.discovery.cautions,
+      importability: e.importability_status,
       near_duplicate_count: e.near_duplicate?.count ?? 0,
       source_id: e.source.source_id,
       synthetic: e.source.synthetic,

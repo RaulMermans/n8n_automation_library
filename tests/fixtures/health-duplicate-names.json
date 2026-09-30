@@ -1,0 +1,95 @@
+{
+  "name": "Duplicate names",
+  "nodes": [
+    {
+      "id": "id-webhook",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "id-function",
+      "name": "Function",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        250,
+        0
+      ]
+    },
+    {
+      "id": "id-function-2",
+      "name": "Function",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        500,
+        0
+      ]
+    },
+    {
+      "id": "id-notion-update",
+      "name": "Notion Update",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        750,
+        0
+      ]
+    },
+    {
+      "id": "id-report",
+      "name": "Report",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        750,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Function",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Function": {
+      "main": [
+        [
+          {
+            "node": "Notion Update",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notion Update": {
+      "main": [
+        [
+          {
+            "node": "Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

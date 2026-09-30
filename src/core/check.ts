@@ -7,6 +7,13 @@ import { readShards, shardKey, ALL_SHARD_KEYS } from './shards.js';
 import { emptyCuration, type CatalogEntry } from './catalog.js';
 import { discoveryScore } from '../discovery/score.js';
 import { canonicalize } from './hash.js';
+import { assessHealth, importabilityOf, statusFromMetrics } from '../graph/health.js';
+import { parseGraph } from '../graph/parse.js';
+import { graphSummary } from '../graph/summary.js';
+
+const STRUCTURAL_CAUTION: Record<string, string | null> = {
+  'structurally-broken': 'structurally-broken', 'reference-showcase': 'disconnected', 'structurally-degraded': 'structurally-degraded', 'likely-importable': null, unknown: null,
+};
 
 /** Reassembles all shards (sorted by id). Use for validation/tools — clients should read shards individually. */
 export function loadCatalog(): { workflows: CatalogEntry[]; shardOf: Map<string, string[]> } {
@@ -51,6 +58,21 @@ export function validateEntries(workflows: CatalogEntry[], opts: { checkLibraryF
     if (!w.source?.redistributable && w.library_path) errors.push(`${w.id}: catalog-only workflow claims a library_path`);
     // discovery score must be exactly reproducible from its labels
     if (w.discovery && w.discovery.score !== discoveryScore(w.discovery.signals, w.discovery.cautions, w.classification.complexity)) errors.push(`${w.id}: discovery score not reproducible from labels`);
+    // workflow health: metrics agree, status/importability follow the documented rules, cautions reflect them
+    const h = w.workflow_health, hm = h?.metrics, m = w.metrics;
+    if (h && hm && m) {
+      if (hm.raw_connections !== hm.resolved_connections + hm.unresolved_connections + hm.repeated_connections) errors.push(`${w.id}: raw ≠ resolved + unresolved + repeated`);
+      if (m.connections !== hm.resolved_connections || m.raw_connections !== hm.raw_connections || m.unresolved_connections !== hm.unresolved_connections || m.branches !== hm.branches || m.nodes !== hm.nodes) errors.push(`${w.id}: metrics disagree with workflow_health (graph parser)`);
+      if (h.status !== statusFromMetrics(hm)) errors.push(`${w.id}: health status does not follow the rules`);
+      if (w.importability_status !== importabilityOf(h)) errors.push(`${w.id}: importability does not follow the rules`);
+      if (h.status === 'healthy' && (hm.unresolved_connections > 0 || hm.ambiguous_connections > 0)) errors.push(`${w.id}: healthy with unresolved connections`);
+      if (hm.duplicate_node_names > 0 && !h.issues.some((i) => i.code === 'ambiguous-node-names' || i.code === 'duplicate-node-names')) errors.push(`${w.id}: duplicate names not reported`);
+      if (h.basis !== (w.source.redistributable ? 'library-file' : 'upstream-snapshot')) errors.push(`${w.id}: health basis mismatch`);
+      const want = STRUCTURAL_CAUTION[w.importability_status];
+      const have = w.discovery.cautions.filter((c) => ['structurally-broken', 'disconnected', 'structurally-degraded'].includes(c));
+      if (have.join() !== (want ?? '')) errors.push(`${w.id}: structural caution does not match importability`);
+      if (w.discovery.cautions.includes('ambiguous-node-names') !== hm.ambiguous_connections > 0) errors.push(`${w.id}: ambiguous-node-names caution inconsistent`);
+    }
     // near-duplicate integrity
     const nd = w.near_duplicate;
     if (nd) {
@@ -70,7 +92,15 @@ export function validateEntries(workflows: CatalogEntry[], opts: { checkLibraryF
     if (opts.checkLibraryFiles && w.library_path) {
       try {
         const text = readFileSync(join(ROOT, w.library_path), 'utf8').replace(/^﻿/, '');
-        if (contentHash(JSON.parse(text)) !== w.provenance.content_hash) errors.push(`${w.id}: library file hash mismatch`);
+        const wf = JSON.parse(text);
+        if (contentHash(wf) !== w.provenance.content_hash) errors.push(`${w.id}: library file hash mismatch`);
+        // the stored health must be exactly what the graph parser derives from the library file
+        else if (canonicalize(assessHealth(wf, 'library-file')) !== canonicalize(w.workflow_health)) errors.push(`${w.id}: workflow_health differs from analysis of the library file`);
+        else {
+          // graph summaries (site + CLI) describe the same resolved structure as the metadata
+          const s = graphSummary({ ...parseGraph(wf), layout: 'computed', width: 0, height: 0 });
+          if (s.connections !== w.metrics.connections || s.branches !== w.metrics.branches || s.unconnected !== w.workflow_health.metrics.disconnected_nodes) errors.push(`${w.id}: graph summary disagrees with resolved metrics`);
+        }
       } catch (e) {
         errors.push(`${w.id}: library file unreadable (${(e as Error).message})`);
       }

@@ -1,4 +1,5 @@
 import { analyzeNodeType, displayNameFromBase, groupsOf, DISPLAY, type NodeTypeInfo } from './vocabulary';
+import { resolveConnections, connectivityMetrics, type Connectivity } from '../graph/connectivity';
 
 export type TriggerType =
   | 'manual' | 'webhook' | 'schedule' | 'email' | 'form' | 'chat' | 'messaging' | 'database' | 'file'
@@ -7,8 +8,14 @@ export type TriggerType =
 export interface Metrics {
   nodes: number; // functional nodes (sticky notes excluded)
   sticky_notes: number;
-  connections: number; // edges across all connection types (main, ai_tool, ai_languageModel, …)
+  /** 2.0.0: RESOLVED connections (distinct, all types; both ends resolve by node name — see src/graph/connectivity.ts) */
+  connections: number;
+  /** every entry declared in the JSON `connections` object (the pre-2.0.0 meaning of `connections`) */
+  raw_connections: number;
+  /** declared entries that do not resolve to a unique node name */
+  unresolved_connections: number;
   triggers: number;
+  /** 2.0.0: from resolved `main` connections only: Σ (distinct targets − 1) over nodes feeding > 1 node */
   branches: number;
   integrations: number;
   ai_nodes: number;
@@ -73,9 +80,11 @@ export interface ClassifyInput {
   workflow: { nodes: any[]; connections: Record<string, any> };
   name: string;
   description?: string | null;
+  /** pre-computed resolution (the build passes it so it is computed once per workflow) */
+  connectivity?: Connectivity;
 }
 
-export function extractFeatures({ workflow, name, description }: ClassifyInput): Features {
+export function extractFeatures({ workflow, name, description, connectivity }: ClassifyInput): Features {
   const nodes = workflow.nodes;
   const bases = new Set<string>();
   const types = new Set<string>();
@@ -83,7 +92,7 @@ export function extractFeatures({ workflow, name, description }: ClassifyInput):
   const integ = new Map<string, { key: string; name: string; groups: string[] }>();
   const notes: string[] = [];
   const m: Metrics = {
-    nodes: 0, sticky_notes: 0, connections: 0, triggers: 0, branches: 0, integrations: 0, ai_nodes: 0, code_nodes: 0,
+    nodes: 0, sticky_notes: 0, connections: 0, raw_connections: 0, unresolved_connections: 0, triggers: 0, branches: 0, integrations: 0, ai_nodes: 0, code_nodes: 0,
     http_nodes: 0, database_nodes: 0, vector_store_nodes: 0, subworkflow_nodes: 0, tool_nodes: 0, community_nodes: 0,
     loop_nodes: 0, distinct_node_types: 0,
   };
@@ -134,25 +143,14 @@ export function extractFeatures({ workflow, name, description }: ClassifyInput):
   }
   m.distinct_node_types = types.size;
 
-  // connections: count edges, detect branch points and AI tool wiring
-  let aiToolEdges = 0;
-  for (const outputs of Object.values(workflow.connections ?? {})) {
-    if (!outputs || typeof outputs !== 'object') continue;
-    for (const [ctype, slots] of Object.entries(outputs as Record<string, unknown>)) {
-      if (!Array.isArray(slots)) continue;
-      const targets = new Set<string>();
-      for (const slot of slots) {
-        if (!Array.isArray(slot)) continue;
-        for (const edge of slot) {
-          if (!edge || typeof edge !== 'object') continue;
-          m.connections++;
-          if (ctype === 'main') targets.add(String((edge as any).node));
-          if (ctype === 'ai_tool') aiToolEdges++;
-        }
-      }
-      if (ctype === 'main' && targets.size > 1) m.branches += targets.size - 1;
-    }
-  }
+  // connections: resolved structure only (unresolved entries are counted, never treated as edges)
+  const c = connectivity ?? resolveConnections(workflow);
+  const cm = connectivityMetrics(c);
+  m.connections = cm.resolved_connections;
+  m.raw_connections = cm.raw_connections;
+  m.unresolved_connections = cm.unresolved_connections;
+  m.branches = cm.branches;
+  const aiToolEdges = c.resolved.filter((e) => e.type === 'ai_tool').length;
 
   const integrations = [...integ.values()].sort((a, b) => a.name.localeCompare(b.name) || a.key.localeCompare(b.key));
   m.integrations = integrations.length;

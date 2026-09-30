@@ -79,7 +79,7 @@ export function curatedList(entries: CatalogEntry[]) {
       id: e.id, name: e.name, description: e.description && e.description.length > 160 ? e.description.slice(0, 159).trimEnd() + '…' : e.description,
       primary_category: e.classification.primary_category, complexity: e.classification.complexity, discovery_score: e.discovery.score,
       integrations: e.integrations.slice(0, 6), architecture: e.classification.architecture, source_id: e.source.source_id,
-      redistributable: e.source.redistributable, synthetic: e.source.synthetic,
+      redistributable: e.source.redistributable, synthetic: e.source.synthetic, importability: e.importability_status,
       curation: { status: e.curation.status, featured: e.curation.featured, quality_score: e.curation.quality_score, why_saved: e.curation.why_saved },
     })),
   };

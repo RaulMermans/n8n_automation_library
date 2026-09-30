@@ -6,7 +6,7 @@ Every workflow keeps its **original JSON untouched**, its **full provenance** (r
 layer of **machine-generated metadata**: category, complexity, integrations, triggers, architecture patterns, tags and
 structural metrics. Human curation lives in a separate layer that the pipeline never writes to.
 
-## Current stage: visual explorer + curation calibration (Sprint 4)
+## Current stage: workflow integrity, importability and metric truth (Sprint 5)
 
 | | |
 |---|---|
@@ -19,6 +19,8 @@ structural metrics. Human curation lives in a separate layer that the pipeline n
 | Distinct integrations detected | **520** |
 | Near-duplicate groups (never merged) | **3,310** covering 8,366 workflows |
 | Human-review queues | **11** (top 100–250 candidates each) |
+| Structural health (all canonical) | **20,703** likely importable · **163** minor issues · **4,139** structurally broken · **13** reference showcases |
+| Downloadable, non-synthetic, likely importable | **1,598** of 5,738: 4,114 Zie619/Ker102 files have connections rewritten or removed upstream ([`docs/WORKFLOW_HEALTH.md`](docs/WORKFLOW_HEALTH.md)) |
 
 Full numbers are in [`catalog/stats.json`](catalog/stats.json).
 
@@ -26,19 +28,19 @@ Full numbers are in [`catalog/stats.json`](catalog/stats.json).
 
 ```text
 catalog/manifest.json      entry point: versions, counts, path templates, sources, vocabularies
-catalog/search-index.json  compact browse/filter/search record per workflow (22 MB raw · 2.6 MB gzip)
-catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 300 KB)
+catalog/search-index.json  compact browse/filter/search record per workflow (24 MB raw · 2.9 MB gzip)
+catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 370 KB)
 catalog/stats.json         aggregate statistics
 workflows/library/         canonical workflow JSON, byte-identical to upstream (redistributable sources only)
 curation/queues/           machine-ranked candidates for human review
-reports/                   analyses (e.g. other-analysis.json)
+reports/                   analyses: connection/source integrity, workflow-health index, other-analysis, graph quality, calibration
 sources/registry.yaml      where workflows come from: pinned commits, globs, license policy
 sources/manifests/         one record per upstream file (provenance, validity, hashes)
 sources/licenses/          upstream license texts
 curation/curation.json     human curation (featured / recommended / reference / experimental / archived) — edited via `npm run curate`
 schemas/                   JSON Schema for a catalog entry
 src/ scripts/ tests/       the local TypeScript pipeline
-docs/                      TAXONOMY · DISCOVERY · GRAPH · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
+docs/                      TAXONOMY · DISCOVERY · WORKFLOW_HEALTH · GRAPH · FRONTEND_DATA_CONTRACT · INGESTION · ARCHITECTURE
 web/                       static Next.js library (see web/README.md)
 ```
 
@@ -49,7 +51,8 @@ npm install
 npm run fetch-sources      # clone sources at pinned commits into workflows/raw/ (gitignored)
 npm run ingest -- --all    # discover → validate → hash
 npm run build              # deduplicate → classify → library + catalog
-npm run validate           # schema + integrity checks
+npm run validate           # schema + integrity checks (incl. re-deriving workflow health from every library file)
+npm run compare -- <ref>   # compare the current catalog with a committed one (complexity, discovery, queues, pack)
 npm test
 
 npm run web:install && npm run web:build && npm run web:serve  # static site on http://localhost:4173
@@ -69,12 +72,13 @@ npm run build
 No database, no cloud, no API keys, no LLM. The pipeline takes about a minute on the full corpus and is deterministic:
 running it twice gives byte-identical output.
 
-## Four separate judgements
+## Five separate judgements
 
 | | Question | Field | Written by |
 |---|---|---|---|
 | Classification | What is it, how does it work? | `classification` | deterministic classifier |
 | Complexity | How technically complex is it? | `classification.complexity*` | deterministic classifier |
+| Structure | Does the JSON hold together as an n8n workflow? | `workflow_health`, `importability_status` | static analysis, **never an execution test** |
 | Discovery | How promising is it to inspect first? | `discovery` | deterministic score, **not quality** |
 | Curation | Is it worth recommending? | `curation` | **humans only** |
 
@@ -116,6 +120,10 @@ Curated workflow corpus          ← Sprint 1
 Discovery index + curation       ← Sprint 2
         ↓
 Interactive web library          ← Sprint 3 (static, read-only)
+        ↓
+Visual explorer + calibration    ← Sprint 4
+        ↓
+Workflow integrity & metric truth ← Sprint 5 (health, importability, graph-derived metrics)
         ↓
 Advanced search                  (not implemented)
         ↓

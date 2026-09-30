@@ -22,14 +22,17 @@ import { deriveName, deriveDescription, EXTRACTION_VERSION } from '../../src/cor
 import { SCHEMA_VERSION, emptyCuration, type CatalogEntry } from '../../src/core/catalog.js';
 import { loadCurationFile } from '../../src/core/check.js';
 import { toShards, writeShards } from '../../src/core/shards.js';
-import { computeDiscovery, withCaution, DISCOVERY_VERSION, SIGNAL_WEIGHTS, CAUTION_PENALTIES, COMPLEXITY_BAND } from '../../src/discovery/score.js';
+import { computeDiscovery, withCaution, DISCOVERY_VERSION, SIGNAL_WEIGHTS, CAUTION_PENALTIES, COMPLEXITY_BAND, STRUCTURAL_SCORE_CAP } from '../../src/discovery/score.js';
 import { nearDuplicateGroups } from '../../src/discovery/near-duplicates.js';
 import { QUEUES, buildQueue } from '../../src/discovery/queues.js';
 import { toSearchRecord, SEARCH_INDEX_VERSION } from '../../src/discovery/search-index.js';
 import { otherAnalysis } from '../../src/discovery/other-analysis.js';
 import { buildReviewPack } from '../../src/discovery/review-pack.js';
 import { calibrationReport, curatedList } from '../../src/discovery/calibration.js';
-import { buildGraph, connectionIntegrity, MAX_INTERACTIVE_NODES, GRAPH_VERSION } from '../../src/graph/index.js';
+import { buildGraph, MAX_INTERACTIVE_NODES, GRAPH_VERSION } from '../../src/graph/index.js';
+import { resolveConnections } from '../../src/graph/connectivity.js';
+import { assessHealth, importabilityOf, nodeTypeMismatchPairs, HEALTH_VERSION, HEALTH_ORDER, IMPORTABILITY_ORDER } from '../../src/graph/health.js';
+import { connectionIntegrityReport, sourceIntegrityReport, healthIndex, type Forensics } from '../../src/discovery/integrity.js';
 
 const LIBRARY_DIR = join(ROOT, 'workflows/library');
 const CATALOG_DIR = join(ROOT, 'catalog');
@@ -74,7 +77,8 @@ const ids = new Set<string>();
 const entries: CatalogEntry[] = [];
 const rawScores = new Map<string, Partial<Record<string, number>>>();
 const libraryFiles = new Set<string>();
-const graphStats: { source: string; nodes: number; layout: string; dangling: number; byId: number; dup: number; unconnected: number }[] = [];
+const graphStats: { source: string; nodes: number; layout: string; unresolved: number; dup: number; unconnected: number }[] = [];
+const forensics = new Map<string, Forensics>();
 const t0 = Date.now();
 
 for (const [i, hash] of hashes.entries()) {
@@ -91,16 +95,23 @@ for (const [i, hash] of hashes.entries()) {
   const sidecar = src.sidecar_description ? readSidecar(join(RAW_DIR, src.id), rep.path, src.sidecar_description) : null;
   const name = deriveName(workflow, rep.path, sidecar);
   const description = deriveDescription(workflow, sidecar, name.value);
-  const { features, classification, rawCategoryScores } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic });
+  const connectivity = resolveConnections(workflow); // authoritative resolution, shared by metrics, health and graph
+  const { features, classification, rawCategoryScores } = classifyWorkflow({ workflow, name: name.value, description, synthetic: pol.synthetic, connectivity });
   rawScores.set(id, rawCategoryScores);
-  const integrity = connectionIntegrity(workflow);
+  const workflow_health = assessHealth(workflow, pol.redistributable ? 'library-file' : 'upstream-snapshot', connectivity);
+  const importability_status = importabilityOf(workflow_health);
   const discovery = computeDiscovery(features, classification, {
     name: name.value, nameOrigin: name.origin, hasDescription: !!description, synthetic: pol.synthetic, redistributable: pol.redistributable,
-    brokenConnections: integrity.dangling > 0 || integrity.byId > 0,
+    importability: importability_status, ambiguousConnections: workflow_health.metrics.ambiguous_connections > 0,
+  });
+  forensics.set(id, {
+    errorHandlerTargets: connectivity.unresolved.filter((u) => u.target?.startsWith('error-handler-')).length,
+    idKeyedSources: new Set(connectivity.unresolved.filter((u) => u.cause === 'id-reference' && connectivity.nodes.some((n) => n.id === u.source)).map((u) => u.source)).size,
+    mismatchPairs: nodeTypeMismatchPairs(workflow),
   });
   if (pol.redistributable) {
     const g = buildGraph(workflow);
-    graphStats.push({ source: `${src.id}:${pol.subset ?? ''}`, nodes: g.nodes.length, layout: g.layout, dangling: g.issues.dangling, byId: g.issues.byId, dup: g.issues.duplicateNames, unconnected: g.nodes.filter((n) => !g.edges.some((e) => e.source === n.id || e.target === n.id)).length });
+    graphStats.push({ source: `${src.id}:${pol.subset ?? ''}`, nodes: g.nodes.length, layout: g.layout, unresolved: g.issues.unresolved, dup: g.issues.duplicateNames.length, unconnected: g.nodes.filter((n) => !g.edges.some((e) => e.source === n.id || e.target === n.id)).length });
   }
 
   let library_path: string | null = null;
@@ -140,6 +151,8 @@ for (const [i, hash] of hashes.entries()) {
     integrations: features.integrations.map((x) => x.name),
     triggers: features.triggers,
     metrics: features.metrics,
+    workflow_health,
+    importability_status,
     provenance: {
       content_hash: hash,
       logic_hash: rep.logic_hash!,
@@ -197,18 +210,23 @@ writeFileSync(join(REPORT_DIR, 'curation-calibration.json'), json(calibrationRep
 {
   const t = (xs: string[]) => Object.fromEntries(Object.entries(xs.reduce<Record<string, number>>((m, x) => ((m[x] = (m[x] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
   const sizes = graphStats.map((g) => g.nodes).sort((a, b) => a - b);
-  const broken = graphStats.filter((g) => g.dangling || g.byId);
+  const broken = graphStats.filter((g) => g.unresolved);
   writeFileSync(join(REPORT_DIR, 'graph-quality.json'), json({
     graph_version: GRAPH_VERSION,
     scope: 'redistributable workflows (graphs are only rendered for these)',
     workflows: graphStats.length,
     layout: t(graphStats.map((g) => g.layout)),
     node_count: { p50: sizes[Math.floor(sizes.length * 0.5)] ?? 0, p90: sizes[Math.floor(sizes.length * 0.9)] ?? 0, p99: sizes[Math.floor(sizes.length * 0.99)] ?? 0, max: sizes[sizes.length - 1] ?? 0, above_interactive_limit: sizes.filter((n) => n > MAX_INTERACTIVE_NODES).length, interactive_limit: MAX_INTERACTIVE_NODES },
-    broken_connections: { workflows: broken.length, with_dangling_targets: graphStats.filter((g) => g.dangling).length, with_id_keyed_only: graphStats.filter((g) => g.byId).length, by_source: t(broken.map((g) => g.source)) },
+    unresolved_connections: { workflows: broken.length, by_source: t(broken.map((g) => g.source)), note: 'unresolved connections are never drawn; see reports/connection-integrity.json' },
     duplicate_node_names: graphStats.filter((g) => g.dup).length,
     fully_unconnected: { workflows: graphStats.filter((g) => g.nodes >= 2 && g.unconnected === g.nodes).length, by_source: t(graphStats.filter((g) => g.nodes >= 2 && g.unconnected === g.nodes).map((g) => g.source)) },
   }, true));
 }
+
+// structural integrity (Sprint 5)
+writeFileSync(join(REPORT_DIR, 'connection-integrity.json'), json(connectionIntegrityReport(entries), true));
+writeFileSync(join(REPORT_DIR, 'source-integrity.json'), json(sourceIntegrityReport(entries, forensics, new Map(sources.map((s) => [s.id, s.priority]))), true));
+writeFileSync(join(REPORT_DIR, 'workflow-health-index.json'), json(healthIndex(entries), true));
 
 writeFileSync(join(REPORT_DIR, 'other-analysis.json'), json({ classifier_version: CLASSIFIER_VERSION, ...otherAnalysis(entries, rawScores) }, true));
 
@@ -250,6 +268,7 @@ const stats = {
   classifier_version: CLASSIFIER_VERSION,
   discovery_version: DISCOVERY_VERSION,
   extraction_version: EXTRACTION_VERSION,
+  health_version: HEALTH_VERSION,
   totals: {
     files_discovered: allRecords.length,
     valid_workflows: valid.length,
@@ -272,6 +291,9 @@ const stats = {
   by_primary_category: cat,
   by_category_including_secondary: count(entries.flatMap((e) => [e.classification.primary_category, ...e.classification.secondary_categories])),
   by_complexity: { beginner: 0, intermediate: 0, advanced: 0, expert: 0, ...count(entries.map((e) => e.classification.complexity)) },
+  by_health: Object.fromEntries(HEALTH_ORDER.map((h) => [h, entries.filter((e) => e.workflow_health.status === h).length])),
+  by_importability: Object.fromEntries(IMPORTABILITY_ORDER.map((h) => [h, entries.filter((e) => e.importability_status === h).length])),
+  by_importability_downloadable: Object.fromEntries(IMPORTABILITY_ORDER.map((h) => [h, entries.filter((e) => e.library_path && e.importability_status === h).length])),
   by_trigger: count(entries.flatMap((e) => e.triggers)),
   by_architecture: count(entries.flatMap((e) => e.classification.architecture)),
   by_integration: count(entries.flatMap((e) => e.integrations)),
@@ -306,6 +328,7 @@ const manifest = {
   discovery_version: DISCOVERY_VERSION,
   extraction_version: EXTRACTION_VERSION,
   search_index_version: SEARCH_INDEX_VERSION,
+  health_version: HEALTH_VERSION,
   counts: {
     workflows: entries.length,
     redistributable: stats.totals.in_library,
@@ -321,7 +344,7 @@ const manifest = {
     queues: QUEUES.map((q) => `curation/queues/${q.id}.json`),
     curated: 'catalog/curated.json',
     review_pack: 'curation/review-pack.json',
-    reports: ['reports/other-analysis.json', 'reports/curation-calibration.json', 'reports/graph-quality.json'],
+    reports: ['reports/other-analysis.json', 'reports/curation-calibration.json', 'reports/graph-quality.json', 'reports/connection-integrity.json', 'reports/source-integrity.json', 'reports/workflow-health-index.json'],
   },
   sources: sources.map((s) => ({
     source_id: s.id,
@@ -344,7 +367,10 @@ const manifest = {
     discovery_signals: Object.entries(SIGNAL_WEIGHTS).map(([id, weight]) => ({ id, weight })),
     discovery_cautions: Object.entries(CAUTION_PENALTIES).map(([id, penalty]) => ({ id, penalty })),
     discovery_complexity_band: COMPLEXITY_BAND,
+    discovery_structural_score_cap: STRUCTURAL_SCORE_CAP,
     curation_status: ['featured', 'recommended', 'reference', 'experimental', 'archived'],
+    health_status: HEALTH_ORDER,
+    importability: IMPORTABILITY_ORDER,
   },
 };
 writeFileSync(join(CATALOG_DIR, 'manifest.json'), json(manifest, true));
