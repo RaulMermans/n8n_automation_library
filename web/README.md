@@ -11,6 +11,8 @@ npm run web:serve       # serve web/out/ on http://localhost:4173 (any static ho
 npm run web:test
 ```
 
+**GitHub Pages:** `.github/workflows/pages.yml` builds and deploys on every push to `main` that touches the site or its data (or manually via *Run workflow*). One-time setup: Settings → Pages → Source: **GitHub Actions**. The site is served at `https://<owner>.github.io/<repo>/`.
+
 `web/out/` can be uploaded as-is to any static host (GitHub Pages, Netlify, S3, nginx). For a sub-path deployment set
 `NEXT_PUBLIC_BASE_PATH=/repo-name` at build time. Serve `.json` with gzip or brotli; most hosts do this automatically.
 
