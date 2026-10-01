@@ -27,7 +27,11 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: web/package-lock.json
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
+      # the site imports pipeline types from ../src, whose modules resolve root dependencies (yaml, picomatch)
+      - run: npm ci
       - run: npm ci --prefix web
       - name: Build static site (project-site sub-path)
         run: npm --prefix web run build
