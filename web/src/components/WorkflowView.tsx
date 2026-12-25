@@ -8,7 +8,7 @@ import { useAsync } from '@/lib/use-async';
 import { duplicateSourceUrl } from '@/lib/json-actions';
 import { ARCH_LABEL, CAUTION_LABEL, SIGNAL_LABEL, SOURCE_LABEL, TRIGGER_LABEL, displayName, humanize, recordNo } from '@/lib/labels';
 import type { CatalogEntry, Manifest } from '@/lib/types';
-import { ArchChip, AvailabilityBadge, CategoryTag, CautionChip, ComplexityMeter, SignalChip, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
+import { ArchChip, AvailabilityBadge, CategoryTag, CautionChip, ComplexityMeter, SignalChip, StructureBadge, SyntheticBadge } from './Chips';
 import { Signature } from './Signature';
 import { JsonPanel } from './JsonPanel';
 import { StructureHealth } from './StructureHealth';
@@ -79,7 +79,7 @@ function Detail({ entry: e, manifest, view, setView }: { entry: CatalogEntry; ma
   const title = displayName({ name: e.name, integrations: e.integrations, discovery_cautions: d.cautions });
 
   return (
-    <article className="container detail" aria-labelledby="wf-title" style={hueStyle(c.primary_category)}>
+    <article className="container detail" aria-labelledby="wf-title">
       <nav className="crumbs" aria-label="Breadcrumb">
         <Link href="/library/">Archive</Link><span aria-hidden="true">/</span>
         <Link href={libraryHref({ category: [c.primary_category] })}>{labels[c.primary_category] ?? humanize(c.primary_category)}</Link>

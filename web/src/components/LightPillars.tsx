@@ -1,11 +1,10 @@
 'use client';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { categoryHue } from '@/lib/labels';
 import { libraryHref } from '@/lib/url-state';
 
 export interface Sector { id: string; label: string; n: number }
-interface Pillar extends Sector { x: number; z: number; h: number; hue: number; seed: number }
+interface Pillar extends Sector { x: number; z: number; h: number; seed: number }
 interface Box { i: number; x: number; top: number; base: number; w: number }
 
 /** Floor positions [x, z], tallest pillars first: x / z is evenly spread, so beams do not stack up on screen. */
@@ -51,7 +50,7 @@ export function LightPillars({ sectors }: { sectors: Sector[] }) {
     if (!canvas || !g || !sectors.length || typeof IntersectionObserver === 'undefined') return;
     const max = Math.max(...sectors.map((s) => s.n));
     const pillars: Pillar[] = [...sectors].sort((a, b) => b.n - a.n).slice(0, SPOTS.length).map((s, i) => ({
-      ...s, x: SPOTS[i][0], z: SPOTS[i][1], h: 0.3 + 4.7 * (s.n / max) ** 0.75, hue: categoryHue(s.id), seed: (i * 0.618) % 1,
+      ...s, x: SPOTS[i][0], z: SPOTS[i][1], h: 0.3 + 4.7 * (s.n / max) ** 0.75, seed: (i * 0.618) % 1,
     }));
     const order = pillars.map((_, i) => i).sort((a, b) => pillars[b].z - pillars[a].z);
     const sprites = new Map<string, { beam: HTMLCanvasElement; haze: HTMLCanvasElement; core: HTMLCanvasElement }>();
@@ -77,7 +76,7 @@ export function LightPillars({ sectors }: { sectors: Sector[] }) {
       if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
       const day = document.documentElement.dataset.theme === 'day';
       const t = still.matches ? 9 : (now - start) / 1000;
-      sway += (pointer.current - sway) * (still.matches ? 0 : 0.05);
+      sway += (pointer.current - sway) * (0.05);
       const f = Math.min(W * 0.72, H * 1.25), horizon = H * 0.56, cx = W * 0.47, eye = 1.55;
       const px = (x: number, z: number) => cx + ((x - sway * (1 + 6 / z) * 0.35) * f) / z;
       const py = (z: number) => horizon + (eye * f) / z;
@@ -91,19 +90,19 @@ export function LightPillars({ sectors }: { sectors: Sector[] }) {
         g.strokeStyle = day ? `rgba(40,70,120,${a})` : `rgba(110,170,255,${a})`;
         g.beginPath(); g.moveTo(px(x1, z1), py(z1)); g.lineTo(px(x2, z2), py(z2)); g.stroke();
       };
-      const near = 2.6, crawl = still.matches ? 0 : (t * 0.25) % 1;
+      const near = 2.6, crawl = 0;
       for (let z = near + 1 - crawl; z < 20; z += 1) line(-16, z, 16, z, Math.max(0, 0.34 - z * 0.016));
       for (let x = -16; x <= 16; x += 1) { line(x, near, x, 9, 0.17); line(x, 9, x, 20, 0.07); }
 
       g.globalCompositeOperation = day ? 'multiply' : 'lighter';
       const next: Box[] = [];
       for (const i of order) {
-        const p = pillars[i], s = spriteFor(p.hue, day), k = f / p.z;
+        const p = pillars[i], hue = active.current === i ? 54 : 208, s = spriteFor(hue, day), k = f / p.z;
         const grow = 1 - Math.pow(1 - Math.min(1, Math.max(0, (t - 0.1 - i * 0.045) / 1.3)), 4);
         if (grow <= 0) continue;
         const x = px(p.x, p.z), y = py(p.z), tall = p.h * k * grow, w = 0.3 * k, top = y - tall;
-        const lit = active.current === i ? 1 : active.current >= 0 ? 0.45 : 0.85;
-        const pulse = 0.93 + 0.07 * Math.sin(t * 1.1 + p.seed * 9);
+        const lit = active.current === i ? 1 : active.current >= 0 ? 0.4 : 0.35 + 0.4 * (p.n / max) ** 0.5;
+        const pulse = 0.96 + 0.04 * Math.sin(t * 1.1 + p.seed * 9);
         const put = (sprite: HTMLCanvasElement, wide: number, y0: number, y1: number, a: number) => { g.globalAlpha = Math.min(1, a * lit * pulse); g.drawImage(sprite, x - wide / 2, y0, wide, y1 - y0); };
         put(s.haze, w * 5.5, y - tall * 1.25 - H * 0.2, y, 0.38);           // glow in the air
         put(s.haze, w * 1.1, y - tall - H * 0.55, y, 0.42);                 // the beam carries on into the dark
@@ -112,27 +111,15 @@ export function LightPillars({ sectors }: { sectors: Sector[] }) {
         // pool of light and rings on the floor
         g.save(); g.translate(x, y); g.scale(1, 0.24);
         const pool = g.createRadialGradient(0, 0, 0, 0, 0, w * 3.6);
-        pool.addColorStop(0, `hsl(${p.hue} 100% ${day ? 60 : 62}% / .6)`); pool.addColorStop(1, `hsl(${p.hue} 100% 60% / 0)`);
+        pool.addColorStop(0, `hsl(${hue} 100% ${day ? 60 : 62}% / .6)`); pool.addColorStop(1, `hsl(${hue} 100% 60% / 0)`);
         g.globalAlpha = lit * grow; g.fillStyle = pool; g.fillRect(-w * 3.6, -w * 3.6, w * 7.2, w * 7.2);
-        g.strokeStyle = `hsl(${p.hue} 100% ${day ? 38 : 72}% / .75)`; g.lineWidth = 1.4;
-        g.beginPath(); g.arc(0, 0, w * 1.05, 0, 7); g.stroke();
-        g.globalAlpha *= 0.4; g.beginPath(); g.arc(0, 0, w * 1.6, 0, 7); g.stroke();
         g.restore();
         // reflection
         g.save(); g.translate(0, y); g.scale(1, -1);
         g.globalAlpha = 0.24 * lit; g.drawImage(s.haze, x - w, -0, w * 2, Math.min(tall * 0.45, H * 0.3)); g.restore();
         // cap: marks the measured height
-        g.globalAlpha = lit * grow; g.fillStyle = `hsl(${p.hue} 100% ${day ? 34 : 86}%)`;
+        g.globalAlpha = lit * grow; g.fillStyle = `hsl(${hue} 100% ${day ? 34 : 86}%)`;
         g.beginPath(); g.ellipse(x, top, w * 0.34, Math.max(1.2, w * 0.09), 0, 0, 7); g.fill();
-        put(s.beam, w * 2.4, top - w * 0.12, top + w * 0.12, 0.8);
-        g.fillStyle = `hsl(${p.hue} 100% ${day ? 34 : 86}%)`;
-        // records rising through the beam
-        for (let r = 0; r < 5; r++) {
-          const u = (p.seed + r / 5 + t * (0.05 + 0.03 * ((p.seed * 7 + r) % 1))) % 1;
-          g.globalAlpha = lit * grow * Math.sin(u * Math.PI) * 0.9;
-          const side = ((r * 37 + i * 13) % 10) / 10 - 0.5;
-          g.fillRect(x + side * w * 1.5 - w * 0.11, y - tall * u, w * 0.22, Math.max(1.5, w * 0.07));
-        }
         next.push({ i, x, top, base: y, w });
       }
       boxes.current = next.reverse(); // nearest first, for pointing

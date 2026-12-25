@@ -1,10 +1,8 @@
-import type { CSSProperties, ReactNode } from 'react';
-import { ARCH_LABEL, CAUTION_LABEL, COMPLEXITY_LABEL, COMPLEXITY_STEP, SIGNAL_LABEL, categoryHue, categoryIsNeutral, humanize, IMPORTABILITY_LABEL } from '@/lib/labels';
-
-export const hueStyle = (category: string) => ({ '--hue': categoryHue(category) }) as CSSProperties;
+import type { ReactNode } from 'react';
+import { ARCH_LABEL, CAUTION_LABEL, COMPLEXITY_LABEL, COMPLEXITY_STEP, SIGNAL_LABEL, humanize, IMPORTABILITY_LABEL } from '@/lib/labels';
 
 export function CategoryTag({ id, label }: { id: string; label?: string }) {
-  return <span className={`cat${categoryIsNeutral(id) ? ' cat--neutral' : ''}`} style={hueStyle(id)}>{label ?? humanize(id)}</span>;
+  return <span className="cat">{label ?? humanize(id)}</span>;
 }
 
 export function ComplexityMeter({ level, score }: { level: string; score?: number }) {

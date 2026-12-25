@@ -1,27 +1,23 @@
 import Link from 'next/link';
 import type { QueueFile, SearchRecord } from '@/lib/types';
 import { CARD_ARCH, SIGNAL_LABEL, displayName, recordNo } from '@/lib/labels';
-import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
-import { categoryIsNeutral } from '@/lib/labels';
-import { Signature } from './Signature';
+import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, StructureBadge, SyntheticBadge } from './Chips';
 
 export const workflowHref = (id: string) => `/workflow/?id=${id}`;
 
-const RecordNo = ({ id }: { id: string }) => <span className="record-no"><span className="visually-hidden">Record </span>{recordNo(id)}<Signature id={id} /></span>;
-
-const cardClass = (category: string) => `card${categoryIsNeutral(category) ? ' card--neutral' : ''}`;
+const RecordNo = ({ id }: { id: string }) => <span className="record-no"><span className="visually-hidden">Record </span>{recordNo(id)}</span>;
 
 /**
  * Answers, at a glance: what does it do (name + description) · how complex · what does it connect ·
  * why is it interesting (architecture + top discovery signal).
  */
 export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLabel?: string }) {
-  const arch = CARD_ARCH.filter((a) => r.architecture.includes(a)).slice(0, 3);
+  const arch = CARD_ARCH.filter((a) => r.architecture.includes(a)).slice(0, 2);
   const integrations = r.integrations.filter((i) => i !== 'HTTP/API');
   const shown = integrations.slice(0, 4);
   const why = r.discovery_signals.find((s) => !['documented', 'described', 'multi-integration'].includes(s));
   return (
-    <article className={cardClass(r.primary_category)} style={hueStyle(r.primary_category)} aria-labelledby={`t-${r.id}`}>
+    <article className="card" aria-labelledby={`t-${r.id}`}>
       <div className="card__top">
         <CategoryTag id={r.primary_category} label={categoryLabel} />
         <RecordNo id={r.id} />
@@ -58,9 +54,9 @@ type Candidate = QueueFile['candidates'][number];
 
 /** Compact card for queue previews (queue files carry no description/integrations). */
 export function CandidateCard({ c, categoryLabel }: { c: Candidate; categoryLabel?: string }) {
-  const top = c.signals.filter((s) => !['documented', 'described'].includes(s)).slice(0, 3);
+  const top = c.signals.filter((s) => !['documented', 'described'].includes(s)).slice(0, 2);
   return (
-    <article className={cardClass(c.primary_category)} style={hueStyle(c.primary_category)} aria-labelledby={`q-${c.id}`}>
+    <article className="card" aria-labelledby={`q-${c.id}`}>
       <div className="card__top">
         <CategoryTag id={c.primary_category} label={categoryLabel} />
         <RecordNo id={c.id} />
@@ -83,7 +79,7 @@ export { ArchChip };
 export function CuratedCard({ w, categoryLabel }: { w: import('@/lib/types').CuratedWorkflow; categoryLabel?: string }) {
   const featured = w.curation.featured || w.curation.status === 'featured';
   return (
-    <article className={`${cardClass(w.primary_category)}${featured ? ' card--featured' : ''}`} style={hueStyle(w.primary_category)} aria-labelledby={`c-${w.id}`}>
+    <article className={`card${featured ? ' card--featured' : ''}`} aria-labelledby={`c-${w.id}`}>
       <div className="card__top">
         <span className="curator-label">{featured ? 'Featured by a curator' : `${w.curation.status ?? 'Rated'} by a curator`}</span>
         <CategoryTag id={w.primary_category} label={categoryLabel} />

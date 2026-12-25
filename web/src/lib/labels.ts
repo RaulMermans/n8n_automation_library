@@ -43,16 +43,6 @@ export const CAUTION_LABEL: Record<string, { label: string; hint: string }> = {
 export const COMPLEXITY_LABEL: Record<string, string> = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced', expert: 'Expert' };
 export const COMPLEXITY_STEP: Record<string, number> = { beginner: 1, intermediate: 2, advanced: 3, expert: 4 };
 
-/** Muted hue per category for the card spine (presentation only). */
-const CATEGORY_HUE: Record<string, number> = {
-  'ai-agents': 262, 'content-media': 322, 'communication': 186, 'other': 214, 'scraping-extraction': 334,
-  'data-analytics': 196, 'documents-files': 54, 'monitoring-alerts': 290, 'productivity': 172, 'sales-lead-generation': 240,
-  'rag-knowledge': 308, 'social-media': 204, 'engineering': 54, 'crm': 276, 'finance': 226,
-  'ecommerce': 180, 'research': 328, 'devops': 54, 'marketing': 250, 'operations': 300,
-  'customer-support': 192,
-};
-export const categoryHue = (id: string) => CATEGORY_HUE[id] ?? 0;
-export const categoryIsNeutral = (id: string) => id === 'other';
 
 export const humanize = (id: string) => id.replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 

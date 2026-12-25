@@ -9,7 +9,6 @@ import { libraryHref } from '@/lib/url-state';
 import type { Filters } from '@/lib/search';
 import { CandidateCard, CuratedCard } from './WorkflowCard';
 import { ErrorState, LoadingGrid } from './States';
-import { hueStyle } from './Chips';
 import { LightPillars } from './LightPillars';
 import { SOURCE_LABEL } from '@/lib/labels';
 
@@ -82,7 +81,7 @@ export function HomeView() {
             <ul className="rack">
               {sectors.map((c) => (
                 <li key={c.id}>
-                  <Link className="drawer" href={libraryHref({ category: [c.id] })} style={{ ...hueStyle(c.id), '--full': Math.max(0.015, c.n / largest) } as CSSProperties}>
+                  <Link className="drawer" href={libraryHref({ category: [c.id] })} style={{ '--full': Math.max(0.015, c.n / largest) } as CSSProperties}>
                     <span className="drawer__label">{c.label}</span>
                     <span className="drawer__count">{c.n.toLocaleString('en')}<span className="visually-hidden"> workflows</span></span>
                   </Link>
