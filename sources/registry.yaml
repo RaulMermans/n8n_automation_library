@@ -127,6 +127,76 @@ sources:
         does not clearly cover the workflow files. Cataloged with provenance and n8n.io links; not copied
         into workflows/library/.
 
+  - id: easybits
+    kind: git
+    repository: felix-sattler-easybits/n8n-workflows
+    url: https://github.com/felix-sattler-easybits/n8n-workflows
+    commit: 32cde47b2fa971b33f96b83b51f1ab0bcee1c961
+    enabled: true
+    priority: 50
+    include: ["**/*.json"]
+    exclude: []
+    license:
+      spdx: MIT
+      file: sources/licenses/easybits.LICENSE
+      status: declared
+      redistribute: true
+      notes: MIT (Copyright (c) 2026 felix-sattler-easybits). Published by the workflows' own author.
+
+  - id: yuricrystal
+    kind: git
+    repository: YuriCrystal/n8n-marketing-flows
+    url: https://github.com/YuriCrystal/n8n-marketing-flows
+    commit: 46c8e2535430ebe1e9bb4d8b6b335465c4702ffb
+    enabled: true
+    priority: 51
+    include: ["templates/**/*.json"]
+    exclude: []
+    license:
+      spdx: MIT
+      file: sources/licenses/yuricrystal.LICENSE
+      status: declared
+      redistribute: true
+      notes: >-
+        MIT (Copyright (c) 2026 Yuri (@yuri.learns)). CREDITS.md states the templates are original to the project.
+
+  - id: infranodus
+    kind: git
+    repository: infranodus/n8n-infranodus-workflow-templates
+    url: https://github.com/infranodus/n8n-infranodus-workflow-templates
+    commit: 87b5b3529e726eab2ea5c12bcedaab984552ad3b
+    enabled: true
+    priority: 52
+    include: ["**/*.json"]
+    exclude: []
+    upstream_category_segment: 0
+    license:
+      spdx: MIT
+      file: sources/licenses/infranodus.LICENSE
+      status: declared
+      redistribute: true
+      notes: MIT (Copyright (c) 2025 InfraNodus SAS). README confirms all workflows are MIT; published by their own author.
+
+  - id: zengfr
+    kind: git
+    repository: zengfr/n8n-workflow-all-templates
+    url: https://github.com/zengfr/n8n-workflow-all-templates
+    commit: cb9c2ba36a9d1b850e71e1165b1df50af0713d7b
+    enabled: true
+    priority: 60
+    include: ["n8n-workflow-all-templates/**/*.json"]
+    exclude: []
+    n8n_template_id_pattern: "/(\\d+)_[^/]*$"
+    license:
+      spdx: Apache-2.0
+      file: sources/licenses/zengfr.LICENSE
+      status: unclear
+      redistribute: false
+      notes: >-
+        Mirror of the public n8n.io template gallery. The repository is Apache-2.0, but the templates belong to their
+        n8n.io creators, so the grant does not clearly cover them. Cataloged with n8n.io links; not copied into
+        workflows/library/.
+
   # Example manual dump (disabled). Copy, rename, enable, then:
   #   npm run ingest -- --source ./my-dump --source-id my-dump
   - id: example-local-dump

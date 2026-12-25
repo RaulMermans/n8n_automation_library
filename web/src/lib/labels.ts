@@ -54,8 +54,23 @@ export const categoryIsNeutral = (id: string) => id === 'other';
 
 export const humanize = (id: string) => id.replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 
+/**
+ * Many upstream exports are called "Manualtrigger Workflow" and the like. For those, describe the workflow by the apps it
+ * uses; the original name stays available on the record page.
+ */
+export function displayName(w: { name: string; integrations?: string[]; discovery_cautions?: string[] }): string {
+  if (!w.discovery_cautions?.includes('generic-name')) return w.name;
+  const apps = (w.integrations ?? []).filter((i) => i !== 'HTTP/API');
+  if (!apps.length) return w.name;
+  return `Untitled: ${apps.slice(0, 3).join(' + ')}${apps.length > 3 ? ` + ${apps.length - 3} more` : ''}`;
+}
+
+/** Short archive reference, e.g. wf_000dccdd290ff8ea → 000D-CCDD */
+export const recordNo = (id: string) => `${id.slice(3, 7)}-${id.slice(7, 11)}`.toUpperCase();
+
 export const SOURCE_LABEL: Record<string, string> = {
   zie619: 'Zie619 / n8n-workflows', enescingoz: 'enescingoz / awesome-n8n-templates', ker102: 'Ker102 / n8n-workflows-36k', scrapernode: 'ScraperNode / awesome-n8n-templates',
+  easybits: 'easybits / n8n-workflows', yuricrystal: 'YuriCrystal / n8n-marketing-flows', infranodus: 'InfraNodus / workflow-templates', zengfr: 'zengfr / n8n-workflow-all-templates',
 };
 
 /** Static structural importability (docs/WORKFLOW_HEALTH.md). Never an execution guarantee. */

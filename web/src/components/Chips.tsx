@@ -46,8 +46,8 @@ export function CautionChip({ id }: { id: string }) {
 
 export function AvailabilityBadge({ redistributable }: { redistributable: boolean }) {
   return redistributable
-    ? <span className="badge badge--download" title="Workflow JSON can be viewed, copied and downloaded here">JSON</span>
-    : <span className="badge badge--upstream" title="Available from its original source (licence does not clearly allow redistribution)">Source link</span>;
+    ? <span className="badge badge--download" title="Workflow JSON can be viewed, copied and downloaded here">Download</span>
+    : <span className="badge badge--upstream" title="Available from its original source (licence does not clearly allow redistribution)">Link to source</span>;
 }
 
 /** Small structural indicator; renders nothing for likely-importable (healthy cards stay uncluttered). */

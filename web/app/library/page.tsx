@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { LibraryView } from '@/components/LibraryView';
 import { LoadingGrid } from '@/components/States';
 
-export const metadata: Metadata = { title: 'Library' };
+export const metadata: Metadata = { title: 'Archive' };
 
 export default function LibraryPage() {
   return (

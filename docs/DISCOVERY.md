@@ -76,18 +76,26 @@ Every point of the score is explained by the published labels; `npm run validate
 
 ## Near-duplicates
 
-Workflows with the same `logic_hash` (same executable logic; differ only in export metadata, positions, sticky notes or
-name) form a group `nd_<first 12 hex of logic_hash>`. **They are never merged.** Every member records
+Two workflows belong to the same group when either
+
+* they have the same `logic_hash` (same executable logic; differ only in export metadata, positions, sticky notes or name), or
+* they are **structural copies** (`src/discovery/fingerprint.ts`): exactly the same set of node types, and at least 90 %
+  (Jaccard) of the words in their node parameters in common, with at least 8 such words. Node names, connections, versions
+  and upstream-injected `error-handler-*` nodes are ignored, so copies damaged by an upstream collection are recognised.
+
+Groups are the transitive closure of both rules, named `nd_<first 12 hex of the group's lowest logic_hash>`.
+**They are never merged.** Every member records
 `near_duplicate = { group_id, count, representative_id, is_representative, variant_ids }`.
 
 Representative selection (first difference wins):
 
 1. non-synthetic before synthetic
-2. redistributable before catalog-only
-3. richer metadata: +1 description, +1 sticky notes, +1 name not derived from the file path
-4. clearer name: without the `generic-name` caution
-5. stronger architecture: more discovery signals, then higher discovery score
-6. lower id
+2. intact structure before minor issues before structurally broken
+3. redistributable before catalog-only
+4. richer metadata: +1 description, +1 sticky notes, +1 name not derived from the file path
+5. clearer name: without the `generic-name` caution
+6. stronger architecture: more discovery signals, then higher discovery score
+7. lower id
 
 Non-representatives receive the `near-duplicate` caution and are excluded from review queues. They stay fully
 browsable, and the representative's record lists them in `variant_ids`.

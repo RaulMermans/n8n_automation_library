@@ -45,6 +45,18 @@ describe('filters', () => {
     expect(q({ synthetic: 'only' })).toEqual(['4']);
     expect(q({ synthetic: 'show' })).toContain('4');
   });
+  it('a group whose representative is filtered out is shown by a matching copy, once', () => {
+    expect(q({ downloadable: true })).toEqual(['5', '1', '2', '6']);
+    expect(q({ category: ['rag-knowledge'] })).toEqual(['3']);
+    expect(facetCounts(P, DEFAULT_FILTERS).category.get('rag-knowledge')).toBe(1);
+    expect(facetCounts(P, { ...DEFAULT_FILTERS, variants: true }).category.get('rag-knowledge')).toBe(2);
+  });
+  it('a group is filed under its representative only, so category counts match the results', () => {
+    const moved = prepare(RECORDS.map((r) => (r.id.endsWith('5') ? { ...r, primary_category: 'finance' } : r)));
+    const f = { ...DEFAULT_FILTERS, category: ['finance'] };
+    expect(runQuery(moved, f).results.map((r) => r.id.slice(-1))).toEqual(['6']);
+    expect(facetCounts(moved, f).category.get('finance')).toBe(1);
+  });
   it('variants toggle reveals non-representatives', () => expect(q({ variants: true })).toContain('5'));
   it('source and curated', () => {
     expect(q({ source: ['scrapernode'] })).toEqual(['3']);

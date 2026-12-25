@@ -139,9 +139,10 @@ the matching `manifest.sources` item's `file_url_template.replace('{path}', path
 ## 6. Near-duplicate variants
 
 * The index marks `near_duplicate_group_id`, `near_duplicate_count` (0 = none) and `near_duplicate_representative`.
-* List views should show representatives only by default, with an "N variants" badge.
+* List views should show one record per group by default. When a filter such as "downloadable" excludes the
+  representative, show the best matching copy instead, so the group does not vanish.
 * Detail page: `entry.near_duplicate.variant_ids` lists the other members. Each resolves like any other id (step 2).
-  Variants share logic but may differ in name, source, licence or synthetic status.
+  Variants share logic (or nodes and settings) but may differ in structure, name, source, licence or synthetic status.
 
 ## Guarantees
 

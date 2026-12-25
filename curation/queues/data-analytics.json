@@ -6,8 +6,8 @@
   "eligibility": "near-duplicate representatives or singletons; not already curated; discovery score > 0; importability not structurally-broken or reference-showcase",
   "ordering": "discovery score desc, complexity score desc, id asc",
   "limit": 150,
-  "eligible_total": 1428,
-  "suppressed_near_duplicates": 518,
+  "eligible_total": 1858,
+  "suppressed_near_duplicates": 1662,
   "candidates": [
     {
       "rank": 1,
@@ -35,7 +35,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -65,7 +65,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -95,7 +95,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -124,7 +124,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -153,7 +153,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -182,7 +182,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -210,7 +210,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -240,7 +240,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -268,7 +268,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -297,13 +297,41 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
       "rank": 11,
+      "id": "wf_2cc6a5d33fab1306",
+      "name": "Second Brain - Link Library",
+      "discovery_score": 63,
+      "primary_category": "rag-knowledge",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "rag-system",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "research-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 12,
       "id": "wf_e1380b5df5e486c1",
       "name": "AI-Powered Lead Aggregation, Enrichment, and Intelligent Agent Routing System",
       "discovery_score": 63,
@@ -326,13 +354,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "wf_49614438e31c2333",
       "name": "Extract insights & analyse YouTube comments via AI Agent chat",
       "discovery_score": 63,
@@ -353,40 +381,10 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 3,
+      "near_duplicate_count": 5,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
-    },
-    {
-      "rank": 13,
-      "id": "wf_eacc6475a053ca56",
-      "name": "Extract insights & analyse YouTube comments via AI agent chat",
-      "discovery_score": 63,
-      "primary_category": "content-media",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "database-backed",
-        "advanced-api-orchestration",
-        "content-pipeline",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
     },
     {
       "rank": 14,
@@ -411,7 +409,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -439,13 +437,41 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
       "rank": 16,
+      "id": "wf_8de152c196b93e25",
+      "name": "KPI Anomaly Watchdog",
+      "discovery_score": 61,
+      "primary_category": "data-analytics",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "error-handling",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 2,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 17,
       "id": "wf_e35e6ae0daf1ba3a",
       "name": "AI Sales Chatbot: RAG, Lead Capture, Scoring, CRM and DB Sync, and Slack Alerts",
       "discovery_score": 61,
@@ -472,7 +498,7 @@
       "redistributable": false
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "wf_fa4d3ae7cc5a4818",
       "name": "AI Ransomware Early Warning System",
       "discovery_score": 61,
@@ -494,13 +520,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "wf_54b8cda4ca3da203",
       "name": "Analyze high-priority tenders from Airtable to Slack for Go/No-Go approval",
       "discovery_score": 61,
@@ -522,13 +548,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "wf_b9bfb8d10478aa74",
       "name": "Automate business partner outreach with Google Maps, GPT-4 & WhatsApp",
       "discovery_score": 60,
@@ -550,13 +576,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "wf_c2181abda918ebbd",
       "name": "Predictive AI Ops Incident Prevention and Autonomous Remediation System",
       "discovery_score": 60,
@@ -578,13 +604,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "wf_7b60dd7c5ab21ae7",
       "name": "Advanced multi-source AI research with Bright Data, OpenAI, Redis",
       "discovery_score": 60,
@@ -606,13 +632,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "wf_3801dc12247f99e5",
       "name": "Supabase db sync batch workflow",
       "discovery_score": 59,
@@ -631,13 +657,13 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 2,
+      "near_duplicate_count": 7,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "wf_fc4c15be130eb005",
       "name": "Smart Customer Retention & Win-Back GPT-4o System",
       "discovery_score": 58,
@@ -658,13 +684,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "wf_f6cae2478f549f29",
       "name": "Monitor and Analyze Facebook Comment Sentiment with GPT-4, Slack, Sheets, and Outlook Reports",
       "discovery_score": 58,
@@ -692,7 +718,7 @@
       "redistributable": false
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "wf_dabb8426b29078ce",
       "name": "AI agent to chat with Snowflake database",
       "discovery_score": 58,
@@ -714,13 +740,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "wf_99845b7e4f41b5bf",
       "name": "Vector Store",
       "discovery_score": 58,
@@ -741,35 +767,10 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
-    },
-    {
-      "rank": 27,
-      "id": "wf_fb5cd810b48e293a",
-      "name": "Backup http aggregate workflow trigger",
-      "discovery_score": 57,
-      "primary_category": "ai-agents",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "error-handling",
-        "documented"
-      ],
-      "cautions": [],
-      "importability": "likely-importable",
-      "near_duplicate_count": 2,
-      "source_id": "ker102",
-      "synthetic": false,
-      "redistributable": true
     },
     {
       "rank": 28,
@@ -793,41 +794,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
       "rank": 29,
-      "id": "wf_310acfaae79f9632",
-      "name": "Automated stock analysis reports with technical & news sentiment using GPT-4o",
-      "discovery_score": 56,
-      "primary_category": "ai-agents",
-      "complexity": "expert",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "multimodal",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 30,
       "id": "wf_7690d2f30f70c650",
       "name": "Data sync form to airtable workflow",
       "discovery_score": 56,
@@ -846,13 +819,13 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 2,
+      "near_duplicate_count": 6,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "wf_315424fb5918ae45",
       "name": "Real-Time Fleet Telemetry Intelligence and Dispatch Automation",
       "discovery_score": 56,
@@ -873,13 +846,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "wf_543138eaf935fb05",
       "name": "Error monitor: AI-powered resolution [Context7, Supabase]",
       "discovery_score": 56,
@@ -900,13 +873,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "wf_41103418ba8fff8a",
       "name": "Automated Content Page Generator with AI, Tavily Research, and Supabase Storage",
       "discovery_score": 56,
@@ -928,8 +901,35 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 33,
+      "id": "wf_daf9e737f8633fdb",
+      "name": "AI-Assisted Legal Reporting (Attorney-Client Privilege Protected)",
+      "discovery_score": 55,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
       "synthetic": false,
       "redistributable": false
     },
@@ -955,7 +955,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -983,7 +983,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
@@ -1006,39 +1006,13 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 4,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
       "rank": 37,
-      "id": "wf_d6679c25ec1f9576",
-      "name": "RAG Workflow For Stock Earnings Report Analysis",
-      "discovery_score": 55,
-      "primary_category": "rag-knowledge",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "rag-system",
-        "tool-calling",
-        "multi-stage",
-        "integration-rich",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 38,
       "id": "wf_1da649f79dad06ef",
       "name": "Conversational Interviews with AI Agents and n8n Forms",
       "discovery_score": 55,
@@ -1056,37 +1030,13 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 3,
+      "near_duplicate_count": 9,
       "source_id": "enescingoz",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 39,
-      "id": "wf_cecba2d733441f56",
-      "name": "Form data to redis ai agent",
-      "discovery_score": 55,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "human-in-the-loop",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "database-backed",
-        "documented"
-      ],
-      "cautions": [],
-      "importability": "likely-importable",
-      "near_duplicate_count": 5,
-      "source_id": "ker102",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 40,
+      "rank": 38,
       "id": "wf_c5152d14a697cef3",
       "name": "Peliqan AI Agent with RAG and Text to SQL on all business data",
       "discovery_score": 55,
@@ -1107,13 +1057,40 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 41,
+      "rank": 39,
+      "id": "wf_95a3ed9702c8c16f",
+      "name": "Automated Website Security Audit & Vulnerability Report System",
+      "discovery_score": 54,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 40,
       "id": "wf_3c9bf3505b119e3e",
       "name": "Online Marketing Weekly Report",
       "discovery_score": 54,
@@ -1134,13 +1111,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "wf_ef7d321593b7ddaa",
       "name": "Research topics using AI agents with web search, verification, and report generation",
       "discovery_score": 54,
@@ -1161,13 +1138,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "wf_7f2345e4e456ea58",
       "name": "Smart Event Follow-Up & Networking Assistant",
       "discovery_score": 54,
@@ -1188,13 +1165,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "wf_eb2f16a43fa3189f",
       "name": "GPT 4.1-mini-SaaS for Unified User, Support & Billing Management",
       "discovery_score": 54,
@@ -1214,13 +1191,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "wf_527bafd2403ad35c",
       "name": "AI-Driven Feedback Classification and Reporting from Monday.com and Jira to Outlook",
       "discovery_score": 54,
@@ -1241,13 +1218,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "wf_4e0cf52e318fcf87",
       "name": "Weekly financial markets report: Generate with Gemini AI for Telegram & Discord",
       "discovery_score": 53,
@@ -1268,13 +1245,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "wf_ae4ea3bb82c8fd77",
       "name": "AI-Powered Peer Review Assignment System with Automated Rubric Generation",
       "discovery_score": 53,
@@ -1295,13 +1272,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "wf_983b2bba21b34ee9",
       "name": "CFO forecasting Agent",
       "discovery_score": 53,
@@ -1321,8 +1298,34 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 48,
+      "id": "wf_66b8ec92e839645b",
+      "name": "AI carbon supervisor agent for ESG monitoring and strategy execution",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 2,
+      "source_id": "zengfr",
       "synthetic": false,
       "redistributable": false
     },
@@ -1348,13 +1351,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
       "rank": 50,
+      "id": "wf_735ee6c344dbcffc",
+      "name": "AI carbon supervisor agent for ESG monitoring and strategy execution",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 2,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 51,
       "id": "wf_0acfd06e20d8e9bf",
       "name": "Real-Time Oil Price Crisis Detection and Smart Alert System via Qwq-32b",
       "discovery_score": 52,
@@ -1381,7 +1410,33 @@
       "redistributable": false
     },
     {
-      "rank": 51,
+      "rank": 52,
+      "id": "wf_2b69bf385e94e115",
+      "name": "AI-powered energy governance with renewable forecasting and policy compliance",
+      "discovery_score": 52,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "research-pipeline",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 53,
       "id": "wf_7c6dcbe4c16dc349",
       "name": "Automate inventory replenishment with AI demand forecasting and Mistral",
       "discovery_score": 52,
@@ -1408,7 +1463,7 @@
       "redistributable": false
     },
     {
-      "rank": 52,
+      "rank": 54,
       "id": "wf_6ed6deb2bd766878",
       "name": "Automated US stock portfolio analysis with Telegram, Perplexity AI & PDF reports",
       "discovery_score": 51,
@@ -1429,13 +1484,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 53,
+      "rank": 55,
       "id": "wf_b25c8c83b2bc208e",
       "name": "Extract & analyze competitor reviews with Firecrawl & GPT-4o mini for intelligence reports",
       "discovery_score": 51,
@@ -1456,13 +1511,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 54,
+      "rank": 56,
       "id": "wf_dcc4893ddd05c7c7",
       "name": "E-commerce Intelligence & Automated Customer Engagement Platform",
       "discovery_score": 51,
@@ -1482,13 +1537,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 55,
+      "rank": 57,
       "id": "wf_9fecfe601795c3c6",
       "name": "AI Construction Delay Predictor",
       "discovery_score": 51,
@@ -1508,13 +1563,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 56,
+      "rank": 58,
+      "id": "wf_6425ccb2ff5db828",
+      "name": "WhatsApp booking assistant for an events venue",
+      "discovery_score": 51,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 59,
       "id": "wf_efa7949c18d950d8",
       "name": "Automated B2B Lead Management and AI Outreach",
       "discovery_score": 50,
@@ -1535,13 +1616,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 57,
+      "rank": 60,
+      "id": "wf_f1c59f93ba486b61",
+      "name": "Auto reply to Udemy student Q A with Mistral AI and Google Sheets",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 61,
       "id": "wf_0ab8cd5c674819bb",
       "name": "queryverify",
       "discovery_score": 50,
@@ -1567,7 +1674,33 @@
       "redistributable": false
     },
     {
-      "rank": 58,
+      "rank": 62,
+      "id": "wf_07b956dede45ba2b",
+      "name": "Continuous Supplier Risk Monitoring Agent",
+      "discovery_score": 50,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "error-handling",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 63,
       "id": "wf_de49f94ab0872830",
       "name": "Analyze contract risk from PDFs with OpenAI, Supabase and Slack alerts",
       "discovery_score": 50,
@@ -1589,13 +1722,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 59,
+      "rank": 64,
       "id": "wf_5075f1c058808d4a",
       "name": "Real-Time AI Engine for Monitoring Japan Flight Prices and Booking Signals",
       "discovery_score": 50,
@@ -1615,13 +1748,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 60,
+      "rank": 65,
       "id": "wf_8084a74fa5264954",
       "name": "Sonar Pro AI Assignment Evaluation with Multi-Deadline Reminders",
       "discovery_score": 50,
@@ -1641,13 +1774,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 61,
+      "rank": 66,
+      "id": "wf_95a06220bdcad3da",
+      "name": "AI Mobile App Incident Response Agent",
+      "discovery_score": 50,
+      "primary_category": "monitoring-alerts",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "integration-rich",
+        "database-backed",
+        "monitoring-system",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 67,
       "id": "wf_601f5696fd20a6d8",
       "name": "Automate Instagram Engagement & Sentiment Analysis with GPT-4 and Slack Reports",
       "discovery_score": 50,
@@ -1667,13 +1826,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 62,
+      "rank": 68,
       "id": "wf_6093e1c66d321e09",
       "name": "Qualify real estate leads via SMS with GPT-4o, Twilio, and Google Sheets",
       "discovery_score": 50,
@@ -1693,13 +1852,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 63,
+      "rank": 69,
       "id": "wf_6b87fd4164ffd991",
       "name": "Realtime Notion Todoist 2 way Sync Template V2",
       "discovery_score": 49,
@@ -1726,7 +1885,7 @@
       "redistributable": false
     },
     {
-      "rank": 64,
+      "rank": 70,
       "id": "wf_3476ab182212c382",
       "name": "Automate Microsoft Teams meeting analysis with GPT-4.1, Outlook & Mem.ai",
       "discovery_score": 49,
@@ -1747,13 +1906,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 65,
+      "rank": 71,
+      "id": "wf_ad665d860c0f5a7b",
+      "name": "Email Marketing Manager v4",
+      "discovery_score": 49,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "human-in-the-loop",
+        "memory-enabled",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 72,
       "id": "wf_09b1f4cf2c013d84",
       "name": "Multi-Course Assignment Ingestion, Grading, and Feedback Automation System",
       "discovery_score": 49,
@@ -1773,13 +1958,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 66,
+      "rank": 73,
       "id": "wf_8569094f72147593",
       "name": "Stock Market Analysis Automation",
       "discovery_score": 49,
@@ -1799,13 +1984,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 67,
+      "rank": 74,
       "id": "wf_a662bebf3be76564",
       "name": "AI Swarm Hedge Fund",
       "discovery_score": 49,
@@ -1825,13 +2010,38 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 68,
+      "rank": 75,
+      "id": "wf_22a3e2fb6cce56c0",
+      "name": "Automated Internal Link Recommendation Engine",
+      "discovery_score": 49,
+      "primary_category": "rag-knowledge",
+      "complexity": "advanced",
+      "signals": [
+        "rag-system",
+        "human-in-the-loop",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "error-handling",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 76,
       "id": "wf_68e7fed6ee215671",
       "name": "Multi-CRM data sync to Google Sheets with AI deduplication",
       "discovery_score": 49,
@@ -1851,13 +2061,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 69,
+      "rank": 77,
       "id": "wf_90c2163cc78e11a6",
       "name": "Smart Stock Trading Recommendations with GPT-4, TwelveData & NewsAPI Analysis",
       "discovery_score": 49,
@@ -1883,7 +2093,7 @@
       "redistributable": false
     },
     {
-      "rank": 70,
+      "rank": 78,
       "id": "wf_6458ff9e205bc7c5",
       "name": "Smart Trade Alert Dispatcher for Slack & Telegram",
       "discovery_score": 49,
@@ -1903,13 +2113,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 71,
+      "rank": 79,
+      "id": "wf_3443dad5f48d5cf8",
+      "name": "AI-Powered Google Ads & SERP Analysis Automation using Bright Data API",
+      "discovery_score": 48,
+      "primary_category": "ai-agents",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 80,
       "id": "wf_9db3c67ec9b59b3f",
       "name": "Automate real estate lead capture, smart routing, and reporting using n8n",
       "discovery_score": 48,
@@ -1929,13 +2165,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 72,
+      "rank": 81,
       "id": "wf_61e30c209016836d",
       "name": "Smart multi-property rent optimization and performance analytics system",
       "discovery_score": 48,
@@ -1955,13 +2191,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 73,
+      "rank": 82,
       "id": "wf_1fd736cc6fe78d93",
       "name": "Google Report",
       "discovery_score": 48,
@@ -1987,7 +2223,7 @@
       "redistributable": false
     },
     {
-      "rank": 74,
+      "rank": 83,
       "id": "wf_04839b8d187367d3",
       "name": "Sync tasks between Notion and Todoist in both directions with Redis",
       "discovery_score": 48,
@@ -2014,7 +2250,7 @@
       "redistributable": false
     },
     {
-      "rank": 75,
+      "rank": 84,
       "id": "wf_7a4b3182c476617c",
       "name": "Cybersecurity Vulnerability Management System with GPT-4 AI",
       "discovery_score": 48,
@@ -2040,7 +2276,32 @@
       "redistributable": false
     },
     {
-      "rank": 76,
+      "rank": 85,
+      "id": "wf_b82ea4be60d751cc",
+      "name": "AI-powered ESG sustainability governance with compliance routing and tracking",
+      "discovery_score": 48,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 86,
       "id": "wf_ea9a05596a499ee6",
       "name": "Sync tasks between Todoist and Notion with Redis-powered 2-way logic",
       "discovery_score": 48,
@@ -2067,7 +2328,7 @@
       "redistributable": false
     },
     {
-      "rank": 77,
+      "rank": 87,
       "id": "wf_5b66eb2d34705d17",
       "name": "AI-Powered Customer Feedback Analysis & Response System",
       "discovery_score": 48,
@@ -2087,36 +2348,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 78,
-      "id": "wf_f0e18c0ffef8ab4e",
-      "name": "Survey Insights with Qdrant, Python and Information Extractor",
-      "discovery_score": 48,
-      "primary_category": "rag-knowledge",
-      "complexity": "advanced",
-      "signals": [
-        "rag-system",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "research-pipeline",
-        "documented"
-      ],
-      "cautions": [],
-      "importability": "likely-importable",
-      "near_duplicate_count": 3,
-      "source_id": "enescingoz",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 79,
+      "rank": 88,
       "id": "wf_7d9668b96863f87b",
       "name": "Smart Risk Assessment and Compliance Orchestration Automation System",
       "discovery_score": 48,
@@ -2136,13 +2374,38 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 80,
+      "rank": 89,
+      "id": "wf_b9b3e52b8765be5d",
+      "name": "AI-driven semiconductor reliability monitoring and alert workflow",
+      "discovery_score": 48,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 90,
       "id": "wf_1c03ec8daa5acb7a",
       "name": "Multi-Source Transaction Fraud Detection and Financial Reconciliation Automation",
       "discovery_score": 48,
@@ -2162,13 +2425,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 81,
+      "rank": 91,
       "id": "wf_6e23d2f72e048d92",
       "name": "Intelligent financial reconciliation and tax reporting automation",
       "discovery_score": 48,
@@ -2187,36 +2450,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 82,
-      "id": "wf_a9b59ec0eaa82c5b",
-      "name": "Customer Insights with Qdrant, Python and Information Extractor",
-      "discovery_score": 48,
-      "primary_category": "rag-knowledge",
-      "complexity": "advanced",
-      "signals": [
-        "rag-system",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "research-pipeline",
-        "documented"
-      ],
-      "cautions": [],
-      "importability": "likely-importable",
-      "near_duplicate_count": 2,
-      "source_id": "enescingoz",
-      "synthetic": false,
-      "redistributable": true
-    },
-    {
-      "rank": 83,
+      "rank": 92,
       "id": "wf_c0aeeb828346279f",
       "name": "AI industry trend monitor 24/7 across X, Gmail, and websites using GPT-5",
       "discovery_score": 48,
@@ -2235,13 +2475,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 84,
+      "rank": 93,
       "id": "wf_6aff7fb1a5a914e2",
       "name": "GPT-4o-Powered Vendor Intelligence & Contract Management Platform",
       "discovery_score": 48,
@@ -2260,13 +2500,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 85,
+      "rank": 94,
       "id": "wf_a329812b50eb7624",
       "name": "Data etl batch process sheets",
       "discovery_score": 48,
@@ -2283,13 +2523,13 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 4,
+      "near_duplicate_count": 5,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 86,
+      "rank": 95,
       "id": "wf_1c7b7433c643e3c2",
       "name": "Natural language Google Sheets data analysis with Gemini AI",
       "discovery_score": 48,
@@ -2309,13 +2549,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 87,
+      "rank": 96,
       "id": "wf_4bb4bbdb45b4bd97",
       "name": "Stock market technical analysis with GPT-4o and TradingView for Telegram",
       "discovery_score": 48,
@@ -2335,13 +2575,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 88,
+      "rank": 97,
       "id": "wf_fc4ea6c761acc185",
       "name": "AI-Powered Hiring: Resume Screening & Candidate Routing using Jotform",
       "discovery_score": 48,
@@ -2360,13 +2600,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 89,
+      "rank": 98,
       "id": "wf_a6b840f6f78d4213",
       "name": "Transform spreadsheet data into smart charts with OpenAI, QuickChart & Google Drive",
       "discovery_score": 47,
@@ -2386,13 +2626,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 90,
+      "rank": 99,
       "id": "wf_e02e1f04970a6024",
       "name": "SHEETS RAG",
       "discovery_score": 47,
@@ -2412,39 +2652,38 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 91,
-      "id": "wf_38c346add88b5d27",
-      "name": "‍ AI Agent for Top n8n Creators Leaderboard Reporting",
+      "rank": 100,
+      "id": "wf_a5942954c4874ec4",
+      "name": "Unified_AstroBot_Engine_With_Superbase_And_Telegram_Bot",
       "discovery_score": 47,
       "primary_category": "ai-agents",
-      "complexity": "expert",
+      "complexity": "advanced",
       "signals": [
         "agentic",
-        "tool-calling",
-        "reusable-pattern",
+        "memory-enabled",
         "multi-stage",
         "integration-rich",
-        "multi-channel",
-        "documented",
-        "described"
+        "database-backed",
+        "advanced-api-orchestration",
+        "documented"
       ],
       "cautions": [
         "catalog-only"
       ],
       "importability": "likely-importable",
       "near_duplicate_count": 0,
-      "source_id": "scrapernode",
+      "source_id": "zengfr",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 92,
+      "rank": 101,
       "id": "wf_117cd975c7e8e194",
       "name": "AI-powered pedical imaging analysis & diagnostic reporting system",
       "discovery_score": 47,
@@ -2463,39 +2702,64 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 93,
-      "id": "wf_ef1b85589a7c2dd2",
-      "name": "Open Deep Research - AI-Powered Autonomous Research Workflow",
+      "rank": 102,
+      "id": "wf_e0af4b33aa14717c",
+      "name": "Property Information and scheduling Agent",
       "discovery_score": 47,
-      "primary_category": "research",
+      "primary_category": "ai-agents",
       "complexity": "advanced",
       "signals": [
         "agentic",
-        "tool-calling",
         "memory-enabled",
         "multi-stage",
-        "multi-integration",
-        "research-pipeline",
-        "documented",
-        "described"
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented"
       ],
       "cautions": [
         "catalog-only"
       ],
       "importability": "likely-importable",
       "near_duplicate_count": 0,
-      "source_id": "scrapernode",
+      "source_id": "zengfr",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 94,
+      "rank": 103,
+      "id": "wf_0e388a3d5cee51fc",
+      "name": "Automated Client Ad Reporting",
+      "discovery_score": 47,
+      "primary_category": "monitoring-alerts",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "multi-integration",
+        "advanced-api-orchestration",
+        "error-handling",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 2,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 104,
       "id": "wf_7649a1e6a8580ad3",
       "name": "Automated Daily Stock Market Report with Bright Data, GPT, Airtable, and Gmail",
       "discovery_score": 47,
@@ -2515,13 +2779,64 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 95,
+      "rank": 105,
+      "id": "wf_77cac42c9685ee2c",
+      "name": "Realtime Notion Todoist 2-way Sync Template",
+      "discovery_score": 46,
+      "primary_category": "data-analytics",
+      "complexity": "expert",
+      "signals": [
+        "human-in-the-loop",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 3,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 106,
+      "id": "wf_bf6189077874765d",
+      "name": "Automated SEO Analytics & Reporting Workflow",
+      "discovery_score": 46,
+      "primary_category": "data-analytics",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-rich",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 107,
       "id": "wf_c308760f630a08a2",
       "name": "WhatsApp Financial Agent: Handles Text, Images & Audio",
       "discovery_score": 46,
@@ -2541,13 +2856,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 96,
+      "rank": 108,
       "id": "wf_ce2a18d25057e456",
       "name": "AI-Powered Strategy Optimization and Autonomous Cross-Functional Task Automation",
       "discovery_score": 46,
@@ -2567,13 +2882,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 97,
+      "rank": 109,
       "id": "wf_7aa9453efea81ba6",
       "name": "Stock Analytic Template",
       "discovery_score": 46,
@@ -2593,13 +2908,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 98,
+      "rank": 110,
       "id": "wf_8a1bd22c8e9f7fad",
       "name": "Advanced Market Trends & Competitor GPT-4o Intelligence Hub",
       "discovery_score": 46,
@@ -2619,13 +2934,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 99,
+      "rank": 111,
       "id": "wf_7c8099baabbaaebb",
       "name": "Telegram redis webhook auth",
       "discovery_score": 46,
@@ -2641,13 +2956,38 @@
       ],
       "cautions": [],
       "importability": "likely-importable",
-      "near_duplicate_count": 3,
+      "near_duplicate_count": 4,
       "source_id": "ker102",
       "synthetic": false,
       "redistributable": true
     },
     {
-      "rank": 100,
+      "rank": 112,
+      "id": "wf_10064d7bc8c9e5d9",
+      "name": "AI-Powered Executive Financial Monitoring & Alerting System",
+      "discovery_score": 46,
+      "primary_category": "monitoring-alerts",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "error-handling",
+        "monitoring-system",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 113,
       "id": "wf_d432b8c82058d7fd",
       "name": "Monitor brand mentions on X with Gemini AI visual analysis & Telegram alerts",
       "discovery_score": 46,
@@ -2667,13 +3007,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 101,
+      "rank": 114,
       "id": "wf_3a7d83471993dff4",
       "name": "EOD Packaging for Automations",
       "discovery_score": 46,
@@ -2698,7 +3038,7 @@
       "redistributable": false
     },
     {
-      "rank": 102,
+      "rank": 115,
       "id": "wf_70041cb964b43638",
       "name": "Generate SEO Content Briefs from Chat Input Using AI, DataForSEO, SERP Analysis & Google Sheets",
       "discovery_score": 46,
@@ -2718,13 +3058,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 103,
+      "rank": 116,
       "id": "wf_bb2ad350296a1760",
       "name": "Build Time Hotspot Tracker - Gradle/CocoaPods Analyzer-f",
       "discovery_score": 46,
@@ -2743,13 +3083,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 104,
+      "rank": 117,
       "id": "wf_b196c23de0a2577a",
       "name": "Automated GST/VAT Tax Return Preparation and Submission System",
       "discovery_score": 46,
@@ -2769,13 +3109,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 105,
+      "rank": 118,
       "id": "wf_1b027bd31f5cc0c9",
       "name": "AAVE Portfolio Professional AI Agent",
       "discovery_score": 46,
@@ -2794,13 +3134,38 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 106,
+      "rank": 119,
+      "id": "wf_866a7f14339dccfc",
+      "name": "Forum Pulse for Telegram Community Monitoring with Gemini Groq AI Models",
+      "discovery_score": 45,
+      "primary_category": "scraping-extraction",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "memory-enabled",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 120,
       "id": "wf_09d966cb8459c2ea",
       "name": "Business Intelligence copy",
       "discovery_score": 45,
@@ -2820,13 +3185,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 107,
+      "rank": 121,
       "id": "wf_658531a15b515c9d",
       "name": "Automated Google Business Reports with GPT Insights to Slack & Email",
       "discovery_score": 45,
@@ -2845,13 +3210,88 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 108,
+      "rank": 122,
+      "id": "wf_cb13740edc9c87f2",
+      "name": "Google Report",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 123,
+      "id": "wf_0757ffff1c80e588",
+      "name": "AI Morning Market Briefing with Vendor-Neutral AI Agent, PostgreSQL, Telegram & Discord",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 124,
+      "id": "wf_9b24b50a174efdf7",
+      "name": "Monitor attack surface changes with OpenAI, Slack and Postgres",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "multi-stage",
+        "integration-rich",
+        "database-backed",
+        "advanced-api-orchestration",
+        "multi-channel",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 125,
       "id": "wf_507cfbc9c45bbc4d",
       "name": "Get a daily cybersecurity news digest on Telegram and Slack with GPT-4",
       "discovery_score": 45,
@@ -2870,13 +3310,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 109,
+      "rank": 126,
       "id": "wf_6b4a1f207201dbab",
       "name": "Comprehensive SEO Audit with GPT-4 Specialists using Analytics, Search Console & PageSpeed",
       "discovery_score": 45,
@@ -2895,13 +3335,39 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 110,
+      "rank": 127,
+      "id": "wf_843d44822aac11d2",
+      "name": "Customer Escalation Intelligence - Creator Hub clean",
+      "discovery_score": 45,
+      "primary_category": "data-analytics",
+      "complexity": "advanced",
+      "signals": [
+        "human-in-the-loop",
+        "reusable-pattern",
+        "multi-stage",
+        "multi-integration",
+        "database-backed",
+        "advanced-api-orchestration",
+        "error-handling",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 128,
       "id": "wf_ff198e9733fb2985",
       "name": "Detect and correct claims cost leakage using AI analysis and automation",
       "discovery_score": 45,
@@ -2921,13 +3387,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 111,
+      "rank": 129,
       "id": "wf_ecb5906a5c599fde",
       "name": "Qualify mortgage leads and collect documents with Gemini, Gmail, Drive, Telegram, and Supabase",
       "discovery_score": 45,
@@ -2947,13 +3413,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 112,
+      "rank": 130,
       "id": "wf_1aec5ff4b2ef1dc5",
       "name": "Generate comprehensive client brief reports with Llama 3 AI & Google Workspace",
       "discovery_score": 45,
@@ -2978,7 +3444,7 @@
       "redistributable": false
     },
     {
-      "rank": 113,
+      "rank": 131,
       "id": "wf_ca2918faba7102b8",
       "name": "Automate Inventory Reordering from Airtable using GPT-4o, Slack & Email",
       "discovery_score": 45,
@@ -3003,7 +3469,32 @@
       "redistributable": false
     },
     {
-      "rank": 114,
+      "rank": 132,
+      "id": "wf_2932303a295b9601",
+      "name": "Automate Multi-Carrier Shipping Quotes with AI",
+      "discovery_score": 45,
+      "primary_category": "ai-agents",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "memory-enabled",
+        "integration-rich",
+        "database-backed",
+        "sales-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 133,
       "id": "wf_e033c4ea5cd0dc33",
       "name": "GPT5-Pro-Powered Smart Customer Journey Routing and Real-Time Data Sync",
       "discovery_score": 45,
@@ -3022,13 +3513,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 115,
+      "rank": 134,
       "id": "wf_3cb931e68cc74d4b",
       "name": "AI-Powered Telegram Poll Automation with Analytics and Multi-Group Deploy",
       "discovery_score": 45,
@@ -3053,7 +3544,7 @@
       "redistributable": false
     },
     {
-      "rank": 116,
+      "rank": 135,
       "id": "wf_2c71daaeade76641",
       "name": "RSS AI Summarizer",
       "discovery_score": 45,
@@ -3072,13 +3563,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 117,
+      "rank": 136,
       "id": "wf_b25e566347b6d024",
       "name": "IoT Sensor Data Aggregation with AI-Powered Anomaly Detection",
       "discovery_score": 45,
@@ -3097,13 +3588,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 118,
+      "rank": 137,
       "id": "wf_d91970393f5aaf7c",
       "name": "Intelligent Submarket Trend & Investment Opportunity Analyzer",
       "discovery_score": 45,
@@ -3123,13 +3614,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 119,
+      "rank": 138,
       "id": "wf_0623afce0be44cbe",
       "name": "Autonomous Submarket Trend & Investment Opportunity Analyzer",
       "discovery_score": 45,
@@ -3149,13 +3640,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 120,
+      "rank": 139,
       "id": "wf_82e9c26f01292b38",
       "name": "Smart AI-Driven Tenant Experience & Retention Manager",
       "discovery_score": 45,
@@ -3175,13 +3666,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 121,
+      "rank": 140,
       "id": "wf_23c1e0d86318780c",
       "name": "AI-Driven Brand Reputation Monitoring and Crisis Detection",
       "discovery_score": 45,
@@ -3200,13 +3691,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 122,
+      "rank": 141,
       "id": "wf_7a7d53a2da146a99",
       "name": "Send AI revenue forecast alerts from HubSpot via Gmail, Slack and Sheets",
       "discovery_score": 45,
@@ -3225,13 +3716,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 123,
+      "rank": 142,
       "id": "wf_1611436f85ed495d",
       "name": "OpenSea AI-Powered Insights via Telegram",
       "discovery_score": 45,
@@ -3251,13 +3742,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 124,
+      "rank": 143,
       "id": "wf_f7ff26cdd15d6988",
       "name": "Qualify and email literary agents with GPT‑4.1, Gmail and Google Sheets",
       "discovery_score": 44,
@@ -3276,13 +3767,38 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 125,
+      "rank": 144,
+      "id": "wf_37d9822427a04cff",
+      "name": "Create self-improving TikTok carousels with Gemini, fal.ai, OpenAI and Sheets",
+      "discovery_score": 44,
+      "primary_category": "social-media",
+      "complexity": "expert",
+      "signals": [
+        "agentic",
+        "tool-calling",
+        "multi-stage",
+        "integration-rich",
+        "advanced-api-orchestration",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 3,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 145,
       "id": "wf_11d8da5e8bef8d0e",
       "name": "AI-GPT-4o-mini Powered Predictive Health Monitoring & Alert System",
       "discovery_score": 44,
@@ -3307,7 +3823,7 @@
       "redistributable": false
     },
     {
-      "rank": 126,
+      "rank": 146,
       "id": "wf_45d6641ade95b4b0",
       "name": "Event Registration with Auto-Enrichment Intelligence TEMPLATE",
       "discovery_score": 44,
@@ -3327,13 +3843,13 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 127,
+      "rank": 147,
       "id": "wf_18b006ee5aa5ba54",
       "name": "Insight of Overspent time on the task",
       "discovery_score": 44,
@@ -3352,13 +3868,37 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false
     },
     {
-      "rank": 128,
+      "rank": 148,
+      "id": "wf_22bbbcaae2ddcf3a",
+      "name": "Post-Trip Memory & Review Builder with Claude AI Vision",
+      "discovery_score": 44,
+      "primary_category": "content-media",
+      "complexity": "advanced",
+      "signals": [
+        "agentic",
+        "reusable-pattern",
+        "multi-stage",
+        "integration-rich",
+        "content-pipeline",
+        "documented"
+      ],
+      "cautions": [
+        "catalog-only"
+      ],
+      "importability": "likely-importable",
+      "near_duplicate_count": 0,
+      "source_id": "zengfr",
+      "synthetic": false,
+      "redistributable": false
+    },
+    {
+      "rank": 149,
       "id": "wf_745b0f28c2f70e92",
       "name": "Automated Job Intelligence System using decodo",
       "discovery_score": 44,
@@ -3383,7 +3923,7 @@
       "redistributable": false
     },
     {
-      "rank": 129,
+      "rank": 150,
       "id": "wf_82965830be5386da",
       "name": "Track___Analyze_Personal_Finances_with_WhatsApp_AI_Assistant_version_2.json",
       "discovery_score": 44,
@@ -3402,534 +3942,7 @@
         "catalog-only"
       ],
       "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 130,
-      "id": "wf_b6b930ac0598ee02",
-      "name": "Generate stock trading signals with Gemini 2.5 Pro & TwelveData via Telegram Bot",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 131,
-      "id": "wf_f8dd708316e29414",
-      "name": "Content Analysis using decodo",
-      "discovery_score": 44,
-      "primary_category": "scraping-extraction",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "tool-calling",
-        "multi-stage",
-        "integration-rich",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 132,
-      "id": "wf_433bf988ca1b32f5",
-      "name": "AI-Powered Domain & IP Security Check Automation",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 133,
-      "id": "wf_6d69e3c89eaa2748",
-      "name": "YouTube Video Comment Analysis Agent",
-      "discovery_score": 44,
-      "primary_category": "content-media",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "content-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 134,
-      "id": "wf_c8ae85606e1a0bc8",
-      "name": "Hotel receptionist with WhatsApp, Gemini model-switching, Redis & Google Sheets",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "tool-calling",
-        "memory-enabled",
-        "integration-rich",
-        "database-backed",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 135,
-      "id": "wf_e12d682410a4d5ff",
-      "name": "SEO Keyword & Content Gap Analysis Workflow (Loveable UI)",
-      "discovery_score": 44,
-      "primary_category": "monitoring-alerts",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "integration-rich",
-        "error-handling",
-        "monitoring-system",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 136,
-      "id": "wf_ab21d9c0a6784e15",
-      "name": "Clinical Trial Participant Consent Management with Digital Audit Trail and Claude AI",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "monitoring-system",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 137,
-      "id": "wf_5068cb6bda3adde1",
-      "name": "Cybersecurity phishing attack prevention tool",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 138,
-      "id": "wf_16273c38e14b4264",
-      "name": "AI-Powered Data Rights and Governance Compliance Orchestration System",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "multi-stage",
-        "multi-integration",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 139,
-      "id": "wf_cd5d15a47bcb89a3",
-      "name": "Adverse Drug Event (ADR) Intake and PV Case Processing with Signal Detection and Claude AI",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "reusable-pattern",
-        "multi-stage",
-        "multi-integration",
-        "monitoring-system",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 140,
-      "id": "wf_6d918986cb77815a",
-      "name": "Auto-generate and post tweet threads based on Google Trends using Gemini AI",
-      "discovery_score": 44,
-      "primary_category": "social-media",
-      "complexity": "intermediate",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "integration-rich",
-        "database-backed",
-        "content-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 141,
-      "id": "wf_f264c78fe342175f",
-      "name": "Tesla News and Sentiment Analyst Tool n8n",
-      "discovery_score": 44,
-      "primary_category": "ai-agents",
-      "complexity": "intermediate",
-      "signals": [
-        "agentic",
-        "tool-rich",
-        "memory-enabled",
-        "reusable-pattern",
-        "multi-integration",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 142,
-      "id": "wf_c8e24a3a485f905a",
-      "name": "Manage employee onboarding and attendance using Telegram and OpenAI",
-      "discovery_score": 43,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "memory-enabled",
-        "multi-stage",
-        "integration-rich",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 143,
-      "id": "wf_718c8391e2e68125",
-      "name": "Collect viral Instagram AI art with GPT-4 analysis and Telegram delivery",
-      "discovery_score": 43,
-      "primary_category": "content-media",
-      "complexity": "advanced",
-      "signals": [
-        "multi-stage",
-        "integration-rich",
-        "error-handling",
-        "content-pipeline",
-        "monitoring-system",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 144,
-      "id": "wf_b09510ebc1374b58",
-      "name": "Capture and score multi-channel leads with GPT-4, Gmail and Google Sheets",
-      "discovery_score": 43,
-      "primary_category": "sales-lead-generation",
-      "complexity": "advanced",
-      "signals": [
-        "multi-stage",
-        "integration-rich",
-        "error-handling",
-        "sales-pipeline",
-        "monitoring-system",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 145,
-      "id": "wf_fcec355424d9a9e5",
-      "name": "Crypto market analysis with Chart-img, BrowserAI & GPT insights to Telegram",
-      "discovery_score": 43,
-      "primary_category": "scraping-extraction",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 146,
-      "id": "wf_e7125ffc98819b77",
-      "name": "Business Analysis Pro Workflow Free (20 Oct 2025)",
-      "discovery_score": 43,
-      "primary_category": "scraping-extraction",
-      "complexity": "advanced",
-      "signals": [
-        "tool-rich",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "research-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 147,
-      "id": "wf_f013fef043ed1cd3",
-      "name": "Reel Content Strategist: From URL to Viral Hook with AI + Sheets",
-      "discovery_score": 43,
-      "primary_category": "content-media",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "content-pipeline",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 148,
-      "id": "wf_61ea1a2492fede93",
-      "name": "Automate LinkedIn engagement with GPT-4o sentiment analysis & smart comments",
-      "discovery_score": 43,
-      "primary_category": "ai-agents",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "multi-stage",
-        "multi-integration",
-        "advanced-api-orchestration",
-        "error-handling",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 149,
-      "id": "wf_9f8bb1b71a61a909",
-      "name": "Automated Property Document Validator",
-      "discovery_score": 43,
-      "primary_category": "documents-files",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "reusable-pattern",
-        "multi-stage",
-        "integration-rich",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
-      "source_id": "scrapernode",
-      "synthetic": false,
-      "redistributable": false
-    },
-    {
-      "rank": 150,
-      "id": "wf_1856c7139437d243",
-      "name": "IoT Sensor Data Aggregation and Real-Time Anomaly Detection Pipeline",
-      "discovery_score": 43,
-      "primary_category": "data-analytics",
-      "complexity": "advanced",
-      "signals": [
-        "agentic",
-        "integration-rich",
-        "database-backed",
-        "monitoring-system",
-        "multi-channel",
-        "documented",
-        "described"
-      ],
-      "cautions": [
-        "catalog-only"
-      ],
-      "importability": "likely-importable",
-      "near_duplicate_count": 0,
+      "near_duplicate_count": 2,
       "source_id": "scrapernode",
       "synthetic": false,
       "redistributable": false

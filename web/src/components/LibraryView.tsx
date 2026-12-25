@@ -4,6 +4,7 @@ import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } f
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { loadIndex, loadManifest } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
+import { useSearchShortcut } from '@/lib/use-search-shortcut';
 import { DEFAULT_FILTERS, activeFilterCount, facetCounts, prepare, runQuery, type Filters, type SortKey } from '@/lib/search';
 import { parseFilters, serializeFilters, type Vocab } from '@/lib/url-state';
 import { ARCH_LABEL, COMPLEXITY_LABEL, SOURCE_LABEL, IMPORTABILITY_LABEL, STRUCTURE_FILTER_VALUES } from '@/lib/labels';
@@ -25,7 +26,7 @@ export function LibraryView() {
   }, 'library');
 
   if (data.error) return <div className="container" style={{ paddingTop: 32 }}><ErrorState title="The workflow index could not be loaded" error={data.error} onRetry={data.retry} /></div>;
-  if (!data.data) return <div className="container" style={{ paddingTop: 32 }}><LoadingGrid count={9} label="Loading 25,000 workflows" /></div>;
+  if (!data.data) return <div className="container" style={{ paddingTop: 32 }}><LoadingGrid count={9} label="Loading the archive" /></div>;
   return <Library {...data.data} />;
 }
 
@@ -80,11 +81,22 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
   const limit = page.key === filterKey ? page.limit : PAGE;
   const setLimit = (fn: (l: number) => number) => setPage({ key: filterKey, limit: fn(limit) });
 
+  const [layout, setLayout] = useState<'cards' | 'list'>('cards');
+  const gridRef = useRef<HTMLDivElement>(null);
+  // after "Show more", continue keyboard/screen-reader navigation at the first new record
+  const focusFrom = useRef<number | null>(null);
+  useEffect(() => {
+    if (focusFrom.current === null) return;
+    gridRef.current?.children[focusFrom.current]?.querySelector('a')?.focus();
+    focusFrom.current = null;
+  }, [limit]);
+  useSearchShortcut('library-search');
+
   const dialogRef = useRef<HTMLDialogElement>(null);
   const nActive = activeFilterCount(filters);
   const hidden: string[] = [];
-  if (filters.synthetic === 'hide') hidden.push('synthetic workflows hidden');
-  if (!filters.variants) hidden.push('near-duplicate variants collapsed');
+  if (filters.synthetic === 'hide') hidden.push('generated files hidden');
+  if (!filters.variants) hidden.push('copies folded together');
 
   const panel = (
     <FilterPanel filters={filters} counts={counts} categoryLabels={categoryLabels}
@@ -99,10 +111,10 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
     ...filters.integration.map((v) => ({ label: v, clear: () => toggle('integration', v) })),
     ...filters.source.map((v) => ({ label: SOURCE_LABEL[v] ?? v, clear: () => toggle('source', v) })),
     ...filters.structure.map((v) => ({ label: IMPORTABILITY_LABEL[v]?.label ?? v, clear: () => toggle('structure', v) })),
-    ...(filters.hideIssues ? [{ label: 'No structural issues', clear: () => update({ hideIssues: false }) }] : []),
-    ...(filters.downloadable ? [{ label: 'Downloadable only', clear: () => update({ downloadable: false }) }] : []),
-    ...(filters.curated ? [{ label: 'Curated only', clear: () => update({ curated: false }) }] : []),
-    ...(filters.synthetic === 'only' ? [{ label: 'Synthetic only', clear: () => update({ synthetic: 'hide' }) }] : []),
+    ...(filters.hideIssues ? [{ label: 'Broken hidden', clear: () => update({ hideIssues: false }) }] : []),
+    ...(filters.downloadable ? [{ label: 'Can be downloaded', clear: () => update({ downloadable: false }) }] : []),
+    ...(filters.curated ? [{ label: 'Picked by a person', clear: () => update({ curated: false }) }] : []),
+    ...(filters.synthetic === 'only' ? [{ label: 'Generated only', clear: () => update({ synthetic: 'hide' }) }] : []),
   ];
 
   return (
@@ -124,11 +136,11 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
       </dialog>
 
       <section aria-labelledby="library-title">
-        <h1 id="library-title" className="visually-hidden">Workflow library</h1>
+        <h1 id="library-title">{filters.category.length === 1 ? categoryLabels[filters.category[0]] : 'The archive'}</h1>
         <form className="searchbar" role="search" onSubmit={(e) => { e.preventDefault(); update({ q: draftQ }); }}>
-          <label htmlFor="library-search" className="visually-hidden">Search workflows</label>
+          <label htmlFor="library-search" className="visually-hidden">Search the archive</label>
           <input id="library-search" className="input" type="search" value={draftQ} onChange={(e) => setDraftQ(e.target.value)}
-            placeholder="Search by name, integration, pattern… e.g. “slack ai agent”" autoComplete="off" />
+            placeholder="Search by name, app or purpose" autoComplete="off" aria-keyshortcuts="/" />
           <button type="button" className="btn filters-button" onClick={() => dialogRef.current?.showModal()} aria-haspopup="dialog">
             Filters{nActive ? ` (${nActive})` : ''}
           </button>
@@ -142,18 +154,24 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
 
         <div className="toolbar">
           <p className="result-count" aria-live="polite">
-            <b>{result.total.toLocaleString('en')}</b> of {records.length.toLocaleString('en')} workflows
+            <b>{result.total.toLocaleString('en')}</b> {result.total === 1 ? 'workflow' : 'workflows'}
             {hidden.length > 0 && <span style={{ color: 'var(--ink-3)' }}> · {hidden.join(', ')}</span>}
           </p>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13.5 }}>
-            Sort
+          <div className="toolbar__controls">
+          <fieldset className="segmented">
+            <legend className="visually-hidden">Layout</legend>
+            {(['cards', 'list'] as const).map((l) => <label key={l}><input type="radio" name="layout" checked={layout === l} onChange={() => setLayout(l)} />{l === 'cards' ? 'Cards' : 'List'}</label>)}
+          </fieldset>
+          <label className="sort">
+            Sort by
             <select className="select" value={result.sort} onChange={(e) => update({ sort: e.target.value as SortKey })}>
               {filters.q.trim() && <option value="relevance">Best match</option>}
-              <option value="discovery">Discovery signal</option>
-              <option value="complexity">Complexity</option>
+              <option value="discovery">Most interesting</option>
+              <option value="complexity">Most complex</option>
               <option value="name">Name (A–Z)</option>
             </select>
           </label>
+          </div>
         </div>
 
         {pills.length > 0 && (
@@ -171,17 +189,18 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
           <EmptyState title="No workflows match"
             action={<button type="button" className="btn" onClick={() => update({ ...DEFAULT_FILTERS })}>Clear search and filters</button>}>
             {filters.synthetic === 'hide' || !filters.variants
-              ? 'Try fewer filters or a broader search. Synthetic workflows and near-duplicate variants are currently hidden.'
+              ? 'Try fewer filters or a broader search. Generated files are hidden and copies are folded together.'
               : 'Try fewer filters or a broader search.'}
           </EmptyState>
         ) : (
           <>
-            <div className="grid">
+            <h2 className="visually-hidden">Results</h2>
+            <div ref={gridRef} className={layout === 'list' ? 'grid grid--list' : 'grid'}>
               {result.results.slice(0, limit).map((r) => <WorkflowCard key={r.id} r={r} categoryLabel={categoryLabels[r.primary_category]} />)}
             </div>
             {result.total > limit && (
               <div className="load-more">
-                <button type="button" className="btn" onClick={() => setLimit((l) => l + PAGE)}>
+                <button type="button" className="btn" onClick={() => { focusFrom.current = limit; setLimit((l) => l + PAGE); }}>
                   Show more ({(result.total - limit).toLocaleString('en')} remaining)
                 </button>
               </div>
@@ -189,7 +208,7 @@ function Library({ manifest, prepared, records }: { manifest: Awaited<ReturnType
           </>
         )}
         <p className="caption" style={{ marginTop: 18 }}>
-          The discovery signal is a machine-generated inspection priority, not a quality rating. <Link href="/about/#discovery">How it works</Link>
+          “Most interesting” is a ranking made by software, not a quality rating. <Link href="/about/#discovery">How it works</Link>
         </p>
       </section>
     </div>

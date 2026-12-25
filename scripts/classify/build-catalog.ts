@@ -24,6 +24,7 @@ import { loadCurationFile } from '../../src/core/check.js';
 import { toShards, writeShards } from '../../src/core/shards.js';
 import { computeDiscovery, withCaution, DISCOVERY_VERSION, SIGNAL_WEIGHTS, CAUTION_PENALTIES, COMPLEXITY_BAND, STRUCTURAL_SCORE_CAP } from '../../src/discovery/score.js';
 import { nearDuplicateGroups } from '../../src/discovery/near-duplicates.js';
+import { fingerprint, type Fingerprint } from '../../src/discovery/fingerprint.js';
 import { QUEUES, buildQueue } from '../../src/discovery/queues.js';
 import { loadRedactions } from '../../src/core/redactions.js';
 import { toSearchRecord, SEARCH_INDEX_VERSION } from '../../src/discovery/search-index.js';
@@ -79,6 +80,7 @@ const ids = new Set<string>();
 const entries: CatalogEntry[] = [];
 const rawScores = new Map<string, Partial<Record<string, number>>>();
 const libraryFiles = new Set<string>();
+const fingerprints = new Map<string, Fingerprint>();
 const graphStats: { source: string; nodes: number; layout: string; unresolved: number; dup: number; unconnected: number }[] = [];
 const forensics = new Map<string, Forensics>();
 const t0 = Date.now();
@@ -94,6 +96,7 @@ for (const [i, hash] of hashes.entries()) {
 
   const absPath = join(RAW_DIR, src.id, rep.path);
   const workflow = JSON.parse(readFileSync(absPath, 'utf8').replace(/^﻿/, ''));
+  fingerprints.set(id, fingerprint(workflow));
   const sidecar = src.sidecar_description ? readSidecar(join(RAW_DIR, src.id), rep.path, src.sidecar_description) : null;
   const name = deriveName(workflow, rep.path, sidecar);
   const description = deriveDescription(workflow, sidecar, name.value);
@@ -181,7 +184,7 @@ if (existsSync(LIBRARY_DIR)) {
 
 // ---------- phase 2: near-duplicates → final discovery ----------
 entries.sort((a, b) => (a.id < b.id ? -1 : 1));
-const nd = nearDuplicateGroups(entries);
+const nd = nearDuplicateGroups(entries, fingerprints);
 for (const e of entries) {
   const info = nd.get(e.id);
   if (!info) continue;
@@ -267,6 +270,9 @@ const shardSizes = [...shards.values()].map((s) => ({ shard: s.shard, count: s.c
 const largest = shardSizes.reduce((a, b) => (b.bytes > a.bytes ? b : a));
 const ndGroups = new Set([...nd.values()].map((x) => x.group_id));
 
+// what a visitor sees by default: real (non-synthetic) workflows, one per duplicate group
+const browsable = entries.filter((e) => !e.source.synthetic && (nd.get(e.id)?.is_representative ?? true));
+
 const stats = {
   schema_version: SCHEMA_VERSION,
   classifier_version: CLASSIFIER_VERSION,
@@ -288,6 +294,11 @@ const stats = {
     catalog_only: entries.filter((e) => !e.library_path).length,
     synthetic: entries.filter((e) => e.source.synthetic).length,
     curated: entries.filter((e) => e.curation.status !== null || e.curation.featured || e.curation.quality_score !== null).length,
+  },
+  browse: {
+    distinct_workflows: browsable.length,
+    by_primary_category: count(browsable.map((e) => e.classification.primary_category)),
+    by_importability: count(browsable.map((e) => e.importability_status)),
   },
   invalid_by_reason: count(allRecords.filter((r) => r.status !== 'valid').map((r) => r.status)),
   by_source: bySource,

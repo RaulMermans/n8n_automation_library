@@ -98,7 +98,7 @@ export function GraphPanel({ entry }: { entry: CatalogEntry }) {
             <button type="button" className="btn" onClick={() => setForceDraw(true)}>Draw it anyway</button>
           </div>
         ) : (
-          <div className="graph-canvas" aria-label={`Interactive graph with ${graph.nodes.length} nodes. A text version follows below.`} role="img">
+          <div className="graph-canvas" aria-label={`Interactive graph with ${graph.nodes.length} nodes. A text version follows below.`} role="group">
             <GraphCanvas graph={graph} selectedId={selected} onSelect={setSelected} view={view}
               onRendered={(at) => { (window as unknown as { __graphPerf?: object }).__graphPerf = { nodes: graph.nodes.length, edges: graph.edges.length, parseMs: g.data!.parseMs, renderedAt: Math.round(at), layout: graph.layout }; }} />
           </div>

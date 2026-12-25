@@ -43,6 +43,8 @@ export interface Manifest {
 
 export interface Stats {
   totals: Record<string, number>;
+  /** default browse view: non-synthetic, one per duplicate group */
+  browse: { distinct_workflows: number; by_primary_category: Record<string, number>; by_importability: Record<string, number> };
   by_primary_category: Record<string, number>;
   by_integration: Record<string, number>;
 }

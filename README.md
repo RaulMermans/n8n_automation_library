@@ -10,17 +10,18 @@ structural metrics. Human curation lives in a separate layer that the pipeline n
 
 | | |
 |---|---|
-| Source files discovered | **48,107** from 4 repositories |
-| Valid n8n workflows | **48,099** (8 malformed JSON) |
-| Unique canonical workflows | **25,018** after exact deduplication (23,081 duplicates consolidated) |
-| Classified `other` | **2,042** (8.2 %) |
-| JSON redistributed in `workflows/library/` | **14,482** (license declared) |
-| Cataloged only, linked upstream | **10,536** (license unclear, see [Licensing](#licensing)) |
-| Distinct integrations detected | **520** |
-| Near-duplicate groups (never merged) | **3,310** covering 8,366 workflows |
+| Source files discovered | **60,435** from 8 repositories |
+| Valid n8n workflows | **60,427** (8 malformed JSON) |
+| Unique canonical workflows | **37,346** after exact deduplication (23,081 duplicates consolidated) |
+| Distinct real workflows (default browse view) | **14,162**: generated files left out, copies folded together |
+| Classified `other` | **3,117** (8.3 %) |
+| JSON redistributed in `workflows/library/` | **14,619** (license declared) |
+| Cataloged only, linked upstream | **22,727** (license unclear, see [Licensing](#licensing)) |
+| Distinct integrations detected | **697** |
+| Near-duplicate groups (never merged) | **9,905** covering 24,345 workflows |
 | Human-review queues | **11** (top 100–250 candidates each) |
-| Structural health (all canonical) | **20,703** likely importable · **163** minor issues · **4,139** structurally broken · **13** reference showcases |
-| Downloadable, non-synthetic, likely importable | **1,598** of 5,738: 4,114 Zie619/Ker102 files have connections rewritten or removed upstream ([`docs/WORKFLOW_HEALTH.md`](docs/WORKFLOW_HEALTH.md)) |
+| Structural health (all canonical) | **32,852** likely importable · **317** minor issues · **4,154** structurally broken · **23** reference showcases |
+| Downloadable, non-synthetic, likely importable | **1,734** of 5,875: 4,114 Zie619/Ker102 files have connections rewritten or removed upstream ([`docs/WORKFLOW_HEALTH.md`](docs/WORKFLOW_HEALTH.md)) |
 
 Full numbers are in [`catalog/stats.json`](catalog/stats.json).
 
@@ -28,8 +29,8 @@ Full numbers are in [`catalog/stats.json`](catalog/stats.json).
 
 ```text
 catalog/manifest.json      entry point: versions, counts, path templates, sources, vocabularies
-catalog/search-index.json  compact browse/filter/search record per workflow (24 MB raw · 2.9 MB gzip)
-catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 370 KB)
+catalog/search-index.json  compact browse/filter/search record per workflow (36 MB raw · 4.3 MB gzip)
+catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 590 KB)
 catalog/stats.json         aggregate statistics
 workflows/library/         canonical workflow JSON, byte-identical to upstream except redacted credentials (redistributable sources only)
 curation/queues/           machine-ranked candidates for human review
@@ -107,6 +108,10 @@ per-source analysis. In short:
 | Zie619/n8n-workflows | MIT | yes |
 | enescingoz/awesome-n8n-templates | CC-BY-4.0 (attribution required) | yes |
 | Ker102/n8n-workflows-36k (most subsets) | Apache-2.0 + documented upstream MIT/Apache | yes |
+| felix-sattler-easybits/n8n-workflows | MIT | yes |
+| YuriCrystal/n8n-marketing-flows | MIT | yes |
+| infranodus/n8n-infranodus-workflow-templates | MIT | yes |
+| zengfr/n8n-workflow-all-templates | Apache-2.0 repo, but templates belong to their n8n.io creators | catalog only |
 | Ker102 `workflows/external/` | unclear (re-processed third-party dataset, no license shipped) | catalog only |
 | ScraperNode/awesome-n8n-templates | MIT repo, but templates stated to belong to their creators | catalog only |
 

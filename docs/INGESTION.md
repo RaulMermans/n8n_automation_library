@@ -77,7 +77,7 @@ To update a git source, change its pinned `commit`, fetch, ingest, build. Files 
 ## Performance
 
 Files are streamed one at a time; only compact manifest records (~500 B each) are held in memory. On the current corpus
-(48,107 files, ~800 MB) ingest takes ~20 s cold / ~3 s warm and build takes ~25 s. Progress is printed every 2,000 files
+(60,435 files) ingest takes ~30 s cold and build takes ~50 s. Progress is printed every 2,000 files
 (ingest) and 2,500 workflows (build).
 
 ## Description extraction

@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import type { QueueFile, SearchRecord } from '@/lib/types';
-import { CARD_ARCH, SIGNAL_LABEL } from '@/lib/labels';
-import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, DiscoverySignal, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
+import { CARD_ARCH, SIGNAL_LABEL, displayName, recordNo } from '@/lib/labels';
+import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
 import { categoryIsNeutral } from '@/lib/labels';
 
 export const workflowHref = (id: string) => `/workflow/?id=${id}`;
+
+const RecordNo = ({ id }: { id: string }) => <span className="record-no"><span className="visually-hidden">Record </span>{recordNo(id)}</span>;
 
 const cardClass = (category: string) => `card${categoryIsNeutral(category) ? ' card--neutral' : ''}`;
 
@@ -21,12 +23,12 @@ export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLa
     <article className={cardClass(r.primary_category)} style={hueStyle(r.primary_category)} aria-labelledby={`t-${r.id}`}>
       <div className="card__top">
         <CategoryTag id={r.primary_category} label={categoryLabel} />
-        <DiscoverySignal score={r.discovery_score} />
+        <RecordNo id={r.id} />
       </div>
-      <h3 className="card__title" id={`t-${r.id}`}><Link href={workflowHref(r.id)}>{r.name}</Link></h3>
+      <h3 className="card__title" id={`t-${r.id}`}><Link href={workflowHref(r.id)}>{displayName(r)}</Link></h3>
       {r.description
         ? <p className="card__desc">{r.description}</p>
-        : <p className="card__desc card__desc--missing">No description provided upstream.</p>}
+        : <p className="card__desc card__desc--missing">The author left no description.</p>}
       <div className="card__meta">
         <ComplexityMeter level={r.complexity} />
         {shown.length > 0 && (
@@ -43,7 +45,7 @@ export function WorkflowCard({ r, categoryLabel }: { r: SearchRecord; categoryLa
         <AvailabilityBadge redistributable={r.redistributable} />
         <StructureBadge importability={r.importability} />
         {r.synthetic && <SyntheticBadge />}
-        {r.near_duplicate_count > 1 && <span className="badge badge--variants" title="Other workflows share this logic">{r.near_duplicate_count - 1} variant{r.near_duplicate_count > 2 ? 's' : ''}</span>}
+        {r.near_duplicate_count > 1 && <span className="badge badge--variants" title="Copies of this workflow, folded into this record">+{r.near_duplicate_count - 1} {r.near_duplicate_count > 2 ? 'copies' : 'copy'}</span>}
         {r.featured && <span className="badge badge--curated" title="Explicitly selected by a human curator">★ Featured</span>}
         {!r.featured && r.curation_status && r.curation_status !== 'archived' && <span className="badge badge--recommended" title="Human curation status">{r.curation_status}</span>}
       </div>
@@ -60,7 +62,7 @@ export function CandidateCard({ c, categoryLabel }: { c: Candidate; categoryLabe
     <article className={cardClass(c.primary_category)} style={hueStyle(c.primary_category)} aria-labelledby={`q-${c.id}`}>
       <div className="card__top">
         <CategoryTag id={c.primary_category} label={categoryLabel} />
-        <DiscoverySignal score={c.discovery_score} />
+        <RecordNo id={c.id} />
       </div>
       <h3 className="card__title" id={`q-${c.id}`}><Link href={workflowHref(c.id)}>{c.name}</Link></h3>
       <div className="card__meta"><ComplexityMeter level={c.complexity} /></div>

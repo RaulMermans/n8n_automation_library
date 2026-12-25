@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
-const LINKS = [['/library/', 'Library', ''], ['/about/', 'About', ' the data']] as const;
+const LINKS = [['/library/', 'Archive', ''], ['/about/', 'About', ' the data']] as const;
 
 export function SiteNav() {
   const path = usePathname();

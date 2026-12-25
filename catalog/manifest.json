@@ -6,11 +6,11 @@
   "search_index_version": "1.1.0",
   "health_version": "1.0.0",
   "counts": {
-    "workflows": 25018,
-    "redistributable": 14482,
-    "catalog_only": 10536,
+    "workflows": 37346,
+    "redistributable": 14619,
+    "catalog_only": 22727,
     "synthetic": 8744,
-    "near_duplicate_groups": 3310
+    "near_duplicate_groups": 9905
   },
   "files": {
     "search_index": "catalog/search-index.json",
@@ -144,6 +144,54 @@
       "redistribute": false,
       "license_file": "sources/licenses/scrapernode.LICENSE",
       "file_url_template": "https://github.com/ScraperNode/awesome-n8n-templates/blob/d50bcb23f189aedb10315a3f119a40c3f61194f4/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "easybits",
+      "repository": "felix-sattler-easybits/n8n-workflows",
+      "url": "https://github.com/felix-sattler-easybits/n8n-workflows",
+      "commit": "32cde47b2fa971b33f96b83b51f1ab0bcee1c961",
+      "license": "MIT",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/easybits.LICENSE",
+      "file_url_template": "https://github.com/felix-sattler-easybits/n8n-workflows/blob/32cde47b2fa971b33f96b83b51f1ab0bcee1c961/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "yuricrystal",
+      "repository": "YuriCrystal/n8n-marketing-flows",
+      "url": "https://github.com/YuriCrystal/n8n-marketing-flows",
+      "commit": "46c8e2535430ebe1e9bb4d8b6b335465c4702ffb",
+      "license": "MIT",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/yuricrystal.LICENSE",
+      "file_url_template": "https://github.com/YuriCrystal/n8n-marketing-flows/blob/46c8e2535430ebe1e9bb4d8b6b335465c4702ffb/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "infranodus",
+      "repository": "infranodus/n8n-infranodus-workflow-templates",
+      "url": "https://github.com/infranodus/n8n-infranodus-workflow-templates",
+      "commit": "87b5b3529e726eab2ea5c12bcedaab984552ad3b",
+      "license": "MIT",
+      "license_status": "declared",
+      "redistribute": true,
+      "license_file": "sources/licenses/infranodus.LICENSE",
+      "file_url_template": "https://github.com/infranodus/n8n-infranodus-workflow-templates/blob/87b5b3529e726eab2ea5c12bcedaab984552ad3b/{path}",
+      "subsets": []
+    },
+    {
+      "source_id": "zengfr",
+      "repository": "zengfr/n8n-workflow-all-templates",
+      "url": "https://github.com/zengfr/n8n-workflow-all-templates",
+      "commit": "cb9c2ba36a9d1b850e71e1165b1df50af0713d7b",
+      "license": "Apache-2.0",
+      "license_status": "unclear",
+      "redistribute": false,
+      "license_file": "sources/licenses/zengfr.LICENSE",
+      "file_url_template": "https://github.com/zengfr/n8n-workflow-all-templates/blob/cb9c2ba36a9d1b850e71e1165b1df50af0713d7b/{path}",
       "subsets": []
     }
   ],

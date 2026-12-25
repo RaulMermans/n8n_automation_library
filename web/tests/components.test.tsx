@@ -17,17 +17,17 @@ describe('WorkflowCard', () => {
     expect(card).toHaveTextContent('Advanced');
     expect(card).toHaveTextContent('OpenAI');
     expect(card).toHaveTextContent('AI Agent');
-    expect(card).toHaveTextContent('JSON');
+    expect(card).toHaveTextContent('Download');
     expect(card.textContent).not.toMatch(/quality/i);
   });
   it('marks catalog-only, synthetic, variants and missing descriptions', () => {
     const { rerender } = render(<WorkflowCard r={RECORDS[2]} />);
-    expect(screen.getByRole('article')).toHaveTextContent('Source link');
-    expect(screen.getByRole('article')).toHaveTextContent('No description provided upstream.');
+    expect(screen.getByRole('article')).toHaveTextContent('Link to source');
+    expect(screen.getByRole('article')).toHaveTextContent('The author left no description.');
     rerender(<WorkflowCard r={RECORDS[3]} />);
     expect(screen.getByRole('article')).toHaveTextContent('Synthetic');
     rerender(<WorkflowCard r={RECORDS[4]} />);
-    expect(screen.getByRole('article')).toHaveTextContent('1 variant');
+    expect(screen.getByRole('article')).toHaveTextContent('+1 copy');
   });
 });
 

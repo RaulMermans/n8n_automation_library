@@ -8,7 +8,7 @@ export default function About() {
     <div className="container">
       <article className="prose">
         <p className="eyebrow">About the data</p>
-        <h1>How this library is built</h1>
+        <h1>How this archive is built</h1>
         <p>
           Every workflow here comes from an open-source repository. A local, deterministic pipeline collects the files,
           removes exact duplicates, and classifies each workflow from its JSON structure. No AI model is involved. The site
@@ -53,7 +53,7 @@ export default function About() {
 
         <h2 id="licensing">Downloadable vs. linked workflows</h2>
         <p>
-          Workflow JSON is copied into this library only when the source repository declares a licence that covers the files.
+          Workflow JSON is copied into this archive only when the source repository declares a licence that covers the files.
           Those workflows can be viewed, copied and downloaded here, unmodified except for redacted credentials.
         </p>
         <p>
@@ -62,11 +62,12 @@ export default function About() {
           Their page links to the original instead. This is a deliberate provenance decision, not a missing file.
         </p>
 
-        <h2 id="variants">Variants and duplicates</h2>
+        <h2 id="variants">Copies and duplicates</h2>
         <p>
           Byte-for-byte duplicates across sources are merged into one entry, and the other copies are listed as provenance.
-          Workflows that share the same executable logic but differ in name, metadata or source are kept separate as
-          <em> related implementations</em>. Browsing shows one representative per group by default.
+          Workflows that use the same nodes with the same, or at least 90% identical, settings are grouped as copies, even
+          when an upstream collection renamed their nodes or damaged their connections. Browsing shows one record per group,
+          and prefers a copy whose structure is intact. Nothing is deleted: every copy is listed on the record page.
         </p>
 
         <h2 id="synthetic">Synthetic workflows</h2>
@@ -75,7 +76,7 @@ export default function About() {
           from browsing by default, and are always marked <em>Synthetic</em>.
         </p>
 
-        <p style={{ marginTop: 28 }}><Link className="btn btn--primary" href="/library/">Browse the library</Link></p>
+        <p style={{ marginTop: 28 }}><Link className="btn btn--primary" href="/library/">Open the archive</Link></p>
       </article>
     </div>
   );

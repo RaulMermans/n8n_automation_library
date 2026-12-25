@@ -1,8 +1,42 @@
 {
   "health_version": "1.0.0",
   "method": "Counts come from the files themselves. \"patterns\" are exact, checkable conditions (see docs/WORKFLOW_HEALTH.md § Source findings); nothing here states why a file looks the way it does.",
-  "inheritance_rule": "A canonical workflow's structural problem is inherited when a workflow with identical logic (same near-duplicate group) from a higher-priority source has the same importability status. Independent failures are counted per logic group.",
+  "inheritance_rule": "A canonical workflow's structural problem is inherited when a workflow in the same near-duplicate group (same logic, or same nodes and settings) from a higher-priority source has the same importability status. Independent failures are counted per logic group.",
   "per_source": {
+    "easybits": {
+      "canonical_workflows": 37,
+      "redistributable": 37,
+      "by_health": {
+        "healthy": 37,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 37,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
     "enescingoz": {
       "canonical_workflows": 359,
       "redistributable": 359,
@@ -37,6 +71,42 @@
         "duplicate_node_names": 0
       }
     },
+    "infranodus": {
+      "canonical_workflows": 19,
+      "redistributable": 19,
+      "by_health": {
+        "healthy": 18,
+        "degraded": 1,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 18,
+        "structurally-degraded": 1,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 1,
+      "inherited_from": {
+        "scrapernode": 1
+      },
+      "native": 0,
+      "distinct_logic_groups_with_problem": 1,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
     "ker102:workflows/ai-automation-lab": {
       "canonical_workflows": 1250,
       "redistributable": 1250,
@@ -56,9 +126,9 @@
       },
       "with_structural_problem": 19,
       "inherited_from": {
-        "enescingoz": 1
+        "enescingoz": 3
       },
-      "native": 18,
+      "native": 16,
       "distinct_logic_groups_with_problem": 18,
       "patterns": {
         "batch_rewrite_signature": 0,
@@ -126,9 +196,9 @@
       },
       "with_structural_problem": 30,
       "inherited_from": {
-        "enescingoz": 5
+        "enescingoz": 9
       },
-      "native": 25,
+      "native": 21,
       "distinct_logic_groups_with_problem": 16,
       "patterns": {
         "batch_rewrite_signature": 0,
@@ -162,9 +232,9 @@
       },
       "with_structural_problem": 2057,
       "inherited_from": {
-        "zie619": 2055
+        "zie619": 2057
       },
-      "native": 2,
+      "native": 0,
       "distinct_logic_groups_with_problem": 2035,
       "patterns": {
         "batch_rewrite_signature": 2057,
@@ -347,11 +417,11 @@
       },
       "with_structural_problem": 145,
       "inherited_from": {
-        "ker102:workflows/external": 9,
-        "ker102:workflows/ai-automation-lab": 6,
-        "enescingoz": 2
+        "ker102:workflows/external": 8,
+        "enescingoz": 7,
+        "ker102:workflows/ai-automation-lab": 6
       },
-      "native": 128,
+      "native": 124,
       "distinct_logic_groups_with_problem": 145,
       "patterns": {
         "batch_rewrite_signature": 0,
@@ -364,6 +434,79 @@
         "node_type_mismatches": 0,
         "top_node_type_mismatches": {},
         "duplicate_node_names": 7
+      }
+    },
+    "yuricrystal": {
+      "canonical_workflows": 81,
+      "redistributable": 81,
+      "by_health": {
+        "healthy": 81,
+        "degraded": 0,
+        "disconnected": 0,
+        "broken": 0,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 81,
+        "structurally-degraded": 0,
+        "reference-showcase": 0,
+        "structurally-broken": 0,
+        "unknown": 0
+      },
+      "with_structural_problem": 0,
+      "inherited_from": {},
+      "native": 0,
+      "distinct_logic_groups_with_problem": 0,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 0,
+        "workflows_with_id_keyed_sources": 0,
+        "id_keyed_source_keys": 0,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 0
+      }
+    },
+    "zengfr": {
+      "canonical_workflows": 12191,
+      "redistributable": 0,
+      "by_health": {
+        "healthy": 12013,
+        "degraded": 153,
+        "disconnected": 10,
+        "broken": 15,
+        "unknown": 0
+      },
+      "by_importability": {
+        "likely-importable": 12013,
+        "structurally-degraded": 153,
+        "reference-showcase": 10,
+        "structurally-broken": 15,
+        "unknown": 0
+      },
+      "with_structural_problem": 178,
+      "inherited_from": {
+        "scrapernode": 121,
+        "ker102:workflows/external": 8,
+        "enescingoz": 7,
+        "ker102:workflows/ai-automation-lab": 6
+      },
+      "native": 36,
+      "distinct_logic_groups_with_problem": 178,
+      "patterns": {
+        "batch_rewrite_signature": 0,
+        "empty_connections": 5,
+        "workflows_with_id_keyed_sources": 3,
+        "id_keyed_source_keys": 44,
+        "workflows_with_error_handler_targets": 0,
+        "error_handler_targets": 0,
+        "workflows_with_node_type_mismatch": 0,
+        "node_type_mismatches": 0,
+        "top_node_type_mismatches": {},
+        "duplicate_node_names": 6
       }
     },
     "zie619": {
@@ -415,10 +558,26 @@
     }
   },
   "per_source_files": {
+    "easybits": {
+      "files": 37,
+      "likely-importable": 37,
+      "structurally-degraded": 0,
+      "reference-showcase": 0,
+      "structurally-broken": 0,
+      "unknown": 0
+    },
     "enescingoz": {
       "files": 361,
       "likely-importable": 354,
       "structurally-degraded": 7,
+      "reference-showcase": 0,
+      "structurally-broken": 0,
+      "unknown": 0
+    },
+    "infranodus": {
+      "files": 19,
+      "likely-importable": 18,
+      "structurally-degraded": 1,
       "reference-showcase": 0,
       "structurally-broken": 0,
       "unknown": 0
@@ -439,6 +598,22 @@
       "structurally-broken": 15,
       "unknown": 0
     },
+    "yuricrystal": {
+      "files": 81,
+      "likely-importable": 81,
+      "structurally-degraded": 0,
+      "reference-showcase": 0,
+      "structurally-broken": 0,
+      "unknown": 0
+    },
+    "zengfr": {
+      "files": 12191,
+      "likely-importable": 12013,
+      "structurally-degraded": 153,
+      "reference-showcase": 10,
+      "structurally-broken": 15,
+      "unknown": 0
+    },
     "zie619": {
       "files": 2061,
       "likely-importable": 4,
@@ -449,12 +624,13 @@
     }
   },
   "independent_failures": {
-    "canonical_workflows_with_problem": 4315,
-    "distinct_logic_groups": 2190,
-    "logic_groups_spanning_sources": 2052,
+    "canonical_workflows_with_problem": 4494,
+    "distinct_logic_groups": 2247,
+    "logic_groups_spanning_sources": 2156,
     "by_originating_source": {
       "zie619": 2035,
       "scrapernode": 128,
+      "zengfr": 57,
       "ker102:workflows/external": 10,
       "ker102:workflows/ai-automation-lab": 8,
       "enescingoz": 7,

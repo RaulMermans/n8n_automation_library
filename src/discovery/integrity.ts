@@ -80,7 +80,7 @@ export function connectionIntegrityReport(entries: CatalogEntry[]) {
 /**
  * Per source (canonical representatives and, separately, every source file via exact-duplicate provenance).
  * Inherited vs native: a canonical workflow's structural problem is INHERITED when another canonical workflow in the
- * same near-duplicate group (identical logic) comes from a higher-priority source and has the same importability.
+ * same near-duplicate group comes from a higher-priority source and has the same importability.
  * Independent failures are counted once per logic group.
  */
 export function sourceIntegrityReport(entries: CatalogEntry[], forensics: Map<string, Forensics>, sourcePriority: Map<string, number>) {
@@ -146,7 +146,7 @@ export function sourceIntegrityReport(entries: CatalogEntry[], forensics: Map<st
   return {
     health_version: HEALTH_VERSION,
     method: 'Counts come from the files themselves. "patterns" are exact, checkable conditions (see docs/WORKFLOW_HEALTH.md § Source findings); nothing here states why a file looks the way it does.',
-    inheritance_rule: 'A canonical workflow\'s structural problem is inherited when a workflow with identical logic (same near-duplicate group) from a higher-priority source has the same importability status. Independent failures are counted per logic group.',
+    inheritance_rule: 'A canonical workflow\'s structural problem is inherited when a workflow in the same near-duplicate group (same logic, or same nodes and settings) from a higher-priority source has the same importability status. Independent failures are counted per logic group.',
     per_source: perSource,
     per_source_files: Object.fromEntries(Object.entries(files).sort((a, b) => a[0].localeCompare(b[0]))),
     independent_failures: {

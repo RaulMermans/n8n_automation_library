@@ -121,9 +121,9 @@ describe('Featured vs High Signal', () => {
     expect(card.textContent).not.toMatch(/signal/i);
     expect(card.className).toContain('card--featured');
   });
-  it('machine cards show the discovery signal and only show "Featured" when a human set it', () => {
+  it('machine cards carry a record number, no score, and only show "Featured" when a human set it', () => {
     const { rerender } = render(<WorkflowCard r={RECORDS[0]} />);
-    expect(screen.getByRole('article')).toHaveTextContent('signal');
+    expect(screen.getByRole('article')).toHaveTextContent('Record 0000-0000');
     expect(screen.getByRole('article').textContent).not.toMatch(/Featured/);
     rerender(<WorkflowCard r={RECORDS[5]} />); // featured: true, curation_status recommended
     expect(screen.getByRole('article')).toHaveTextContent('★ Featured');

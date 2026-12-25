@@ -4,6 +4,7 @@
  * (verified by a parity test).
  */
 import type { SearchRecord } from './types';
+import { displayName } from './labels';
 
 export type SyntheticMode = 'hide' | 'show' | 'only';
 export type SortKey = 'relevance' | 'discovery' | 'complexity' | 'name';
@@ -22,7 +23,7 @@ export interface Filters {
   synthetic: SyntheticMode;
   downloadable: boolean;
   curated: boolean;
-  variants: boolean; // true = show every near-duplicate variant; false = representatives only
+  variants: boolean; // true = show every near-duplicate variant; false = one per group (see collapse)
   sort: SortKey;
 }
 
@@ -50,10 +51,13 @@ export interface Prepared {
   meta: string;
   description: string;
   lowerName: string;
+  /** the group's representative, when this record is one of its copies */
+  rep: SearchRecord | null;
 }
 
 /** One-time preprocessing of the index (≈ tens of ms for 25k records). */
 export function prepare(records: SearchRecord[]): Prepared[] {
+  const reps = new Map(records.filter((r) => r.near_duplicate_group_id && r.near_duplicate_representative).map((r) => [r.near_duplicate_group_id, r]));
   return records.map((r) => ({
     r,
     name: fold(r.name),
@@ -61,7 +65,8 @@ export function prepare(records: SearchRecord[]): Prepared[] {
     integrations: fold(r.integrations.join(' ')),
     meta: fold([...r.tags, ...r.architecture, ...r.discovery_signals, ...r.triggers].join(' ')),
     description: fold(r.description ?? ''),
-    lowerName: r.name.toLowerCase(),
+    lowerName: displayName(r).toLowerCase(),
+    rep: r.near_duplicate_group_id && !r.near_duplicate_representative ? reps.get(r.near_duplicate_group_id) ?? null : null,
   }));
 }
 
@@ -81,19 +86,30 @@ export function relevance(p: Prepared, tokens: string[]): number {
 
 type FacetKey = 'category' | 'complexity' | 'architecture' | 'integration' | 'source' | 'structure';
 
-function passes(p: Prepared, f: Filters, skip?: FacetKey): boolean {
-  const r = p.r;
+/** Filters about the individual file. */
+function available(r: SearchRecord, f: Filters, skip?: FacetKey): boolean {
   if (f.synthetic === 'hide' && r.synthetic) return false;
   if (f.synthetic === 'only' && !r.synthetic) return false;
   if (f.downloadable && !r.redistributable) return false;
   if (f.curated && !(r.curation_status || r.featured)) return false;
-  if (!f.variants && !r.near_duplicate_representative) return false;
   if (f.hideIssues && r.importability !== 'likely-importable' && r.importability !== 'unknown') return false;
+  if (skip !== 'source' && f.source.length && !f.source.includes(r.source_id)) return false;
+  if (skip !== 'structure' && f.structure.length && !f.structure.includes(r.importability)) return false;
+  return true;
+}
+
+/**
+ * The record whose category, apps, … describe this result. In the collapsed view a group is filed once, under its
+ * representative, as long as that representative is itself available under the current filters.
+ */
+const describedBy = (p: Prepared, f: Filters): SearchRecord => (!f.variants && p.rep && available(p.rep, f) ? p.rep : p.r);
+
+function passes(p: Prepared, f: Filters, skip?: FacetKey): boolean {
+  if (!available(p.r, f, skip)) return false;
+  const r = describedBy(p, f);
   // single-valued facets: OR within the facet
   if (skip !== 'category' && f.category.length && !f.category.includes(r.primary_category)) return false;
   if (skip !== 'complexity' && f.complexity.length && !f.complexity.includes(r.complexity)) return false;
-  if (skip !== 'source' && f.source.length && !f.source.includes(r.source_id)) return false;
-  if (skip !== 'structure' && f.structure.length && !f.structure.includes(r.importability)) return false;
   // multi-valued facets: a workflow must have ALL selected values
   if (skip !== 'architecture' && f.architecture.some((a) => !r.architecture.includes(a))) return false;
   if (skip !== 'integration' && f.integration.some((i) => !r.integrations.includes(i))) return false;
@@ -104,6 +120,22 @@ export interface QueryResult {
   results: SearchRecord[];
   total: number;
   sort: SortKey;
+}
+
+/**
+ * One result per duplicate group: the representative when it matches the filters, otherwise the best-placed copy that
+ * does. A group never disappears just because its representative is, say, not downloadable.
+ */
+function collapse(sorted: SearchRecord[]): SearchRecord[] {
+  const represented = new Set(sorted.filter((r) => r.near_duplicate_representative).map((r) => r.near_duplicate_group_id));
+  const seen = new Set<string>();
+  return sorted.filter((r) => {
+    const g = r.near_duplicate_group_id;
+    if (!g || r.near_duplicate_representative) return true;
+    if (represented.has(g) || seen.has(g)) return false;
+    seen.add(g);
+    return true;
+  });
 }
 
 export function effectiveSort(f: Filters): SortKey {
@@ -130,7 +162,8 @@ export function runQuery(prepared: Prepared[], f: Filters): QueryResult {
       default: return y.discovery_score - x.discovery_score || y.complexity_score - x.complexity_score || byId(a.p, b.p);
     }
   });
-  return { results: hits.map((h) => h.p.r), total: hits.length, sort };
+  const results = f.variants ? hits.map((h) => h.p.r) : collapse(hits.map((h) => h.p.r));
+  return { results, total: results.length, sort };
 }
 
 export type FacetCounts = Record<FacetKey, Map<string, number>>;
@@ -143,17 +176,29 @@ export type FacetCounts = Record<FacetKey, Map<string, number>>;
 export function facetCounts(prepared: Prepared[], f: Filters): FacetCounts {
   const tokens = tokenize(f.q);
   const out: FacetCounts = { category: new Map(), complexity: new Map(), architecture: new Map(), integration: new Map(), source: new Map(), structure: new Map() };
-  const bump = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+  // collapsed view: a duplicate group counts once per value
+  const counted = new Map<Map<string, number>, Set<string>>(Object.values(out).map((m) => [m, new Set<string>()]));
+  let group: string | null = null;
+  const bump = (m: Map<string, number>, k: string) => {
+    if (group) {
+      const key = `${group}|${k}`, seen = counted.get(m)!;
+      if (seen.has(key)) return;
+      seen.add(key);
+    }
+    m.set(k, (m.get(k) ?? 0) + 1);
+  };
   for (const p of prepared) {
     if (tokens.length && !relevance(p, tokens)) continue;
     const r = p.r;
-    if (passes(p, f, 'category')) bump(out.category, r.primary_category);
-    if (passes(p, f, 'complexity')) bump(out.complexity, r.complexity);
+    group = f.variants ? null : r.near_duplicate_group_id;
+    const d = describedBy(p, f);
+    if (passes(p, f, 'category')) bump(out.category, d.primary_category);
+    if (passes(p, f, 'complexity')) bump(out.complexity, d.complexity);
     if (passes(p, f, 'source')) bump(out.source, r.source_id);
     if (passes(p, f, 'structure')) bump(out.structure, r.importability);
     if (passes(p, f)) {
-      for (const a of r.architecture) bump(out.architecture, a);
-      for (const i of r.integrations) bump(out.integration, i);
+      for (const a of d.architecture) bump(out.architecture, a);
+      for (const i of d.integrations) bump(out.integration, i);
     }
   }
   return out;

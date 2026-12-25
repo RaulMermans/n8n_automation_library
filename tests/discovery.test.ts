@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { makeEntry, variantOf } from './helpers.js';
 import { discoveryScore, isGenericName, CAUTION_PENALTIES, SIGNAL_WEIGHTS, withCaution } from '../src/discovery/score.js';
 import { nearDuplicateGroups } from '../src/discovery/near-duplicates.js';
+import { fingerprint, isStructuralCopy } from '../src/discovery/fingerprint.js';
 import { QUEUES, buildQueue, isQueueEligible } from '../src/discovery/queues.js';
 import { toSearchRecord, normalizeText, topicTags } from '../src/discovery/search-index.js';
 import { toShards, shardKey, ALL_SHARD_KEYS } from '../src/core/shards.js';
@@ -198,5 +199,28 @@ describe('curation edits', () => {
     expect(m.wf_bbbbbbbbbbbbbbbb).toEqual({ status: 'recommended' });
     m = applyCurationEdit(m, 'wf_aaaaaaaaaaaaaaaa', { clear: true });
     expect(m).not.toHaveProperty('wf_aaaaaaaaaaaaaaaa');
+  });
+});
+
+describe('structural copies (fingerprint)', () => {
+  const text = 'summarize every incoming support message for the weekly report and send urgent topics directly';
+  const node = (name: string, type: string, parameters: unknown, id = name) => ({ id, name, type: `n8n-nodes-base.${type}`, typeVersion: 1, position: [0, 0], parameters });
+  const base = { nodes: [node('In', 'webhook', { path: 'support' }), node('Post', 'slack', { text })], connections: { In: { main: [[{ node: 'Post', type: 'main', index: 0 }]] } } };
+  const damaged = { nodes: [node('a1', 'webhook', { path: 'support' }), node('b2', 'slack', { text }), node('Stop', 'stopAndError', {}, 'error-handler-1')], connections: { x: { main: [[{ node: 'y', type: 'main', index: 0 }]] } } };
+  const other = { nodes: [node('In', 'webhook', { path: 'orders' }), node('Post', 'slack', { text: 'new paid order received from shop please pack items quickly before courier arrives today' })], connections: base.connections };
+
+  it('matches renamed / rewired / error-handler-injected copies, not different settings or tiny workflows', () => {
+    expect(isStructuralCopy(fingerprint(base), fingerprint(damaged))).toBe(true);
+    expect(isStructuralCopy(fingerprint(base), fingerprint(other))).toBe(false);
+    const tiny = { nodes: [node('In', 'webhook', {}), node('Post', 'slack', {})] };
+    expect(isStructuralCopy(fingerprint(tiny), fingerprint(tiny))).toBe(false);
+  });
+  it('groups them only with fingerprints, and the intact copy represents the group', () => {
+    const a = makeEntry(base, { redistributable: false }), b = makeEntry(damaged), c = makeEntry(other);
+    expect(b.importability_status).toBe('structurally-broken');
+    expect(nearDuplicateGroups([a, b, c]).size).toBe(0);
+    const g = nearDuplicateGroups([a, b, c], new Map([[a.id, fingerprint(base)], [b.id, fingerprint(damaged)], [c.id, fingerprint(other)]]));
+    expect([...g.keys()].sort()).toEqual([a.id, b.id].sort());
+    expect(g.get(b.id)!.representative_id).toBe(a.id);
   });
 });

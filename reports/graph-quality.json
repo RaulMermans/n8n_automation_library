@@ -1,9 +1,9 @@
 {
   "graph_version": "2.0.0",
   "scope": "redistributable workflows (graphs are only rendered for these)",
-  "workflows": 14482,
+  "workflows": 14619,
   "layout": {
-    "original": 13832,
+    "original": 13969,
     "computed": 650
   },
   "node_count": {
