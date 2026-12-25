@@ -54,7 +54,7 @@ export default function About() {
         <h2 id="licensing">Downloadable vs. linked workflows</h2>
         <p>
           Workflow JSON is copied into this library only when the source repository declares a licence that covers the files.
-          Those workflows can be viewed, copied and downloaded here, unmodified.
+          Those workflows can be viewed, copied and downloaded here, unmodified except for redacted credentials.
         </p>
         <p>
           For other sources the licence situation is unclear. For example, a repository may say its templates belong to their

@@ -110,7 +110,7 @@ export async function loadEntries(ids: string[], f: Fetcher = defaultFetch): Pro
   return { found, missing };
 }
 
-/** The original workflow JSON as served (byte-identical text), only for redistributable workflows. */
+/** The original workflow JSON as served (byte-identical text except redacted credentials), only for redistributable workflows. */
 export async function loadWorkflowJson(entry: Pick<CatalogEntry, 'library_path' | 'source'>, f: Fetcher = defaultFetch): Promise<string> {
   if (!entry.library_path || !entry.source.redistributable) throw new DataError('not-found', 'This workflow is catalog-only; its JSON is not redistributed here');
   let res: Response;

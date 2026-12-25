@@ -2,7 +2,7 @@
 
 A structured, deduplicated and deterministically classified library of n8n workflows collected from open-source repositories.
 
-Every workflow keeps its **original JSON untouched**, its **full provenance** (repository, commit, path, license), and a
+Every workflow keeps its **original JSON** (untouched, except for hard-coded credentials, which are redacted), its **full provenance** (repository, commit, path, license), and a
 layer of **machine-generated metadata**: category, complexity, integrations, triggers, architecture patterns, tags and
 structural metrics. Human curation lives in a separate layer that the pipeline never writes to.
 
@@ -31,7 +31,7 @@ catalog/manifest.json      entry point: versions, counts, path templates, source
 catalog/search-index.json  compact browse/filter/search record per workflow (24 MB raw · 2.9 MB gzip)
 catalog/workflows/xx.json  FULL metadata, 256 shards keyed by id prefix (largest ≈ 370 KB)
 catalog/stats.json         aggregate statistics
-workflows/library/         canonical workflow JSON, byte-identical to upstream (redistributable sources only)
+workflows/library/         canonical workflow JSON, byte-identical to upstream except redacted credentials (redistributable sources only)
 curation/queues/           machine-ranked candidates for human review
 reports/                   analyses: connection/source integrity, workflow-health index, other-analysis, graph quality, calibration
 sources/registry.yaml      where workflows come from: pinned commits, globs, license policy

@@ -1,9 +1,15 @@
 # NOTICE: third-party material
 
 This repository contains, and catalogs, n8n workflow files authored by third parties. Workflow JSON in
-`workflows/library/` is an unmodified copy of the upstream file; its origin, commit, path and license are recorded on the
+`workflows/library/` is a copy of the upstream file, unmodified except as described under
+"Modifications" below; its origin, commit, path and license are recorded on the
 matching entry of `catalog/workflows.json` (`source.*`) and in `sources/manifests/`. Verbatim upstream license texts are in
 `sources/licenses/`.
+
+## Modifications
+
+Some upstream files contained hard-coded credentials (API keys, tokens, client secrets, webhook URLs). In the files listed in
+`sources/redactions.json`, those values were replaced with `REDACTED_CREDENTIAL`. Nothing else in them was changed.
 
 ## Redistributed sources
 
@@ -12,7 +18,7 @@ MIT License, Copyright (c) 2025 Zie619. See `sources/licenses/zie619.LICENSE`.
 
 **enescingoz/awesome-n8n-templates**, commit `827110332c21cbe000ab13f6d292d5adb1f1f8db`
 Creative Commons Attribution 4.0 International, Copyright (c) 2024-2026 Enes Cingoz.
-https://creativecommons.org/licenses/by/4.0/. Files are redistributed unchanged; our metadata is added separately.
+https://creativecommons.org/licenses/by/4.0/. Files are redistributed unchanged except as described under "Modifications"; our metadata is added separately.
 See `sources/licenses/enescingoz.LICENSE`.
 
 **Ker102/n8n-workflows-36k**, commit `673814a4631d6479a7f3137fa3a744a79298ca58`

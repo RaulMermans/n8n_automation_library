@@ -25,6 +25,7 @@ import { toShards, writeShards } from '../../src/core/shards.js';
 import { computeDiscovery, withCaution, DISCOVERY_VERSION, SIGNAL_WEIGHTS, CAUTION_PENALTIES, COMPLEXITY_BAND, STRUCTURAL_SCORE_CAP } from '../../src/discovery/score.js';
 import { nearDuplicateGroups } from '../../src/discovery/near-duplicates.js';
 import { QUEUES, buildQueue } from '../../src/discovery/queues.js';
+import { loadRedactions } from '../../src/core/redactions.js';
 import { toSearchRecord, SEARCH_INDEX_VERSION } from '../../src/discovery/search-index.js';
 import { otherAnalysis } from '../../src/discovery/other-analysis.js';
 import { buildReviewPack } from '../../src/discovery/review-pack.js';
@@ -34,6 +35,7 @@ import { resolveConnections } from '../../src/graph/connectivity.js';
 import { assessHealth, importabilityOf, nodeTypeMismatchPairs, HEALTH_VERSION, HEALTH_ORDER, IMPORTABILITY_ORDER } from '../../src/graph/health.js';
 import { connectionIntegrityReport, sourceIntegrityReport, healthIndex, type Forensics } from '../../src/discovery/integrity.js';
 
+const REDACTIONS = loadRedactions();
 const LIBRARY_DIR = join(ROOT, 'workflows/library');
 const CATALOG_DIR = join(ROOT, 'catalog');
 const QUEUE_DIR = join(ROOT, 'curation/queues');
@@ -120,7 +122,9 @@ for (const [i, hash] of hashes.entries()) {
     const dest = join(ROOT, library_path);
     libraryFiles.add(dest);
     mkdirSync(dirname(dest), { recursive: true });
-    copyFileSync(absPath, dest); // byte-identical copy of the original source file
+    if (!REDACTIONS[id]) copyFileSync(absPath, dest); // byte-identical copy of the original source file
+    // never restore upstream credentials: the committed redacted copy is canonical
+    else if (!existsSync(dest)) throw new Error(`${id}: redacted library file is missing; restore it from git`);
   }
 
   entries.push({

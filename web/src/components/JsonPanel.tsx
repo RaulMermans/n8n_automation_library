@@ -76,7 +76,7 @@ export function JsonPanel({ entry, sourceLabel }: { entry: CatalogEntry; sourceL
       <p className={`status-msg${status?.error ? ' status-msg--error' : ''}`} role="status" aria-live="polite">{busy ? 'Loading…' : status?.msg ?? ''}</p>
       {open && text !== null && (
         <>
-          <p className="caption">Unmodified upstream file · {lines?.toLocaleString('en')} lines · {(text.length / 1024).toFixed(1)} KB</p>
+          <p className="caption">{text.includes('REDACTED_CREDENTIAL') ? 'Upstream file, credentials redacted' : 'Unmodified upstream file'} · {lines?.toLocaleString('en')} lines · {(text.length / 1024).toFixed(1)} KB</p>
           <pre id="json-view" className="json-view" tabIndex={0} aria-label="Workflow JSON">{text}</pre>
         </>
       )}

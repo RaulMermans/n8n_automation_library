@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import Ajv from 'ajv';
 import { ROOT, CODE_ROOT } from './registry.js';
 import { contentHash, workflowId } from './hash.js';
+import { loadRedactions } from './redactions.js';
 import { readShards, shardKey, ALL_SHARD_KEYS } from './shards.js';
 import { emptyCuration, type CatalogEntry } from './catalog.js';
 import { discoveryScore } from '../discovery/score.js';
@@ -48,6 +49,7 @@ export const entryValidator = () => schemaValidator('workflow-metadata.schema.js
 export function validateEntries(workflows: CatalogEntry[], opts: { checkLibraryFiles?: boolean; curation?: Record<string, Partial<CatalogEntry['curation']>> } = {}): string[] {
   const validate = entryValidator();
   const errors: string[] = [];
+  const redactions = opts.checkLibraryFiles ? loadRedactions() : {};
   const byId = new Map(workflows.map((w) => [w.id, w]));
   if (byId.size !== workflows.length) errors.push('duplicate workflow ids');
   for (const w of workflows) {
@@ -93,7 +95,7 @@ export function validateEntries(workflows: CatalogEntry[], opts: { checkLibraryF
       try {
         const text = readFileSync(join(ROOT, w.library_path), 'utf8').replace(/^﻿/, '');
         const wf = JSON.parse(text);
-        if (contentHash(wf) !== w.provenance.content_hash) errors.push(`${w.id}: library file hash mismatch`);
+        if (contentHash(wf) !== (redactions[w.id] ?? w.provenance.content_hash)) errors.push(`${w.id}: library file hash mismatch`);
         // the stored health must be exactly what the graph parser derives from the library file
         else if (canonicalize(assessHealth(wf, 'library-file')) !== canonicalize(w.workflow_health)) errors.push(`${w.id}: workflow_health differs from analysis of the library file`);
         else {
