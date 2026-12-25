@@ -1,3 +1,4 @@
+import { Signature } from '@/components/Signature';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -67,5 +68,14 @@ describe('JsonPanel', () => {
     render(<JsonPanel entry={entry({ id: 'wf_0000000000000002', name: 'B' })} sourceLabel="Zie619" />);
     await user.click(screen.getByRole('button', { name: 'Download JSON' }));
     expect(await screen.findByText(/responded 404/)).toBeInTheDocument();
+  });
+});
+
+describe('Signature', () => {
+  const path = (id: string) => render(<Signature id={id} />).container.querySelector('path')!.getAttribute('d');
+  it('is stable for one record, different between records, and hidden from assistive technology', () => {
+    expect(path('wf_0123456789abcdef')).toBe(path('wf_0123456789abcdef'));
+    expect(path('wf_0123456789abcdef')).not.toBe(path('wf_fedcba9876543210'));
+    expect(render(<Signature id="wf_0123456789abcdef" />).container.querySelector('svg')).toHaveAttribute('aria-hidden', 'true');
   });
 });

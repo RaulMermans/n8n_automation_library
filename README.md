@@ -68,7 +68,7 @@ flowchart LR
 | Check | Result | Command |
 |---|---|---|
 | Pipeline tests | 144 passing | `npm test` |
-| Site tests | 62 passing | `npm run web:test` |
+| Site tests | 63 passing | `npm run web:test` |
 | Catalog integrity | 37,346 records and 14,619 files verified | `npm run validate` |
 | Accessibility | No axe-core WCAG A/AA violations on 6 page views, in both themes | run by hand, not in CI |
 

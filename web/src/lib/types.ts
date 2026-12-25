@@ -47,4 +47,5 @@ export interface Stats {
   browse: { distinct_workflows: number; by_primary_category: Record<string, number>; by_importability: Record<string, number> };
   by_primary_category: Record<string, number>;
   by_integration: Record<string, number>;
+  by_source: Record<string, { repository: string | null; commit: string | null; license: string | null; files_discovered: number; canonical_representative: number; in_library: number }>;
 }

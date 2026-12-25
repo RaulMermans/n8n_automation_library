@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useState, type CSSProperties } from 'react';
+import { useMemo, useState, type CSSProperties } from 'react';
 import { loadCurated, loadManifest, loadQueue, loadStats } from '@/lib/data';
 import { useAsync } from '@/lib/use-async';
 import { useSearchShortcut } from '@/lib/use-search-shortcut';
@@ -10,6 +10,8 @@ import type { Filters } from '@/lib/search';
 import { CandidateCard, CuratedCard } from './WorkflowCard';
 import { ErrorState, LoadingGrid } from './States';
 import { hueStyle } from './Chips';
+import { LightPillars } from './LightPillars';
+import { SOURCE_LABEL } from '@/lib/labels';
 
 const ROWS: { queue: string; title: string; blurb: string; browse: Partial<Filters> }[] = [
   { queue: 'top-overall', title: 'Worth opening first', blurb: 'Well-documented workflows with the most going on inside.', browse: {} },
@@ -38,11 +40,12 @@ export function HomeView() {
   const labels = meta.data ? Object.fromEntries(meta.data.manifest.vocabularies.categories.map((c) => [c.id, c.label])) : {};
   const distinct = meta.data?.stats.browse.distinct_workflows;
   const curatedList = curatedData.data?.workflows ?? [];
-  const sectors = meta.data
+  const sectors = useMemo(() => (meta.data
     ? meta.data.manifest.vocabularies.categories
       .map((c) => ({ ...c, n: meta.data!.stats.browse.by_primary_category[c.id] ?? 0 }))
       .sort((a, b) => Number(a.id === 'other') - Number(b.id === 'other') || b.n - a.n)
-    : [];
+    : []), [meta.data]);
+  const sources = meta.data ? Object.entries(meta.data.stats.by_source).sort(([, a], [, b]) => b.canonical_representative - a.canonical_representative) : [];
   const largest = Math.max(1, ...sectors.map((s) => s.n));
 
   return (
@@ -51,7 +54,7 @@ export function HomeView() {
         <div className="container hero__inner">
           <h1>{distinct ? distinct.toLocaleString('en') : 'Thousands of'} automations, <em>on file.</em></h1>
           <p className="lead">
-            An archive of open-source n8n workflows. Copies are folded together, and every record shows where it came from.
+            The registry of open-source n8n workflows. Copies are folded together, and every record is traced to its source.
           </p>
           <form className="hero__search" role="search" onSubmit={(e) => { e.preventDefault(); router.push(libraryHref({ q, sort: q.trim() ? 'relevance' : 'discovery' })); }}>
             <label htmlFor="home-search">What do you want to automate?</label>
@@ -65,6 +68,7 @@ export function HomeView() {
             <ul>{APPS.map((a) => <li key={a}><Link className="app-link" href={libraryHref({ integration: [a] })}>{a}</Link></li>)}</ul>
           </nav>
         </div>
+        <LightPillars sectors={sectors} />
       </section>
 
       <div className="container">
@@ -87,6 +91,29 @@ export function HomeView() {
             </ul>
           )}
         </section>
+
+        {sources.length > 0 && (
+          <section className="section" aria-labelledby="sources-h">
+            <div className="section__head"><div><h2 id="sources-h">Registered sources</h2><p>The repositories this archive reads from, each locked to one exact commit.</p></div></div>
+            <div className="ledger" role="region" aria-label="Source table, scrolls sideways" tabIndex={0}>
+              <table>
+                <thead><tr><th scope="col">Repository</th><th scope="col">Commit</th><th scope="col">Licence</th><th scope="col" className="num">Files read</th><th scope="col" className="num">Unique records</th><th scope="col" className="num">Downloadable</th></tr></thead>
+                <tbody>
+                  {sources.map(([id, s]) => (
+                    <tr key={id}>
+                      <th scope="row">{s.repository ? <a href={`https://github.com/${s.repository}`} rel="noreferrer">{s.repository}</a> : SOURCE_LABEL[id] ?? id}</th>
+                      <td><code>{s.commit ? s.commit.slice(0, 10) : 'local'}</code></td>
+                      <td>{s.license ?? 'Not stated'}</td>
+                      <td className="num">{s.files_discovered.toLocaleString('en')}</td>
+                      <td className="num">{s.canonical_representative.toLocaleString('en')}</td>
+                      <td className="num">{s.in_library ? s.in_library.toLocaleString('en') : 'Link only'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
         {curatedList.length > 0 && (
           <section className="section" aria-labelledby="featured-h">

@@ -45,9 +45,11 @@ export const COMPLEXITY_STEP: Record<string, number> = { beginner: 1, intermedia
 
 /** Muted hue per category for the card spine (presentation only). */
 const CATEGORY_HUE: Record<string, number> = {
-  'ai-agents': 262, 'rag-knowledge': 285, 'content-media': 330, 'social-media': 345, marketing: 15, 'sales-lead-generation': 28,
-  crm: 40, 'customer-support': 185, ecommerce: 55, finance: 140, research: 205, 'scraping-extraction': 225, 'data-analytics': 195,
-  engineering: 240, devops: 250, 'monitoring-alerts': 0, 'documents-files': 70, productivity: 160, operations: 100, communication: 175, other: 0,
+  'ai-agents': 262, 'content-media': 322, 'communication': 186, 'other': 214, 'scraping-extraction': 334,
+  'data-analytics': 196, 'documents-files': 54, 'monitoring-alerts': 290, 'productivity': 172, 'sales-lead-generation': 240,
+  'rag-knowledge': 308, 'social-media': 204, 'engineering': 54, 'crm': 276, 'finance': 226,
+  'ecommerce': 180, 'research': 328, 'devops': 54, 'marketing': 250, 'operations': 300,
+  'customer-support': 192,
 };
 export const categoryHue = (id: string) => CATEGORY_HUE[id] ?? 0;
 export const categoryIsNeutral = (id: string) => id === 'other';

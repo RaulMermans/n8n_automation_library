@@ -3,10 +3,11 @@ import type { QueueFile, SearchRecord } from '@/lib/types';
 import { CARD_ARCH, SIGNAL_LABEL, displayName, recordNo } from '@/lib/labels';
 import { ArchChip, AvailabilityBadge, CategoryTag, ComplexityMeter, StructureBadge, SyntheticBadge, hueStyle } from './Chips';
 import { categoryIsNeutral } from '@/lib/labels';
+import { Signature } from './Signature';
 
 export const workflowHref = (id: string) => `/workflow/?id=${id}`;
 
-const RecordNo = ({ id }: { id: string }) => <span className="record-no"><span className="visually-hidden">Record </span>{recordNo(id)}</span>;
+const RecordNo = ({ id }: { id: string }) => <span className="record-no"><span className="visually-hidden">Record </span>{recordNo(id)}<Signature id={id} /></span>;
 
 const cardClass = (category: string) => `card${categoryIsNeutral(category) ? ' card--neutral' : ''}`;
 
